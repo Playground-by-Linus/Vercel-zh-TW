@@ -496,3 +496,12 @@
 - [x] 回归：`scripts/samples.mjs` 新增缓存键大小写回归并由 `check.mjs` 调用；回退到旧缓存键实现时断言稳定报「小写变体应返回 null」
 - [x] 面板：`panel.js` 展开宽度回落到 CSS 默认值（不再重复写死 244px）；`panel-store.js` 位置校验改用 `Number.isFinite`
 - [x] 规范升 V1.42（缓存键语义、规则不得带 `g`/`y`、门禁覆盖范围、构建压缩模板感知）；词条 / 规则数不变（1931 / 71）；`check` / `version:check` / `test:dom` / `build` 全绿
+
+## 阶段一百零一：首页 Tips 分析与集成引导卡（v0.45.16，2026-12-15）
+
+- [x] T-145 新建 `dict/analytics.js` 承接仪表盘分析引导卡：`Track Visitors and Page Views`（跟踪访客与页面浏览量）、`See real-time traffic, top pages, and audience trends.`（查看实时流量、热门页面与受众趋势。）、`Enable Analytics`（启用分析）共 3 条双语言静态词条；`dict/observe.js` 已 196 行、接近上限，按「满额模块按业务域新建子模块」惯例另立模块
+- [x] `dict/integrations.js` 补集成引导卡空态 2 条：`No Integrations Detected`（未检测到集成）、`Connect databases, auth, and more from the Marketplace.`（从应用市场连接数据库、身份验证等更多服务。）；卡片标题「分析 / 集成」与按钮「浏览应用市场」为既有收录，复核未重复补词
+- [x] `scripts/modules.mjs` 在 `dict/cdn` 之后登记 `dict/analytics`；`scripts/samples-pages.mjs` 补 7 条抽样用例；规范升 V1.44（新模块职责与子模块规模 31 个 = 29 业务域 + 2 动态规则），目录树补 `src/dict/analytics.js` 行
+- [x] 版本槽位：`VERSION` 0.45.16 → `version:sync` → `install --package-lock-only` → `build`；README / `llms.txt` / `CITATION.cff` / 两个落地页 / `tasks.md` 手工槽位同步为 0.45.16 与 1936 条 / 31 个模块
+- [x] 门禁全绿：`check`（1936 词条 / 71 规则）、`version:check`（13 个槽位一致）、`test:dom`、`build`
+- [x] 另记：README 已按 `fiverr-cn` 结构重构（头图 + 一键安装按钮 + 快捷导航、覆盖范围状态表、工作原理流程图），并新增 `docs/assets/banner.svg` / `install-button.svg` / `architecture.svg` 三张手写 SVG（纯文档，不升版，提交 `ced924c`）

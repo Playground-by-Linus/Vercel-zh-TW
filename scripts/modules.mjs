@@ -24,6 +24,7 @@ export const MODULES = [
   'dict/functions',
   'dict/observe',
   'dict/cdn',
+  'dict/analytics',
   'dict/speed-insights',
   'dict/routing',
   'dict/integrations',

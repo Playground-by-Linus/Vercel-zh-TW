@@ -1,7 +1,7 @@
 /**
  * Vercel 中文翻译油猴脚本 — 词典子模块：集成 / 市场 / 存储接入
  * path: src/dict/integrations.js
- * version: 0.45.8
+ * version: 0.45.16
  *
  * 覆盖 Integration Marketplace、Git 服务商、数据库与对象存储接入字段、连接器权限设置与应用管理。
  * 品牌名（GitHub / Slack / Postgres 等）保持原文，不纳入词条。
@@ -115,6 +115,11 @@
     'created. Review the recommended integrations below, then deploy.': {
       'zh-CN': '已创建。请查看下方推荐的集成，然后部署。',
       'zh-TW': '已建立。請查看下方推薦的整合，然後部署。',
+    },
+    'No Integrations Detected': { 'zh-CN': '未检测到集成', 'zh-TW': '未偵測到整合' },
+    'Connect databases, auth, and more from the Marketplace.': {
+      'zh-CN': '从应用市场连接数据库、身份验证等更多服务。',
+      'zh-TW': '從應用市場連接資料庫、身分驗證等更多服務。',
     },
   });
 })((window.VercelCN = window.VercelCN || {}));

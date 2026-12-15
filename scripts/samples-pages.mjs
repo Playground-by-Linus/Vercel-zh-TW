@@ -248,4 +248,15 @@ export const SAMPLES_PAGES = [
   // 继续前往 CDN 弹窗
   ['Choose a project to continue, or deploy a CDN template', 'zh-CN', '选择一个项目继续，或部署一个 CDN 模板。'],
   ['Find Project...', 'zh-TW', '尋找專案…'],
+
+  // 首页 Tips：分析引导卡
+  ['Track Visitors and Page Views', 'zh-CN', '跟踪访客与页面浏览量'],
+  ['Track Visitors and Page Views', 'zh-TW', '追蹤訪客與頁面瀏覽量'],
+  ['See real-time traffic, top pages, and audience trends.', 'zh-CN', '查看实时流量、热门页面与受众趋势。'],
+  ['Enable Analytics', 'zh-TW', '啟用分析'],
+
+  // 首页 Tips：集成引导卡
+  ['No Integrations Detected', 'zh-CN', '未检测到集成'],
+  ['No Integrations Detected', 'zh-TW', '未偵測到整合'],
+  ['Connect databases, auth, and more from the Marketplace.', 'zh-CN', '从应用市场连接数据库、身份验证等更多服务。'],
 ];

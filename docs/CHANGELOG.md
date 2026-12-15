@@ -57,6 +57,14 @@ Caches 缓存管理页：
 - `dict-observe` 补 ISR 缓存、缓存命中率 2 条指标短词；`dict-pricing` 补缓存顺序按钮、清除缓存 / 历史记录页签、缓存标签 / 原始图片 / 全部内容选项、清除按钮，以及层级说明、运行时空态、编程清除说明、清除提问与三类选项副标长句共 16 条静态词条
 - 合并 `Purge Cache` / `Purge cache` 大小写重复键（引擎大小写不敏感查询，保留单键覆盖两种渲染）；`scripts/samples-pages.mjs` 补 18 条回归用例；最终规模 1861 条 / 64 规则
 
+## [0.45.16] - 2026-12-15
+
+首页 Tips 引导卡（分析 / 集成）：
+
+- 新建 `dict/analytics.js`（第 31 个子模块，29 业务域 + 2 动态规则）承接分析引导卡：`Track Visitors and Page Views`、`See real-time traffic, top pages, and audience trends.`、`Enable Analytics` 共 3 条静态词条；`dict/observe.js` 已接近 200 行上限，Analytics 新文案改在新模块建档
+- `dict/integrations.js` 补集成引导卡空态 2 条：`No Integrations Detected`、`Connect databases, auth, and more from the Marketplace.`；卡片标题「分析 / 集成」与按钮「浏览应用市场」既有收录
+- `scripts/modules.mjs` 登记 `dict/analytics`（紧随 `dict/cdn`）；`scripts/samples-pages.mjs` 补 7 条回归用例；最终规模 1936 条 / 71 规则
+
 ## [0.45.15] - 2026-12-09
 
 代码审查修复（功能与接口不变，词条 / 规则数不变：1931 / 71）：

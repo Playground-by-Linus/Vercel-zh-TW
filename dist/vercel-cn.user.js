@@ -4,7 +4,7 @@
 // @homepageURL  https://github.com/sutchan/Vercel-cn
 // @downloadURL  https://github.com/sutchan/Vercel-cn/releases/latest/download/vercel-cn.user.js
 // @updateURL    https://github.com/sutchan/Vercel-cn/releases/latest/download/vercel-cn.user.js
-// @version      0.45.15
+// @version      0.45.16
 // @description  将 vercel.com 的英文界面实时翻译为中文（支持简体/繁体/英文切换，可开关）
 // @author       sutchan
 // @license      MIT
@@ -1535,6 +1535,20 @@
 ((ns) => {
   'use strict';
   ns.dictionary.add({
+    'Track Visitors and Page Views': {
+      'zh-CN': '跟踪访客与页面浏览量',
+      'zh-TW': '追蹤訪客與頁面瀏覽量',
+    },
+    'See real-time traffic, top pages, and audience trends.': {
+      'zh-CN': '查看实时流量、热门页面与受众趋势。',
+      'zh-TW': '檢視即時流量、熱門頁面與受眾趨勢。',
+    },
+    'Enable Analytics': { 'zh-CN': '启用分析', 'zh-TW': '啟用分析' },
+  });
+})((window.VercelCN = window.VercelCN || {}));
+((ns) => {
+  'use strict';
+  ns.dictionary.add({
     Desktop: { 'zh-CN': '桌面端', 'zh-TW': '桌面' },
     Mobile: { 'zh-CN': '移动端', 'zh-TW': '行動裝置' },
     'To start collecting performance metrics, follow these steps.': {
@@ -1697,6 +1711,11 @@
     'created. Review the recommended integrations below, then deploy.': {
       'zh-CN': '已创建。请查看下方推荐的集成，然后部署。',
       'zh-TW': '已建立。請查看下方推薦的整合，然後部署。',
+    },
+    'No Integrations Detected': { 'zh-CN': '未检测到集成', 'zh-TW': '未偵測到整合' },
+    'Connect databases, auth, and more from the Marketplace.': {
+      'zh-CN': '从应用市场连接数据库、身份验证等更多服务。',
+      'zh-TW': '從應用市場連接資料庫、身分驗證等更多服務。',
     },
   });
 })((window.VercelCN = window.VercelCN || {}));
