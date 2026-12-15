@@ -512,3 +512,12 @@
 - [x] `dict/longtext.js` 补部署保留期提示长句：`Deployment Retention is enabled for this project — some deployments will be deleted after a set time period.`（该项目已启用部署保留期 —— 部分部署会在设定的时间后被删除。）；末段「了解更多」链接与「部署保留期」菜单项为既有收录，复核未重复补词
 - [x] `scripts/samples-pages.mjs` 补 5 条抽样用例；版本槽位 `VERSION` 0.45.17 → `version:sync` → `install --package-lock-only` → `build`，README / `llms.txt` / `CITATION.cff` / 两个落地页 / `tasks.md` 手工槽位同步为 0.45.17 与 1940 条
 - [x] 门禁全绿：`check`（1940 词条 / 71 规则）、`version:check`、`test:dom`、`build`
+
+## 阶段一百零三：项目设置 · 环境变量页（v0.45.18，2026-12-15）
+
+- [x] T-147 新建 `dict/env.js`（第 32 个子模块）承接环境变量页：`Link Shared Variable`（关联共享变量 / 關聯共用變數）、`Store API keys, tokens, and config securely.`、详情链接 `Learn more about environment variables`、`Shared` 页签、筛选器 `All Editors` / `All Variables`、空态标题 `No Environment Variables Added` 与说明长句、系统环境变量开关
+- [x] 系统环境变量开关的文案与链接在 DOM 中分属两个文本节点，故同时登记整句 `Enable access to System Environment Variables` 与片段 `Enable access to` / `System Environment Variables` 三条，避免只译半句
+- [x] `dict/input.js` 补搜索占位 `Search variables...`；`All Types` / `Last Updated` 复核对上既有小写键 `All types`（`site.js`）与 `Last updated`（`common.js`），按大小写不敏感查询口径未重复登记（首次提交即被门禁的大小写冲突检测拦下，已修正）
+- [x] `scripts/modules.mjs` 在 `dict/project-settings` 之后登记 `dict/env`；`scripts/samples-pages.mjs` 补 14 条抽样用例；规范升 V1.45（新模块职责、子模块规模 32 个 = 30 业务域 + 2 动态规则、大小写键复用口径），目录树补 `src/dict/env.js` 行
+- [x] 版本槽位 `VERSION` 0.45.18 → `version:sync` → `install --package-lock-only` → `build`；README / `llms.txt` / `CITATION.cff` / 两个落地页 / `tasks.md` 手工槽位同步为 0.45.18 与 1952 条 / 32 个模块
+- [x] 门禁全绿：`check`（1952 词条 / 71 规则）、`version:check`、`test:dom`、`build`

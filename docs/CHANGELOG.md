@@ -57,6 +57,14 @@ Caches 缓存管理页：
 - `dict-observe` 补 ISR 缓存、缓存命中率 2 条指标短词；`dict-pricing` 补缓存顺序按钮、清除缓存 / 历史记录页签、缓存标签 / 原始图片 / 全部内容选项、清除按钮，以及层级说明、运行时空态、编程清除说明、清除提问与三类选项副标长句共 16 条静态词条
 - 合并 `Purge Cache` / `Purge cache` 大小写重复键（引擎大小写不敏感查询，保留单键覆盖两种渲染）；`scripts/samples-pages.mjs` 补 18 条回归用例；最终规模 1861 条 / 64 规则
 
+## [0.45.18] - 2026-12-15
+
+项目设置 · 环境变量页：
+
+- 新建 `dict/env.js`（第 32 个子模块，30 业务域 + 2 动态规则）承接该页：`Link Shared Variable`、`Store API keys, tokens, and config securely.`、详情链接 `Learn more about environment variables`、`Shared` 页签、筛选器 `All Editors` / `All Variables`、空态标题与说明、系统环境变量开关（`Enable access to` / `System Environment Variables` 分节点词条与整句词条并存）
+- `dict/input.js` 补搜索占位 `Search variables...`；`All Types` / `Last Updated` 由既有 `All types`（`site.js`）与 `Last updated`（`common.js`）覆盖，未重复登记（查询大小写不敏感）
+- `scripts/modules.mjs` 在 `dict/project-settings` 之后登记 `dict/env`；`scripts/samples-pages.mjs` 补 14 条回归用例；最终规模 1952 条 / 71 规则
+
 ## [0.45.17] - 2026-12-15
 
 部署列表页（Deployments）：

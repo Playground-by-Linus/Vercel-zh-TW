@@ -266,4 +266,20 @@ export const SAMPLES_PAGES = [
   ['View Recently Deleted', 'zh-CN', '查看最近删除'],
   ['Deployment Retention is enabled for this project — some deployments will be deleted after a set time period.', 'zh-CN', '该项目已启用部署保留期 —— 部分部署会在设定的时间后被删除。'],
   ['Deployment Retention is enabled for this project — some deployments will be deleted after a set time period.', 'zh-TW', '此專案已啟用部署保留期 —— 部分部署會在設定時間後被刪除。'],
+
+  // 环境变量页
+  ['Link Shared Variable', 'zh-CN', '关联共享变量'],
+  ['Link Shared Variable', 'zh-TW', '關聯共用變數'],
+  ['Store API keys, tokens, and config securely.', 'zh-CN', '安全地存储 API 密钥、令牌与配置。'],
+  ['Learn more about environment variables', 'zh-TW', '進一步瞭解環境變數'],
+  ['Shared', 'zh-CN', '共享'],
+  ['All Types', 'zh-TW', '所有類型'],
+  ['All Editors', 'zh-CN', '所有编辑者'],
+  ['All Variables', 'zh-CN', '所有变量'],
+  ['Last Updated', 'zh-TW', '最後更新'],
+  ['No Environment Variables Added', 'zh-CN', '尚未添加环境变量'],
+  ['Add Environment Variables to Production, Preview, and Development environments, including branches in Preview.', 'zh-CN', '为生产、预览和开发环境添加环境变量，包括预览环境中的分支。'],
+  ['Enable access to', 'zh-TW', '允許存取'],
+  ['System Environment Variables', 'zh-CN', '系统环境变量'],
+  ['Search variables...', 'zh-TW', '搜尋變數…'],
 ];

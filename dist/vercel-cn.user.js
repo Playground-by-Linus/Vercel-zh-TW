@@ -4,7 +4,7 @@
 // @homepageURL  https://github.com/sutchan/Vercel-cn
 // @downloadURL  https://github.com/sutchan/Vercel-cn/releases/latest/download/vercel-cn.user.js
 // @updateURL    https://github.com/sutchan/Vercel-cn/releases/latest/download/vercel-cn.user.js
-// @version      0.45.17
+// @version      0.45.18
 // @description  将 vercel.com 的英文界面实时翻译为中文（支持简体/繁体/英文切换，可开关）
 // @author       sutchan
 // @license      MIT
@@ -620,6 +620,40 @@
     "These are the regions on Vercel's network that your Vercel Functions will execute in. You are limited to 1 region on your current Hobby plan.": {
       'zh-CN': '这些是 Vercel 网络上你的函数将执行所在的区域。当前 Hobby 套餐仅限 1 个区域。',
       'zh-TW': '這些是 Vercel 網路上你的函式將執行所在的區域。目前 Hobby 方案僅限 1 個區域。',
+    },
+  });
+})((window.VercelCN = window.VercelCN || {}));
+((ns) => {
+  'use strict';
+  ns.dictionary.add({
+    'Link Shared Variable': { 'zh-CN': '关联共享变量', 'zh-TW': '關聯共用變數' },
+    'Store API keys, tokens, and config securely.': {
+      'zh-CN': '安全地存储 API 密钥、令牌与配置。',
+      'zh-TW': '安全地儲存 API 金鑰、權杖與設定。',
+    },
+    'Learn more about environment variables': {
+      'zh-CN': '了解环境变量详情',
+      'zh-TW': '進一步瞭解環境變數',
+    },
+    'Shared': { 'zh-CN': '共享', 'zh-TW': '共用' },
+    'All Editors': { 'zh-CN': '所有编辑者', 'zh-TW': '所有編輯者' },
+    'All Variables': { 'zh-CN': '所有变量', 'zh-TW': '所有變數' },
+    'No Environment Variables Added': {
+      'zh-CN': '尚未添加环境变量',
+      'zh-TW': '尚未新增環境變數',
+    },
+    'Add Environment Variables to Production, Preview, and Development environments, including branches in Preview.': {
+      'zh-CN': '为生产、预览和开发环境添加环境变量，包括预览环境中的分支。',
+      'zh-TW': '為生產、預覽與開發環境新增環境變數，包括預覽環境中的分支。',
+    },
+    'Enable access to System Environment Variables': {
+      'zh-CN': '允许访问系统环境变量',
+      'zh-TW': '允許存取系統環境變數',
+    },
+    'Enable access to': { 'zh-CN': '允许访问', 'zh-TW': '允許存取' },
+    'System Environment Variables': {
+      'zh-CN': '系统环境变量',
+      'zh-TW': '系統環境變數',
     },
   });
 })((window.VercelCN = window.VercelCN || {}));
@@ -2530,6 +2564,7 @@
     'Find in logs': { 'zh-CN': '在日志中查找', 'zh-TW': '在日誌中尋找' },
     'Select connection': { 'zh-CN': '选择连接', 'zh-TW': '選擇連線' },
     'All users...': { 'zh-CN': '所有用户…', 'zh-TW': '所有使用者…' },
+    'Search variables...': { 'zh-CN': '搜索变量…', 'zh-TW': '搜尋變數…' },
   });
 })((window.VercelCN = window.VercelCN || {}));
 ((ns) => {
