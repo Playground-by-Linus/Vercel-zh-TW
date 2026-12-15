@@ -505,3 +505,10 @@
 - [x] 版本槽位：`VERSION` 0.45.16 → `version:sync` → `install --package-lock-only` → `build`；README / `llms.txt` / `CITATION.cff` / 两个落地页 / `tasks.md` 手工槽位同步为 0.45.16 与 1936 条 / 31 个模块
 - [x] 门禁全绿：`check`（1936 词条 / 71 规则）、`version:check`（13 个槽位一致）、`test:dom`、`build`
 - [x] 另记：README 已按 `fiverr-cn` 结构重构（头图 + 一键安装按钮 + 快捷导航、覆盖范围状态表、工作原理流程图），并新增 `docs/assets/banner.svg` / `install-button.svg` / `architecture.svg` 三张手写 SVG（纯文档，不升版，提交 `ced924c`）
+
+## 阶段一百零二：部署列表页菜单与保留期提示（v0.45.17，2026-12-15）
+
+- [x] T-146 `dict/product.js` 在「最近删除的部署」区块补 3 条：`Create Deployment`（创建部署 / 建立部署）、`Git Settings`（Git 设置 / Git 設定）、`View Recently Deleted`（查看最近删除 / 檢視最近刪除）；`deploy.js` 已 195 行、`project.js` 198 行，均接近上限，故按分流惯例落在 product.js
+- [x] `dict/longtext.js` 补部署保留期提示长句：`Deployment Retention is enabled for this project — some deployments will be deleted after a set time period.`（该项目已启用部署保留期 —— 部分部署会在设定的时间后被删除。）；末段「了解更多」链接与「部署保留期」菜单项为既有收录，复核未重复补词
+- [x] `scripts/samples-pages.mjs` 补 5 条抽样用例；版本槽位 `VERSION` 0.45.17 → `version:sync` → `install --package-lock-only` → `build`，README / `llms.txt` / `CITATION.cff` / 两个落地页 / `tasks.md` 手工槽位同步为 0.45.17 与 1940 条
+- [x] 门禁全绿：`check`（1940 词条 / 71 规则）、`version:check`、`test:dom`、`build`

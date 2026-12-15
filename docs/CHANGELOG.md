@@ -57,6 +57,14 @@ Caches 缓存管理页：
 - `dict-observe` 补 ISR 缓存、缓存命中率 2 条指标短词；`dict-pricing` 补缓存顺序按钮、清除缓存 / 历史记录页签、缓存标签 / 原始图片 / 全部内容选项、清除按钮，以及层级说明、运行时空态、编程清除说明、清除提问与三类选项副标长句共 16 条静态词条
 - 合并 `Purge Cache` / `Purge cache` 大小写重复键（引擎大小写不敏感查询，保留单键覆盖两种渲染）；`scripts/samples-pages.mjs` 补 18 条回归用例；最终规模 1861 条 / 64 规则
 
+## [0.45.17] - 2026-12-15
+
+部署列表页（Deployments）：
+
+- `dict/product.js` 补部署列表页更多操作菜单与空态按钮 3 条：`Create Deployment`、`Git Settings`、`View Recently Deleted`；与既有「最近删除的部署」词条同区块维护
+- `dict/longtext.js` 补部署保留期提示长句 1 条：`Deployment Retention is enabled for this project — some deployments will be deleted after a set time period.`（末段「了解更多」链接为既有收录）
+- `scripts/samples-pages.mjs` 补 5 条回归用例；最终规模 1940 条 / 71 规则
+
 ## [0.45.16] - 2026-12-15
 
 首页 Tips 引导卡（分析 / 集成）：

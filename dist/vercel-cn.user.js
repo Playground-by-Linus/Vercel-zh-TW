@@ -4,7 +4,7 @@
 // @homepageURL  https://github.com/sutchan/Vercel-cn
 // @downloadURL  https://github.com/sutchan/Vercel-cn/releases/latest/download/vercel-cn.user.js
 // @updateURL    https://github.com/sutchan/Vercel-cn/releases/latest/download/vercel-cn.user.js
-// @version      0.45.16
+// @version      0.45.17
 // @description  将 vercel.com 的英文界面实时翻译为中文（支持简体/繁体/英文切换，可开关）
 // @author       sutchan
 // @license      MIT
@@ -2275,6 +2275,9 @@
       'zh-CN': '未找到最近删除的部署。',
       'zh-TW': '找不到最近刪除的部署。',
     },
+    'View Recently Deleted': { 'zh-CN': '查看最近删除', 'zh-TW': '檢視最近刪除' },
+    'Create Deployment': { 'zh-CN': '创建部署', 'zh-TW': '建立部署' },
+    'Git Settings': { 'zh-CN': 'Git 设置', 'zh-TW': 'Git 設定' },
     'Quick Navigation': { 'zh-CN': '快速导航', 'zh-TW': '快速導覽' },
     'Try Vercel Flags': { 'zh-CN': '试用 Vercel Flags', 'zh-TW': '試用 Vercel Flags' },
     'to find anything in the dashboard.': {
@@ -3010,6 +3013,10 @@
     'Keep CDN costs predictable, even when traffic suddenly spikes.': {
       'zh-CN': '即使流量突然激增，CDN 成本依然可控可预测。',
       'zh-TW': '即使流量突然飆升，CDN 成本仍維持可預測。',
+    },
+    'Deployment Retention is enabled for this project — some deployments will be deleted after a set time period.': {
+      'zh-CN': '该项目已启用部署保留期 —— 部分部署会在设定的时间后被删除。',
+      'zh-TW': '此專案已啟用部署保留期 —— 部分部署會在設定時間後被刪除。',
     },
   });
 })((window.VercelCN = window.VercelCN || {}));

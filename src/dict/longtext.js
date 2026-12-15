@@ -1,7 +1,7 @@
 /**
  * Vercel 中文翻译油猴脚本 — 词典子模块：长句与说明文案（定价 / 企业 / 安全设置）
  * path: src/dict/longtext.js
- * version: 0.45.2
+ * version: 0.45.17
  *
  * 定价特性、企业能力、安全设置页、AI Gateway 入门与 Token Pass 说明等整句文案。
  * 文案取自 vercel.com 公开页面或控制台截图的整行文本，逐条与原文完全一致。
@@ -189,6 +189,10 @@
     'Keep CDN costs predictable, even when traffic suddenly spikes.': {
       'zh-CN': '即使流量突然激增，CDN 成本依然可控可预测。',
       'zh-TW': '即使流量突然飆升，CDN 成本仍維持可預測。',
+    },
+    'Deployment Retention is enabled for this project — some deployments will be deleted after a set time period.': {
+      'zh-CN': '该项目已启用部署保留期 —— 部分部署会在设定的时间后被删除。',
+      'zh-TW': '此專案已啟用部署保留期 —— 部分部署會在設定時間後被刪除。',
     },
   });
 })((window.VercelCN = window.VercelCN || {}));

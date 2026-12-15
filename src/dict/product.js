@@ -1,7 +1,7 @@
 /**
  * Vercel 中文翻译油猴脚本 — 词典子模块：平台与产品术语
  * path: src/dict/product.js
- * version: 0.45.2
+ * version: 0.45.17
  *
  * 覆盖 Microfrontends、Sandbox、Workflows、Flags 等产品与市场文案。
  */
@@ -116,6 +116,11 @@
       'zh-CN': '未找到最近删除的部署。',
       'zh-TW': '找不到最近刪除的部署。',
     },
+    'View Recently Deleted': { 'zh-CN': '查看最近删除', 'zh-TW': '檢視最近刪除' },
+
+    // ── 部署列表页更多操作菜单 ──
+    'Create Deployment': { 'zh-CN': '创建部署', 'zh-TW': '建立部署' },
+    'Git Settings': { 'zh-CN': 'Git 设置', 'zh-TW': 'Git 設定' },
 
     // ── Tips 推荐卡片 ──
     'Quick Navigation': { 'zh-CN': '快速导航', 'zh-TW': '快速導覽' },

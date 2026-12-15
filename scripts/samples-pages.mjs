@@ -259,4 +259,11 @@ export const SAMPLES_PAGES = [
   ['No Integrations Detected', 'zh-CN', '未检测到集成'],
   ['No Integrations Detected', 'zh-TW', '未偵測到整合'],
   ['Connect databases, auth, and more from the Marketplace.', 'zh-CN', '从应用市场连接数据库、身份验证等更多服务。'],
+
+  // 部署列表页：更多操作菜单与保留期提示
+  ['Create Deployment', 'zh-CN', '创建部署'],
+  ['Git Settings', 'zh-TW', 'Git 設定'],
+  ['View Recently Deleted', 'zh-CN', '查看最近删除'],
+  ['Deployment Retention is enabled for this project — some deployments will be deleted after a set time period.', 'zh-CN', '该项目已启用部署保留期 —— 部分部署会在设定的时间后被删除。'],
+  ['Deployment Retention is enabled for this project — some deployments will be deleted after a set time period.', 'zh-TW', '此專案已啟用部署保留期 —— 部分部署會在設定時間後被刪除。'],
 ];
