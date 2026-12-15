@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="docs/assets/banner.svg" alt="Vercel 中文翻译 · Tampermonkey 用户脚本" width="100%">
+  <img src="docs/assets/banner.svg" alt="Vercel 汉化脚本（离线词典·简繁英切换）· Tampermonkey 油猴脚本" width="100%">
 </div>
 
 <div align="center">
 
-**把 `vercel.com` 的英文界面实时替换成简体 / 繁体中文**  
+**Vercel 汉化脚本（离线词典·简繁英切换）**  
 本地词典 · 零网络请求 · 简 / 繁 / EN 三态 · 动态页面跟随 · 一键还原
 
 <p>
@@ -165,7 +165,7 @@ npm run build
 
 | 字段 | 值 |
 |---|---|
-| 项目名 | Vercel 中文翻译（Vercel-cn） |
+| 项目名 | Vercel 汉化脚本（离线词典·简繁英切换）（Vercel-cn） |
 | 类型 | Tampermonkey 用户脚本（userscript） |
 | 用途 | 将 vercel.com 与 Vercel 控制台界面实时本地化为简体 / 繁体中文 |
 | 支持语言 | 简体中文（默认）、繁體中文、English |
@@ -290,3 +290,5 @@ dist/vercel-cn.user.js    构建产物（入库，Release 附件分发）
 ---
 
 > 本项目为个人使用的中文界面辅助工具，与 Vercel Inc. 无隶属关系；Vercel 名称与界面文案版权归其权利人所有。
+
+<sub>关键词：Vercel 汉化 · Vercel 中文 · Vercel 翻译 · Vercel 中文插件 · Vercel 中文化 · 离线词典 · 简繁英切换 · 油猴脚本 · Tampermonkey 用户脚本 · Vercel Chinese Translator · userscript</sub>

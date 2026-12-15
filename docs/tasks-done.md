@@ -544,3 +544,5 @@
 
 - [x] T-150 `scripts/build.mjs` 脚本头本地化：基础 `@name` / `@description` 用中文承载「汉化 / 离线词典 / 简繁英切换 / 油猴」检索词，新增 `@name:en` / `@description:en` 英文兜底；补 `@compatible chrome/edge/firefox/safari`；新增 `@supportURL`；修正 `@namespace` 由失效的 `github.com/vercel-cn/vercel-cn` 对齐为 `github.com/sutchan/Vercel-cn`；`@match` 与 `@grant none` 契约不变
 - [x] 门禁：`check`（1952 词条 / 71 规则）、`version:check`、`test:dom`、`build` 通过；无功能与词条变化，版本保持 0.45.18
+- [x] T-151 仓库 README / 机器可读槽位关键词对齐（不升版）：README 首屏标语、banner alt、事实表项目名、`package.json` 描述、`llms.txt`、`CITATION.cff` 与 `site/`、`docs/` 落地页的 title / OG / JSON-LD 名称对齐 GF 新中文名「Vercel 汉化脚本（离线词典·简繁英切换）」与英文 Vercel Chinese Translator；关键词补「离线词典 / 简繁英切换」
+- [x] 门禁：`build` / `check`（1952 / 71）/ `version:check` / `test:dom` 通过；产物无漂移，版本保持 0.45.18
