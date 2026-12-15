@@ -542,5 +542,5 @@
 
 ## 阶段一百零六：GreasyFork Listing 元信息优化（不升版，2026-12-15）
 
-- [x] T-150 `scripts/build.mjs` 脚本头补本地化双写：基础 `@name` / `@description` 改为英文，新增 `@name:zh-CN`、`@description:zh-CN` 承载「汉化 / 离线词典 / 简繁英切换 / 油猴」中文检索词；补 `@compatible chrome/edge/firefox/safari`；新增 `@supportURL`；修正 `@namespace` 由失效的 `github.com/vercel-cn/vercel-cn` 对齐为 `github.com/sutchan/Vercel-cn`；`@match` 与 `@grant none` 契约不变
+- [x] T-150 `scripts/build.mjs` 脚本头本地化：基础 `@name` / `@description` 用中文承载「汉化 / 离线词典 / 简繁英切换 / 油猴」检索词，新增 `@name:en` / `@description:en` 英文兜底；补 `@compatible chrome/edge/firefox/safari`；新增 `@supportURL`；修正 `@namespace` 由失效的 `github.com/vercel-cn/vercel-cn` 对齐为 `github.com/sutchan/Vercel-cn`；`@match` 与 `@grant none` 契约不变
 - [x] 门禁：`check`（1952 词条 / 71 规则）、`version:check`、`test:dom`、`build` 通过；无功能与词条变化，版本保持 0.45.18

@@ -15,7 +15,7 @@
 
 ### Listing 元信息优化（不升版）
 
-- 脚本头本地化双写：基础 `@name` / `@description` 改英文，新增 `@name:zh-CN`、`@description:zh-CN` 承载「汉化 / 离线词典 / 简繁英切换 / 油猴」中文检索词；补 `@compatible chrome/edge/firefox/safari` 与 `@supportURL`
+- 脚本头本地化：基础 `@name` / `@description` 用中文承载「汉化 / 离线词典 / 简繁英切换 / 油猴」检索词，新增 `@name:en` / `@description:en` 英文兜底；补 `@compatible chrome/edge/firefox/safari` 与 `@supportURL`
 - 修正 `@namespace`：由失效的 `github.com/vercel-cn/vercel-cn` 对齐为 `github.com/sutchan/Vercel-cn`；`@match`、`@grant none` 与词典规模不变，版本仍为 0.45.18
 
 ### 发布链路自动化（不升版）
