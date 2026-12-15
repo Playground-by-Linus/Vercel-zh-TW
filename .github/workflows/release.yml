@@ -1,0 +1,105 @@
+name: release
+
+# 打标签即发布：vX.Y.Z 标签必须与根目录 VERSION 完全一致。
+# 该工作流复用与 check.yml 相同的门禁，再创建 Release 并把 dist/vercel-cn.user.js 作为附件上传，
+# 保证 releases/latest/download/vercel-cn.user.js 始终指向最新产物（安装与下载统计入口）。
+# 若附件上传失败或需要补传，用 workflow_dispatch 传入已存在的标签重跑，只覆盖附件、不动 Release 正文。
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 已存在的版本标签（形如 v0.45.18），用于补传或重跑附件
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: 解析并校验标签
+        id: meta
+        env:
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          TAG="${INPUT_TAG:-$GITHUB_REF_NAME}"
+          VERSION="$(tr -d ' \t\r\n' < VERSION)"
+          if [ "v${VERSION}" != "${TAG}" ]; then
+            echo "::error::标签 ${TAG} 与 VERSION（${VERSION}）不一致：先把 VERSION 改到目标版本并提交，再重新打标签"
+            exit 1
+          fi
+          echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
+          echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
+
+      - run: npm ci
+
+      - name: 门禁（校验 / DOM 回归 / 构建可复现）
+        run: |
+          npm run check
+          npm run test:dom
+          npm run build
+          git diff --exit-code
+
+      - name: 提取发布说明
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+        run: node scripts/release-notes.mjs "$VERSION" > .release-notes.md
+
+      - name: 创建 Release 或补传附件
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.meta.outputs.tag }}
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            echo "Release ${TAG} 已存在，仅覆盖附件"
+            gh release upload "$TAG" dist/vercel-cn.user.js --clobber
+          else
+            gh release create "$TAG" dist/vercel-cn.user.js \
+              --title "$TAG" \
+              --notes-file .release-notes.md \
+              --verify-tag
+          fi
+
+      - name: 校验分发地址
+        env:
+          TAG: ${{ steps.meta.outputs.tag }}
+        run: |
+          set -euo pipefail
+          URL="https://github.com/sutchan/Vercel-cn/releases/latest/download/vercel-cn.user.js"
+          LOCAL="$(wc -c < dist/vercel-cn.user.js | tr -d ' ')"
+          CODE=""
+          for i in 1 2 3 4 5 6; do
+            CODE="$(curl -sSL -o /tmp/dl.user.js -w '%{http_code}' "$URL" || true)"
+            [ "$CODE" = "200" ] && break
+            sleep 10
+          done
+          if [ "$CODE" != "200" ]; then
+            echo "::error::${URL} 返回 ${CODE}，latest 链接不可用"
+            exit 1
+          fi
+          REMOTE="$(wc -c < /tmp/dl.user.js | tr -d ' ')"
+          if [ "$LOCAL" != "$REMOTE" ]; then
+            echo "::error::latest 附件大小 ${REMOTE}B 与本地产物 ${LOCAL}B 不一致"
+            exit 1
+          fi
+          echo "latest 链接校验通过：${REMOTE}B（${TAG}）" >> "$GITHUB_STEP_SUMMARY"

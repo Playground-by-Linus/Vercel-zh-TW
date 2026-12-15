@@ -13,6 +13,14 @@
 
 ## [Unreleased]
 
+### 发布链路自动化（不升版）
+
+- 新增 `.github/workflows/release.yml`：推送 `v*` 标签即发布——先校验标签与 `VERSION` 完全一致，再重跑 `check` / `test:dom` / `build` / `git diff --exit-code`，从 CHANGELOG 抽正文建 Release 并上传 `dist/vercel-cn.user.js`（附件名固定 `vercel-cn.user.js`），最后回验 `releases/latest/download/...` 返回 200 且字节数与产物一致；附件需重传时用 `workflow_dispatch` 传同一标签，只 `--clobber` 附件、不动正文
+- 新增 `scripts/release-notes.mjs`（`npm run release:notes`）：从 `docs/CHANGELOG.md` 抽取指定版本段落生成 Release 正文，与工作流同源，避免两处各写一份；缺小节或空小节直接失败
+- 新增 `docs/发布流程.md`：分发渠道与统计口径、一次性准备、常规发版命令、发布检查清单（代码与门禁 / 版本槽位 / 文档 / 分发 / 发布后验证）、GreasyFork 同步三种方式与口径说明、回滚与故障处理；`docs/项目规范.md` 升 V1.46 并新增 §10.4「发布渠道与 GreasyFork 镜像」
+- 明确 GreasyFork 只做镜像：站内安装由 GreasyFork 注入自己的更新地址，其安装量不回流 GitHub 附件下载量，对外统计仍以 Release 附件 `download_count` 为唯一口径
+- 无功能与词条变化，版本仍为 0.45.18
+
 ### 文档与仓库治理（不升版）
 
 - 仓库页 SEO/GEO：README 按「定义 → 与浏览器翻译对比 → 安装 → 使用 → 覆盖范围 → FAQ → 机器可读事实表」重构；新增 `CONTRIBUTING.md`、`CODE_OF_CONDUCT.md`、`SECURITY.md`、`CITATION.cff`、`llms.txt`、Issue / PR 模板、`docs/index.html` Pages 落地页（含 SoftwareApplication 与 FAQPage 结构化数据）、`docs/assets/social-preview.png`（1280×640）与 `docs/seo-geo.md`（基线、关键词矩阵、评估口径）

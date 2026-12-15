@@ -18,6 +18,7 @@
     "test:dom": "node scripts/dom-test.mjs",
     "version:sync": "node scripts/version.mjs sync",
     "version:check": "node scripts/version.mjs check",
+    "release:notes": "node scripts/release-notes.mjs",
     "collect": "node scripts/collect.mjs",
     "test": "npm run check && npm run test:dom"
   },

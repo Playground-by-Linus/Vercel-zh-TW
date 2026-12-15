@@ -191,6 +191,7 @@ npm test               # check + test:dom
 npm run collect        # 按内置 URL 清单采集公开页文案，未收录候选写入 .tmp/collected/
 npm run version:sync   # 从 VERSION 派生同步 package.json 与锁文件的版本槽位
 npm run version:check  # 校验全部版本展示位与 VERSION 一致
+npm run release:notes  # 从 CHANGELOG 生成 Release 正文（release.yml 同用）
 ```
 
 - 版本唯一权威：根目录 `VERSION`，构建时写入脚本头；README、`llms.txt`、`CITATION.cff` 与两个落地页为人工维护槽位。
@@ -234,10 +235,11 @@ dist/vercel-cn.user.js    构建产物（入库，Release 附件分发）
 完整台账见 [docs/tasks.md](docs/tasks.md)。建议阅读顺序：
 
 1. [docs/项目规范.md](docs/项目规范.md) — 约束性纲领：模块契约、词典写法、门禁、版本流程
-2. [docs/术语表.md](docs/术语表.md) — 权威译名与不译清单
-3. [docs/CHANGELOG.md](docs/CHANGELOG.md) — 按版本记录功能、修复与词条规模
-4. [docs/seo-geo.md](docs/seo-geo.md) — 仓库与落地页的 SEO / GEO 口径
-5. [docs/tasks-done.md](docs/tasks-done.md) — 已完成任务归档
+2. [docs/发布流程.md](docs/发布流程.md) — 发版操作手册：门禁、版本槽位、Release 工作流、GreasyFork 同步、发布检查清单与回滚
+3. [docs/术语表.md](docs/术语表.md) — 权威译名与不译清单
+4. [docs/CHANGELOG.md](docs/CHANGELOG.md) — 按版本记录功能、修复与词条规模
+5. [docs/seo-geo.md](docs/seo-geo.md) — 仓库与落地页的 SEO / GEO 口径
+6. [docs/tasks-done.md](docs/tasks-done.md) — 已完成任务归档
 
 其他入口：[llms.txt](llms.txt)（机器可读索引）、[Releases](https://github.com/sutchan/Vercel-cn/releases)、[Wiki](https://github.com/sutchan/Vercel-cn/wiki)、[项目主页](https://sutchan.github.io/Vercel-cn/)。
 

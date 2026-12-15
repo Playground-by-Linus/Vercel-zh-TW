@@ -521,3 +521,13 @@
 - [x] `scripts/modules.mjs` 在 `dict/project-settings` 之后登记 `dict/env`；`scripts/samples-pages.mjs` 补 14 条抽样用例；规范升 V1.45（新模块职责、子模块规模 32 个 = 30 业务域 + 2 动态规则、大小写键复用口径），目录树补 `src/dict/env.js` 行
 - [x] 版本槽位 `VERSION` 0.45.18 → `version:sync` → `install --package-lock-only` → `build`；README / `llms.txt` / `CITATION.cff` / 两个落地页 / `tasks.md` 手工槽位同步为 0.45.18 与 1952 条 / 32 个模块
 - [x] 门禁全绿：`check`（1952 词条 / 71 规则）、`version:check`、`test:dom`、`build`
+
+## 阶段一百零四：发布链路自动化与 GreasyFork 同步文档（不升版，2026-12-15）
+
+- [x] T-148 新增 `.github/workflows/release.yml`：`v*` 标签触发；先硬校验标签与 `VERSION` 完全一致（不一致直接失败），再跑 `check` / `test:dom` / `build` / `git diff --exit-code`；用 `scripts/release-notes.mjs` 从 CHANGELOG 抽正文建 Release，附件固定 `dist/vercel-cn.user.js`；最后回验 `releases/latest/download/vercel-cn.user.js` 返回 200 且字节数与产物一致
+- [x] 支持 `workflow_dispatch` 传入已存在标签重跑：Release 已存在时只 `gh release upload --clobber` 覆盖附件，不改正文、不动标签，作为附件上传失败后的补发通道
+- [x] 新增 `scripts/release-notes.mjs`（`npm run release:notes`）：按 `## [X.Y.Z]` 整段前缀匹配抽段落（避免 `0.45.1` 命中 `0.45.18`），缺小节或空小节即失败；Release 正文与 CHANGELOG 同源
+- [x] 新增 `docs/发布流程.md`：分发渠道与统计口径表、一次性准备、常规发版命令（含无 Actions 时的手工补发）、五组发布检查清单（代码门禁 / 版本槽位 / 文档 / 分发 / 发布后验证）、GreasyFork 同步三种方式（站内自动同步 / 手动更新 / 官方 CLI）与口径说明、回滚与故障处理表、命令速查
+- [x] 规范升 V1.46：§1 适用范围补 `release.yml`；§2 文档体系补 `docs/发布流程.md`；§4 目录树补 `scripts/release-notes.mjs`；§10.2 补第 8 步「打标签触发发布」；新增 §10.4「发布渠道与 GreasyFork 镜像」——GreasyFork 只做镜像，其安装量不回流 GitHub 附件计数，不为对齐互刷
+- [x] 文档同步：README 文档索引补「发布流程」并前置为第 2 条、开发命令补 `release:notes`；`docs/CHANGELOG.md` 增「发布链路自动化（不升版）」小节
+- [x] 无功能与词条变化，版本保持 0.45.18；门禁 `check`（1952 词条 / 71 规则）、`version:check`、`test:dom`、`build` 全绿
