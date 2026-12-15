@@ -539,3 +539,8 @@
 - [x] 安装地址由 GreasyFork 生成：`https://update.greasyfork.org/scripts/610969/Vercel%20中文翻译.user.js`；GreasyFork 会给站内安装注入自己的更新地址，其安装量不并入 GitHub Release 附件下载量
 - [x] README「安装」补 GreasyFork 入口与统计口径说明；`docs/发布流程.md` §5 按实测重写（自动同步 / 手动更新入口 / CLI / webhook 地址与事件对应），§1 渠道表、§2 准备表、发布后检查项同步
 - [x] `docs/CHANGELOG.md` 的「发布链路自动化（不升版）」小节补上架记录；无功能与词条变化，版本保持 0.45.18
+
+## 阶段一百零六：GreasyFork Listing 元信息优化（不升版，2026-12-15）
+
+- [x] T-150 `scripts/build.mjs` 脚本头补本地化双写：基础 `@name` / `@description` 改为英文，新增 `@name:zh-CN`、`@description:zh-CN` 承载「汉化 / 离线词典 / 简繁英切换 / 油猴」中文检索词；补 `@compatible chrome/edge/firefox/safari`；新增 `@supportURL`；修正 `@namespace` 由失效的 `github.com/vercel-cn/vercel-cn` 对齐为 `github.com/sutchan/Vercel-cn`；`@match` 与 `@grant none` 契约不变
+- [x] 门禁：`check`（1952 词条 / 71 规则）、`version:check`、`test:dom`、`build` 通过；无功能与词条变化，版本保持 0.45.18

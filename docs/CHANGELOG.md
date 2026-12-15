@@ -13,6 +13,11 @@
 
 ## [Unreleased]
 
+### Listing 元信息优化（不升版）
+
+- 脚本头本地化双写：基础 `@name` / `@description` 改英文，新增 `@name:zh-CN`、`@description:zh-CN` 承载「汉化 / 离线词典 / 简繁英切换 / 油猴」中文检索词；补 `@compatible chrome/edge/firefox/safari` 与 `@supportURL`
+- 修正 `@namespace`：由失效的 `github.com/vercel-cn/vercel-cn` 对齐为 `github.com/sutchan/Vercel-cn`；`@match`、`@grant none` 与词典规模不变，版本仍为 0.45.18
+
 ### 发布链路自动化（不升版）
 
 - **已在 GreasyFork 上架**：脚本 `610969`（<https://greasyfork.org/zh-CN/scripts/610969>），v0.45.18 / 270.3 KB / MIT / 语言简体中文；「源代码同步」指向 `raw.githubusercontent.com/sutchan/Vercel-cn/main/dist/vercel-cn.user.js`，模式「自动」，实测同步成功（同版本提示「未发现更新」）

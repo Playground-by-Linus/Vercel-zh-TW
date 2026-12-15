@@ -19,15 +19,22 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 // 生成脚本头（@version 来自根目录 VERSION）
 function header(version) {
   return `// ==UserScript==
-// @name         Vercel 中文翻译
-// @namespace    https://github.com/vercel-cn/vercel-cn
+// @name         Vercel Chinese Translator
+// @name:zh-CN  Vercel 汉化脚本（离线词典·简繁英切换）
+// @namespace    https://github.com/sutchan/Vercel-cn
 // @homepageURL  https://github.com/sutchan/Vercel-cn
+// @supportURL   https://github.com/sutchan/Vercel-cn/issues
 // @downloadURL  https://github.com/sutchan/Vercel-cn/releases/latest/download/vercel-cn.user.js
 // @updateURL    https://github.com/sutchan/Vercel-cn/releases/latest/download/vercel-cn.user.js
 // @version      ${version}
-// @description  将 vercel.com 的英文界面实时翻译为中文（支持简体/繁体/英文切换，可开关）
+// @description  Localizes the vercel.com dashboard UI into Simplified/Traditional Chinese with an offline built-in dictionary; no network requests, fully reversible, follows dynamic SPA rendering. Project names, commits, build logs and code stay untouched.
+// @description:zh-CN  Vercel 控制台汉化油猴脚本：内置离线本地词典，零网络请求，只翻界面、不翻项目名、提交信息、构建日志与代码；支持简体/繁体/English 一键切换与还原，SPA 动态页面自动跟随。
 // @author       sutchan
 // @license      MIT
+// @compatible   chrome
+// @compatible   edge
+// @compatible   firefox
+// @compatible   safari
 // @match        https://vercel.com/*
 // @match        https://*.vercel.com/*
 // @run-at       document-idle
