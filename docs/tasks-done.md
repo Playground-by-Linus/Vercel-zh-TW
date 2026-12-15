@@ -531,3 +531,11 @@
 - [x] 规范升 V1.46：§1 适用范围补 `release.yml`；§2 文档体系补 `docs/发布流程.md`；§4 目录树补 `scripts/release-notes.mjs`；§10.2 补第 8 步「打标签触发发布」；新增 §10.4「发布渠道与 GreasyFork 镜像」——GreasyFork 只做镜像，其安装量不回流 GitHub 附件计数，不为对齐互刷
 - [x] 文档同步：README 文档索引补「发布流程」并前置为第 2 条、开发命令补 `release:notes`；`docs/CHANGELOG.md` 增「发布链路自动化（不升版）」小节
 - [x] 无功能与词条变化，版本保持 0.45.18；门禁 `check`（1952 词条 / 71 规则）、`version:check`、`test:dom`、`build` 全绿
+
+## 阶段一百零五：GreasyFork 上架与自动同步（不升版，2026-12-15）
+
+- [x] T-149 在 GreasyFork 发布「Vercel 中文翻译」（脚本 ID 610969，作者 SutCN）：上传 `dist/vercel-cn.user.js`（270.3 KB）、语言 zh-CN、公开用户脚本、MIT，附 HTML 版介绍（特点 / 使用 / 现状 / 链接 / 免责）
+- [x] 脚本管理页「源代码同步」配置为自动：`https://raw.githubusercontent.com/sutchan/Vercel-cn/main/dist/vercel-cn.user.js`；点「更新设置并立即同步」返回「脚本已同步，但未发现更新」（同版本，符合预期），webhook-info 页已列出该脚本为「自动 同步」
+- [x] 安装地址由 GreasyFork 生成：`https://update.greasyfork.org/scripts/610969/Vercel%20中文翻译.user.js`；GreasyFork 会给站内安装注入自己的更新地址，其安装量不并入 GitHub Release 附件下载量
+- [x] README「安装」补 GreasyFork 入口与统计口径说明；`docs/发布流程.md` §5 按实测重写（自动同步 / 手动更新入口 / CLI / webhook 地址与事件对应），§1 渠道表、§2 准备表、发布后检查项同步
+- [x] `docs/CHANGELOG.md` 的「发布链路自动化（不升版）」小节补上架记录；无功能与词条变化，版本保持 0.45.18

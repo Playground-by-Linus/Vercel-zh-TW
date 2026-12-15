@@ -15,6 +15,9 @@
 
 ### 发布链路自动化（不升版）
 
+- **已在 GreasyFork 上架**：脚本 `610969`（<https://greasyfork.org/zh-CN/scripts/610969>），v0.45.18 / 270.3 KB / MIT / 语言简体中文；「源代码同步」指向 `raw.githubusercontent.com/sutchan/Vercel-cn/main/dist/vercel-cn.user.js`，模式「自动」，实测同步成功（同版本提示「未发现更新」）
+- README「安装」补 GreasyFork 入口，并注明其安装量计入 GreasyFork 自身统计、不并入 GitHub 下载量；`docs/发布流程.md` §5 按实测流程重写（同步源、手动更新入口 `/scripts/610969/versions/new`、CLI、webhook 地址 `https://api.greasyfork.org/zh-CN/users/1520546-sutcn/webhook` 与事件类型对应关系）
+
 - 新增 `.github/workflows/release.yml`：推送 `v*` 标签即发布——先校验标签与 `VERSION` 完全一致，再重跑 `check` / `test:dom` / `build` / `git diff --exit-code`，从 CHANGELOG 抽正文建 Release 并上传 `dist/vercel-cn.user.js`（附件名固定 `vercel-cn.user.js`），最后回验 `releases/latest/download/...` 返回 200 且字节数与产物一致；附件需重传时用 `workflow_dispatch` 传同一标签，只 `--clobber` 附件、不动正文
 - 新增 `scripts/release-notes.mjs`（`npm run release:notes`）：从 `docs/CHANGELOG.md` 抽取指定版本段落生成 Release 正文，与工作流同源，避免两处各写一份；缺小节或空小节直接失败
 - 新增 `docs/发布流程.md`：分发渠道与统计口径、一次性准备、常规发版命令、发布检查清单（代码与门禁 / 版本槽位 / 文档 / 分发 / 发布后验证）、GreasyFork 同步三种方式与口径说明、回滚与故障处理；`docs/项目规范.md` 升 V1.46 并新增 §10.4「发布渠道与 GreasyFork 镜像」

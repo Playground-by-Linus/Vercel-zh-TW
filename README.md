@@ -82,6 +82,8 @@ Vercel 控制台只有英文界面，而浏览器自带的整页翻译会连构�
 
 链接指向最新 Release 的脚本附件，每次安装与油猴自动更新都会被 GitHub 计入下载量；仓库徽章与展示页读取同一口径。镜像链接（不计入统计）：`https://raw.githubusercontent.com/sutchan/Vercel-cn/main/dist/vercel-cn.user.js`。
 
+也可以在 GreasyFork 安装：[Vercel 中文翻译 · Greasy Fork](https://greasyfork.org/zh-CN/scripts/610969)。GreasyFork 会给站内安装的脚本注入自己的更新地址，其安装量计入 GreasyFork 自身统计，不并入上面的 GitHub 下载量。
+
 ### 手动安装（备用）
 
 1. 打开 [`dist/vercel-cn.user.js`](dist/vercel-cn.user.js)，点击右上角 **Download raw file**。
