@@ -1,7 +1,7 @@
 /**
  * 翻译抽样用例（第 2 部分：设置页 / 活动页 / 定价与结账 / 域名筛选）
  * path: scripts/samples-pages.mjs
- * version: 0.45.2
+ * version: 0.45.19
  *
  * 由 scripts/samples.mjs 聚合导出；新增设置类词条用例请追加到此文件。
  */
@@ -42,7 +42,7 @@ export const SAMPLES_PAGES = [
   ['No build queuing by default', 'zh-CN', '默认无需排队构建'],
   ['Collaborate with your team', 'zh-TW', '與團隊協作'],
   ['Investigate issues and manage your infrastructure', 'zh-CN', '排查问题并管理你的基础设施'],
-  ['Cold start prevention and skew protection', 'zh-TW', '冷啟動預防與版本偏差保護'],
+  ['Cold start prevention and skew protection', 'zh-TW', '冷啟動預防與版本偏移保護'],
   ['Custom rules and rate limiting', 'zh-CN', '自定义规则与速率限制'],
   ['Faster builds that dynamically scale to your needs', 'zh-TW', '依需求動態擴充的更快速建置'],
   ['SAML SSO, HIPAA BAA, and more', 'zh-CN', 'SAML 单点登录、HIPAA BAA 等'],

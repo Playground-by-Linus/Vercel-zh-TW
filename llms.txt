@@ -17,28 +17,28 @@
 
 ## Docs
 
-- [README](https://github.com/sutchan/Vercel-cn/blob/main/README.md)：项目简介、功能、安装、使用与常见问题
-- [安装脚本](https://github.com/sutchan/Vercel-cn/releases/latest/download/vercel-cn.user.js)：Tampermonkey 一键安装地址（计入下载统计；`raw.githubusercontent.com` 仅作镜像，不计入统计）
-- [变更日志](https://github.com/sutchan/Vercel-cn/blob/main/docs/CHANGELOG.md)：按版本记录功能与词条规模
-- [项目规范](https://github.com/sutchan/Vercel-cn/blob/main/docs/项目规范.md)：模块契约、质量门禁与版本流程
-- [术语表](https://github.com/sutchan/Vercel-cn/blob/main/docs/术语表.md)：权威译名口径与不译清单
-- [贡献指南](https://github.com/sutchan/Vercel-cn/blob/main/.github/CONTRIBUTING.md)
-- [行为准则](https://github.com/sutchan/Vercel-cn/blob/main/.github/CODE_OF_CONDUCT.md)
-- [安全策略](https://github.com/sutchan/Vercel-cn/blob/main/.github/SECURITY.md)
-- [项目主页](https://sutchan.github.io/Vercel-cn/)：GitHub Pages 落地页，含 title / canonical / OG 与 JSON-LD 结构化数据
-- [SEO/GEO 方案](https://github.com/sutchan/Vercel-cn/blob/main/docs/seo-geo.md)：关键词矩阵、各位置方案与评估口径
-- [Next.js 迁移方案与 Blob 选型](https://github.com/sutchan/Vercel-cn/blob/main/docs/nextjs-migration.md)：展示页迁移目标结构、选型理由、数据 Blob 适配判定与建议
+- [README](https://github.com/sutchan/Vercel-CN/blob/main/README.md)：项目简介、功能、安装、使用与常见问题
+- [安装脚本](https://github.com/sutchan/Vercel-CN/releases/latest/download/vercel-cn.user.js)：Tampermonkey 一键安装地址（计入下载统计；`raw.githubusercontent.com` 仅作镜像，不计入统计）
+- [变更日志](https://github.com/sutchan/Vercel-CN/blob/main/docs/CHANGELOG.md)：按版本记录功能与词条规模
+- [项目规范](https://github.com/sutchan/Vercel-CN/blob/main/docs/项目规范.md)：模块契约、质量门禁与版本流程
+- [术语表](https://github.com/sutchan/Vercel-CN/blob/main/docs/术语表.md)：权威译名口径与不译清单
+- [贡献指南](https://github.com/sutchan/Vercel-CN/blob/main/.github/CONTRIBUTING.md)
+- [行为准则](https://github.com/sutchan/Vercel-CN/blob/main/.github/CODE_OF_CONDUCT.md)
+- [安全策略](https://github.com/sutchan/Vercel-CN/blob/main/.github/SECURITY.md)
+- [项目主页](https://sutchan.github.io/Vercel-CN/)：GitHub Pages 落地页，含 title / canonical / OG 与 JSON-LD 结构化数据
+- [SEO/GEO 方案](https://github.com/sutchan/Vercel-CN/blob/main/docs/seo-geo.md)：关键词矩阵、各位置方案与评估口径
+- [Next.js 迁移方案与 Blob 选型](https://github.com/sutchan/Vercel-CN/blob/main/docs/nextjs-migration.md)：展示页迁移目标结构、选型理由、数据 Blob 适配判定与建议
 
 ## Wiki
 
-- [Wiki 首页](https://github.com/sutchan/Vercel-cn/wiki)：5 页，含「安装与使用」「常见问题」「术语速查」「开发与门禁」，页面链接以 Wiki 侧栏导航为准
+- [Wiki 首页](https://github.com/sutchan/Vercel-CN/wiki)：5 页，含「安装与使用」「常见问题」「术语速查」「开发与门禁」，页面链接以 Wiki 侧栏导航为准
 
 ## Releases
 
-- [发布记录](https://github.com/sutchan/Vercel-cn/releases)：按版本倒序列出各次 Release 的发布说明与安装附件（当前版本以仓库根目录 `VERSION` 与 `docs/CHANGELOG.md` 为准）
+- [发布记录](https://github.com/sutchan/Vercel-CN/releases)：按版本倒序列出各次 Release 的发布说明与安装附件（当前版本以仓库根目录 `VERSION` 与 `docs/CHANGELOG.md` 为准）
 
 ## Optional
 
-- [任务清单](https://github.com/sutchan/Vercel-cn/blob/main/docs/tasks.md)：未完成任务与 backlog
-- [已完成任务](https://github.com/sutchan/Vercel-cn/blob/main/docs/tasks-done.md)
-- [引用信息](https://github.com/sutchan/Vercel-cn/blob/main/CITATION.cff)
+- [任务清单](https://github.com/sutchan/Vercel-CN/blob/main/docs/tasks.md)：未完成任务与 backlog
+- [已完成任务](https://github.com/sutchan/Vercel-CN/blob/main/docs/tasks-done.md)
+- [引用信息](https://github.com/sutchan/Vercel-CN/blob/main/CITATION.cff)

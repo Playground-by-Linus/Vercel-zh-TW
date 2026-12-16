@@ -1,7 +1,7 @@
 /**
  * Vercel 中文翻译油猴脚本 — 词典子模块：定价页权益清单
  * path: src/dict/pricing.js
- * version: 0.45.2
+ * version: 0.45.19
  *
  * 覆盖 vercel.com 定价卡的「What's included」标题、各功能副标与页脚链接；
  * 功能标题（固定费率 CDN / 免费域名 等）已在 dict-billing 覆盖，此处只补副标。
@@ -25,8 +25,8 @@
       'zh-TW': '排查問題並管理你的基礎設施',
     },
     'Cold start prevention and skew protection': {
-      'zh-CN': '冷启动预防与版本偏差保护',
-      'zh-TW': '冷啟動預防與版本偏差保護',
+      'zh-CN': '冷启动预防与版本偏移保护',
+      'zh-TW': '冷啟動預防與版本偏移保護',
     },
     'Advanced monitoring and longer retention': {
       'zh-CN': '高级监控与更长的数据保留期',

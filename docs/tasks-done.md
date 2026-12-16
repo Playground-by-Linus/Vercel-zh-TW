@@ -535,14 +535,26 @@
 ## 阶段一百零五：GreasyFork 上架与自动同步（不升版，2026-12-15）
 
 - [x] T-149 在 GreasyFork 发布「Vercel 中文翻译」（脚本 ID 610969，作者 SutCN）：上传 `dist/vercel-cn.user.js`（270.3 KB）、语言 zh-CN、公开用户脚本、MIT，附 HTML 版介绍（特点 / 使用 / 现状 / 链接 / 免责）
-- [x] 脚本管理页「源代码同步」配置为自动：`https://raw.githubusercontent.com/sutchan/Vercel-cn/main/dist/vercel-cn.user.js`；点「更新设置并立即同步」返回「脚本已同步，但未发现更新」（同版本，符合预期），webhook-info 页已列出该脚本为「自动 同步」
+- [x] 脚本管理页「源代码同步」配置为自动：`https://raw.githubusercontent.com/sutchan/Vercel-CN/main/dist/vercel-cn.user.js`；点「更新设置并立即同步」返回「脚本已同步，但未发现更新」（同版本，符合预期），webhook-info 页已列出该脚本为「自动 同步」
 - [x] 安装地址由 GreasyFork 生成：`https://update.greasyfork.org/scripts/610969/Vercel%20中文翻译.user.js`；GreasyFork 会给站内安装注入自己的更新地址，其安装量不并入 GitHub Release 附件下载量
 - [x] README「安装」补 GreasyFork 入口与统计口径说明；`docs/发布流程.md` §5 按实测重写（自动同步 / 手动更新入口 / CLI / webhook 地址与事件对应），§1 渠道表、§2 准备表、发布后检查项同步
 - [x] `docs/CHANGELOG.md` 的「发布链路自动化（不升版）」小节补上架记录；无功能与词条变化，版本保持 0.45.18
 
 ## 阶段一百零六：GreasyFork Listing 元信息优化（不升版，2026-12-15）
 
-- [x] T-150 `scripts/build.mjs` 脚本头本地化：基础 `@name` / `@description` 用中文承载「汉化 / 离线词典 / 简繁英切换 / 油猴」检索词，新增 `@name:en` / `@description:en` 英文兜底；补 `@compatible chrome/edge/firefox/safari`；新增 `@supportURL`；修正 `@namespace` 由失效的 `github.com/vercel-cn/vercel-cn` 对齐为 `github.com/sutchan/Vercel-cn`；`@match` 与 `@grant none` 契约不变
+- [x] T-150 `scripts/build.mjs` 脚本头本地化：基础 `@name` / `@description` 用中文承载「汉化 / 离线词典 / 简繁英切换 / 油猴」检索词，新增 `@name:en` / `@description:en` 英文兜底；补 `@compatible chrome/edge/firefox/safari`；新增 `@supportURL`；修正 `@namespace` 由失效的 `github.com/vercel-cn/vercel-cn` 对齐为 `github.com/sutchan/Vercel-CN`；`@match` 与 `@grant none` 契约不变
 - [x] 门禁：`check`（1952 词条 / 71 规则）、`version:check`、`test:dom`、`build` 通过；无功能与词条变化，版本保持 0.45.18
 - [x] T-151 仓库 README / 机器可读槽位关键词对齐（不升版）：README 首屏标语、banner alt、事实表项目名、`package.json` 描述、`llms.txt`、`CITATION.cff` 与 `site/`、`docs/` 落地页的 title / OG / JSON-LD 名称对齐 GF 新中文名「Vercel 汉化脚本（离线词典·简繁英切换）」与英文 Vercel Chinese Translator；关键词补「离线词典 / 简繁英切换」
 - [x] 门禁：`build` / `check`（1952 / 71）/ `version:check` / `test:dom` 通过；产物无漂移，版本保持 0.45.18
+
+## 阶段一百零七：全仓审查收口（v0.45.19，2026-12-16）
+
+- [x] T-150 全仓审查：四道门禁（`check` / `version:check` / `test:dom` / `build`）本机全绿、源文件无超 200 行、无待办残留；问题集中在分发链路而非代码本体
+- [x] 仓库 URL 统一：GitHub 侧已改名 `Vercel-CN`，仓库内仍写 `Vercel-cn`，共 90 处 / 19 个文件（README、`llms.txt`、`CITATION.cff`、`package.json`、两个落地页、`.github/` 与 `docs/`）改为现名；其中 `sutchan.github.io/Vercel-cn/` 实测 404（Pages 路径随仓库名变更），改后 200；`github.com` / `raw` / `shields.io` 本靠 301 兜底，现不再依赖隐式重定向
+- [x] 新增 `scripts/landing-check.mjs`（`npm run check:landing`）：两落地页版本号、词条 / 规则 / 子模块数字、仓库现名统一校验；校验前剔除 `<svg>` 块，避免 path 坐标串（`1.5 1.5`）被小数点串联误判为 SemVer；用「改数字 / 改版本」两处人工注入验证过能真实拦下
+- [x] 门禁补位：`check.yml` 与 `release.yml` 增加 `npm run version:check` 与 `npm run check:landing`，CI 顺序固定为 `check → version:check → test:dom → check:landing → build → git diff --exit-code`
+- [x] 术语统一：`dict/pricing.js`「冷启动预防与版本偏差保护」改为「版本偏移保护」，与术语表、`functions.js`、`product.js` 一致，简繁同步；`samples-pages.mjs` 用例跟进
+- [x] 关闭 backlog「GitHub About 词典条数复核」：About 已是 1952 条 / 71 规则，与实测一致
+- [x] 版本槽位：`VERSION` 0.45.18 → 0.45.19，`version:sync` + `build` 派生 package / 锁文件 / 产物；README、`tasks.md`、`CITATION.cff`、两个落地页 5 个手工位人工同步
+- [x] 规范升 V1.47（§9 门禁四项变八项、目录树补 `landing-check.mjs`）；`docs/发布流程.md` §3.2 / §3.6 补门禁命令并写明「别只提交不打标签」的 `latest` 依赖与 12 个版本的踩坑
+- [x] 门禁：`check`（1952 / 71）、`version:check`、`check:landing`、`test:dom`、`build` 全绿

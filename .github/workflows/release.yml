@@ -54,10 +54,12 @@ jobs:
 
       - run: npm ci
 
-      - name: 门禁（校验 / DOM 回归 / 构建可复现）
+      - name: 门禁（校验 / 版本槽位 / 展示页 / DOM 回归 / 构建可复现）
         run: |
           npm run check
+          npm run version:check
           npm run test:dom
+          npm run check:landing
           npm run build
           git diff --exit-code
 
@@ -87,7 +89,7 @@ jobs:
           TAG: ${{ steps.meta.outputs.tag }}
         run: |
           set -euo pipefail
-          URL="https://github.com/sutchan/Vercel-cn/releases/latest/download/vercel-cn.user.js"
+          URL="https://github.com/sutchan/Vercel-CN/releases/latest/download/vercel-cn.user.js"
           LOCAL="$(wc -c < dist/vercel-cn.user.js | tr -d ' ')"
           CODE=""
           for i in 1 2 3 4 5 6; do

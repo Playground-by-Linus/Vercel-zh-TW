@@ -1,14 +1,14 @@
 {
   "name": "vercel-cn",
-  "version": "0.45.18",
+  "version": "0.45.19",
   "description": "Vercel 汉化脚本（离线词典·简繁英切换）：内置离线本地词典，零网络请求，只翻界面不翻项目名、提交信息、构建日志与代码的 Tampermonkey 油猴脚本",
   "type": "module",
   "private": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/sutchan/Vercel-cn.git"
+    "url": "https://github.com/sutchan/Vercel-CN.git"
   },
-  "homepage": "https://github.com/sutchan/Vercel-cn#readme",
+  "homepage": "https://github.com/sutchan/Vercel-CN#readme",
   "engines": {
     "node": "22.x"
   },
@@ -18,6 +18,7 @@
     "test:dom": "node scripts/dom-test.mjs",
     "version:sync": "node scripts/version.mjs sync",
     "version:check": "node scripts/version.mjs check",
+    "check:landing": "node scripts/landing-check.mjs",
     "release:notes": "node scripts/release-notes.mjs",
     "collect": "node scripts/collect.mjs",
     "test": "npm run check && npm run test:dom"

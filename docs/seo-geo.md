@@ -1,6 +1,6 @@
 # 仓库页 SEO / GEO 优化方案（Vercel-cn）
 
-> 适用范围：`https://github.com/sutchan/Vercel-cn` 仓库页与其对外可索引内容（README、Releases、Wiki、GitHub Pages 落地页）。
+> 适用范围：`https://github.com/sutchan/Vercel-CN` 仓库页与其对外可索引内容（README、Releases、Wiki、GitHub Pages 落地页）。
 > 更新时间：2026-12-08（文档同步复核；线上配置与 2026-12-07 一致）｜ 对应版本：0.29.3（历史基线快照，仅代表本文撰写时的对照状态；当前版本以仓库根目录 `VERSION` 为准。本文为文档改动，不升版本号）
 
 ## 1. 目标与定位
@@ -17,7 +17,7 @@
 
 | 项目 | 优化前状态 | 核验方式 |
 |---|---|---|
-| 页面标题（title） | `GitHub - sutchan/Vercel-cn: Tampermonkey userscript for translating vercel.com to Chinese · GitHub` | 抓取页面 `<title>` |
+| 页面标题（title） | `GitHub - sutchan/Vercel-CN: Tampermonkey userscript for translating vercel.com to Chinese · GitHub` | 抓取页面 `<title>` |
 | About 描述 | `Tampermonkey userscript for translating vercel.com to Chinese`（纯英文，无中文关键词） | 页面 About 区 |
 | Topics | 空（页面无 topic 标签） | 页面 About 区无可点击 topic |
 | Website 字段 | 空 | About 区无外链 |
@@ -76,7 +76,7 @@
 
 ### 4.4 Website 字段
 
-指向 GitHub Pages 落地页 `https://sutchan.github.io/Vercel-cn/`。理由：About 区的外链是少数可被搜索引擎抓取的「站外入口」，落地页可承载完整的 title / description / OG / JSON-LD，而仓库页本身无法自定义 meta。
+指向 GitHub Pages 落地页 `https://sutchan.github.io/Vercel-CN/`。理由：About 区的外链是少数可被搜索引擎抓取的「站外入口」，落地页可承载完整的 title / description / OG / JSON-LD，而仓库页本身无法自定义 meta。
 
 ### 4.5 README 结构（SEO 与 GEO 的共同载体）
 
@@ -190,7 +190,7 @@ file docs/assets/social-preview.png   # macOS/Linux
 - **GitHub Insights → Traffic**：对比优化前 14 天与优化后 14 天的 `Views`、`Unique visitors`、`Clones`、`Referring sites`；
 - **GitHub 站内搜索**：分别搜 `vercel 中文`、`vercel 汉化`、`tampermonkey vercel`、`vercel chinese`，记录本仓库出现的名次（前 10 记为命中）；
 - **外部搜索**（可选，需 Search Console 或手动抽查）：Google / Bing 搜 `site:github.com sutchan vercel 中文`，记录是否出现富摘要（描述即摘要）；
-- **落地页**（若启用 Pages）：Search Console 提交 `https://sutchan.github.io/Vercel-cn/`，观察「已编入索引」与查询词。
+- **落地页**（若启用 Pages）：Search Console 提交 `https://sutchan.github.io/Vercel-CN/`，观察「已编入索引」与查询词。
 
 ### 6.4 生成式引擎引用探针
 
@@ -209,10 +209,10 @@ file docs/assets/social-preview.png   # macOS/Linux
 
 | 指标 | 优化前 | 优化后 | 采集日期 |
 |---|---|---|---|
-| 页面 title | 纯英文描述 | 中英双语描述（`GitHub - sutchan/Vercel-cn: 把 vercel.com 界面… · GitHub`） | 2026-12-07 |
+| 页面 title | 纯英文描述 | 中英双语描述（`GitHub - sutchan/Vercel-CN: 把 vercel.com 界面… · GitHub`） | 2026-12-07 |
 | About 描述 | 纯英文 | 中英双语，中文关键词前置（含「中文翻译 / 油猴脚本 / 1529 条离线词典」） | 2026-12-07（词条数已增长，线上 About 数值待按当前口径复核，见 `docs/tasks.md` backlog） |
 | Topics 数量 | 0 | 15 | 2026-12-07 |
-| Website 字段 | 空 | https://sutchan.github.io/Vercel-cn/ | 2026-12-07 |
+| Website 字段 | 空 | https://sutchan.github.io/Vercel-CN/ | 2026-12-07 |
 | Social preview | 默认 | 自制 1280×640 卡片（Settings 预览已生效） | 2026-12-07 |
 | README 二级标题数 | 11 | 14（另有 5 个三级标题） | 2026-12-07 |
 | 治理文件数量 | 1（LICENSE） | 6（+CONTRIBUTING/CoC/SECURITY/CITATION/llms.txt） | 2026-12-07 |

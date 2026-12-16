@@ -8,23 +8,23 @@
 本地词典 · 零网络请求 · 简 / 繁 / EN 三态 · 动态页面跟随 · 一键还原
 
 <p>
-  <a href="https://github.com/sutchan/Vercel-cn/releases/latest/download/vercel-cn.user.js">
+  <a href="https://github.com/sutchan/Vercel-CN/releases/latest/download/vercel-cn.user.js">
     <img src="docs/assets/install-button.svg" alt="一键安装 vercel-cn.user.js" width="340">
   </a>
 </p>
 
-[![Version](https://img.shields.io/github/package-json/v/sutchan/Vercel-cn?style=flat-square&color=000000)](VERSION)
+[![Version](https://img.shields.io/github/package-json/v/sutchan/Vercel-CN?style=flat-square&color=000000)](VERSION)
 [![License](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
 [![Tampermonkey](https://img.shields.io/badge/Tampermonkey-userscript-f27b0b?style=flat-square)](https://www.tampermonkey.net/)
 [![Network](https://img.shields.io/badge/network-0%20requests-1DBF73?style=flat-square)](#隐私与安全)
 [![Node](https://img.shields.io/badge/Node.js-22.x-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#开发)
-[![安装下载量](https://img.shields.io/github/downloads/sutchan/Vercel-cn/total?style=flat-square&label=%E5%AE%89%E8%A3%85%E4%B8%8B%E8%BD%BD%E9%87%8F&color=ff6a00)](https://github.com/sutchan/Vercel-cn/releases)
+[![安装下载量](https://img.shields.io/github/downloads/sutchan/Vercel-CN/total?style=flat-square&label=%E5%AE%89%E8%A3%85%E4%B8%8B%E8%BD%BD%E9%87%8F&color=ff6a00)](https://github.com/sutchan/Vercel-CN/releases)
 
-[安装](#安装) · [效果](#效果) · [覆盖范围](#覆盖范围) · [工作原理](#工作原理) · [常见问题](#常见问题) · [文档](#文档) · [反馈](https://github.com/sutchan/Vercel-cn/issues)
+[安装](#安装) · [效果](#效果) · [覆盖范围](#覆盖范围) · [工作原理](#工作原理) · [常见问题](#常见问题) · [文档](#文档) · [反馈](https://github.com/sutchan/Vercel-CN/issues)
 
 </div>
 
-当前版本 **0.45.18**（词典 1952 条 / 动态规则 71 条 · 32 个词典子模块：30 个业务域 + 2 个动态规则）
+当前版本 **0.45.19**（词典 1952 条 / 动态规则 71 条 · 32 个词典子模块：30 个业务域 + 2 个动态规则）
 
 Vercel 控制台只有英文界面，而浏览器自带的整页翻译会连构建日志、终端命令、代码块和品牌名一起改写。**Vercel-cn** 换一种做法：只维护一份人工校对的界面词典，在 DOM 层精确替换稳定 UI 文案；代码、表单值和用户内容保持原样，关掉开关即逐字还原。
 
@@ -78,9 +78,9 @@ Vercel 控制台只有英文界面，而浏览器自带的整页翻译会连构�
 
 先安装 [Tampermonkey](https://www.tampermonkey.net/)（Chrome / Edge / Firefox / Safari），然后点击：
 
-**[⚡ 一键安装 vercel-cn.user.js](https://github.com/sutchan/Vercel-cn/releases/latest/download/vercel-cn.user.js)**
+**[⚡ 一键安装 vercel-cn.user.js](https://github.com/sutchan/Vercel-CN/releases/latest/download/vercel-cn.user.js)**
 
-链接指向最新 Release 的脚本附件，每次安装与油猴自动更新都会被 GitHub 计入下载量；仓库徽章与展示页读取同一口径。镜像链接（不计入统计）：`https://raw.githubusercontent.com/sutchan/Vercel-cn/main/dist/vercel-cn.user.js`。
+链接指向最新 Release 的脚本附件，每次安装与油猴自动更新都会被 GitHub 计入下载量；仓库徽章与展示页读取同一口径。镜像链接（不计入统计）：`https://raw.githubusercontent.com/sutchan/Vercel-CN/main/dist/vercel-cn.user.js`。
 
 也可以在 GreasyFork 安装：[Vercel 中文翻译 · Greasy Fork](https://greasyfork.org/zh-CN/scripts/610969)。GreasyFork 会给站内安装的脚本注入自己的更新地址，其安装量计入 GreasyFork 自身统计，不并入上面的 GitHub 下载量。
 
@@ -93,7 +93,7 @@ Vercel 控制台只有英文界面，而浏览器自带的整页翻译会连构�
 ### 从源码构建
 
 ```bash
-git clone https://github.com/sutchan/Vercel-cn.git
+git clone https://github.com/sutchan/Vercel-CN.git
 cd Vercel-cn
 npm run build
 ```
@@ -107,7 +107,7 @@ npm run build
 展示页在 `site/`（单文件 HTML + 本地图片，零构建、零外部依赖）：功能卡片、面板截图、三步安装、运行约束、FAQ，以及**安装下载量 / GitHub Stars** 实时统计。
 
 - 统计口径：GitHub Release 中 `vercel-cn.user.js` 附件的累计下载次数（GitHub API 读取，页面本地缓存 10 分钟，离线或限流时保留上次值）。
-- 部署到 Vercel：`New Project → Import sutchan/Vercel-cn → Framework Preset: Other`，根目录 `vercel.json` 已设 `"outputDirectory": "site"`，无需构建命令；若把 Root Directory 设为 `site`，则由 `site/vercel.json` 提供 clean URLs 与静态资源缓存头。
+- 部署到 Vercel：`New Project → Import sutchan/Vercel-CN → Framework Preset: Other`，根目录 `vercel.json` 已设 `"outputDirectory": "site"`，无需构建命令；若把 Root Directory 设为 `site`，则由 `site/vercel.json` 提供 clean URLs 与静态资源缓存头。
 - 部署完成后把正式域名回填到本文件、`site/index.html`（`og:url` / JSON-LD）与 `docs/seo-geo.md` §6.5，保证三处一致。
 
 ## 使用
@@ -174,7 +174,7 @@ npm run build
 | 是否可逆 | 是，关闭开关或切回 English 即逐字还原 |
 | 安装方式 | Tampermonkey 打开 Release 脚本附件链接，或本地 `npm run build` 后导入 |
 | 许可证 | MIT |
-| 版本 | 0.45.18（见 `VERSION`） |
+| 版本 | 0.45.19（见 `VERSION`） |
 | 维护者 | sutchan |
 | 与 Vercel 关系 | 非官方，无隶属关系，仅做界面中文化 |
 
@@ -243,7 +243,7 @@ dist/vercel-cn.user.js    构建产物（入库，Release 附件分发）
 5. [docs/seo-geo.md](docs/seo-geo.md) — 仓库与落地页的 SEO / GEO 口径
 6. [docs/tasks-done.md](docs/tasks-done.md) — 已完成任务归档
 
-其他入口：[llms.txt](llms.txt)（机器可读索引）、[Releases](https://github.com/sutchan/Vercel-cn/releases)、[Wiki](https://github.com/sutchan/Vercel-cn/wiki)、[项目主页](https://sutchan.github.io/Vercel-cn/)。
+其他入口：[llms.txt](llms.txt)（机器可读索引）、[Releases](https://github.com/sutchan/Vercel-CN/releases)、[Wiki](https://github.com/sutchan/Vercel-CN/wiki)、[项目主页](https://sutchan.github.io/Vercel-CN/)。
 
 ## 已知限制
 
@@ -262,7 +262,7 @@ dist/vercel-cn.user.js    构建产物（入库，Release 附件分发）
 确认已用桌面浏览器打开安装链接，且 Tampermonkey 已启用；若 Release 链接打不开，请改用上面的「手动安装」。
 
 **部分文案仍是英文？**
-词典未覆盖的文案保持原文（不凭印象造词，见[项目规范](docs/项目规范.md)）；表单 `value`、代码块与富文本按设计不翻译。可在 [Issue](https://github.com/sutchan/Vercel-cn/issues/new/choose) 中附截图反馈。
+词典未覆盖的文案保持原文（不凭印象造词，见[项目规范](docs/项目规范.md)）；表单 `value`、代码块与富文本按设计不翻译。可在 [Issue](https://github.com/sutchan/Vercel-CN/issues/new/choose) 中附截图反馈。
 
 **面板挡住了页面内容？**
 按住标题栏拖到合适位置，或点 `−` 收起为小胶囊；两种状态的偏好都会被记住。

@@ -15,7 +15,7 @@
 - 部署：根 `vercel.json` 设 `"outputDirectory": "site"`，`cleanUrls`；`site/vercel.json` 配静态资源长缓存头。
 
 ### 1.2 另一个静态页（GitHub Pages 落地页）
-- `docs/index.html`：GitHub Pages 落地页，`canonical` 指向 `https://sutchan.github.io/Vercel-cn/`，承载完整 meta / OG / JSON-LD。**与 Vercel 展示页是两套部署口径，本次迁移默认不动它。**
+- `docs/index.html`：GitHub Pages 落地页，`canonical` 指向 `https://sutchan.github.io/Vercel-CN/`，承载完整 meta / OG / JSON-LD。**与 Vercel 展示页是两套部署口径，本次迁移默认不动它。**
 
 ### 1.3 素材与产物体积（不含 node_modules / .git）
 | 项 | 路径 | 体积 | 说明 |

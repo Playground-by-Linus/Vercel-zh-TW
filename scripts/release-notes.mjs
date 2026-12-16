@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const INSTALL_URL = 'https://github.com/sutchan/Vercel-cn/releases/latest/download/vercel-cn.user.js';
+const INSTALL_URL = 'https://github.com/sutchan/Vercel-CN/releases/latest/download/vercel-cn.user.js';
 
 async function main() {
   const arg = process.argv[2];
@@ -50,7 +50,7 @@ async function main() {
       '---',
       '',
       `安装 / 更新：${INSTALL_URL}`,
-      '完整变更：https://github.com/sutchan/Vercel-cn/blob/main/docs/CHANGELOG.md',
+      '完整变更：https://github.com/sutchan/Vercel-CN/blob/main/docs/CHANGELOG.md',
       '',
     ].join('\n'),
   );

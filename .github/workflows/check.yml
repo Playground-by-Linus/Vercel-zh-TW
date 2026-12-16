@@ -16,6 +16,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check
+      - run: npm run version:check
       - run: npm run test:dom
+      - run: npm run check:landing
       - run: npm run build
       - run: git diff --exit-code
