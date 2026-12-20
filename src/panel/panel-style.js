@@ -23,11 +23,11 @@
     langBtn: 'flex:1 1 0;min-width:0;padding:6px 4px;border:0;border-radius:6px;background:transparent;color:#a3a3a3;font-family:inherit;font-size:12px;font-weight:500;line-height:1.2;white-space:nowrap;cursor:pointer;transition:background .16s ease,color .16s ease',
   };
 
-  // 面板语义化 ID：所有节点统一 vercel-cn-panel-* 前缀，便于调试与自动化定位
+  // 面板語意化 ID：所有節點統一 vercel-zh-tw-panel-* 前綴，便於除錯與自動化定位
   ns.panelIds = {
-    head: 'vercel-cn-panel-head', title: 'vercel-cn-panel-title', controls: 'vercel-cn-panel-controls',
-    collapse: 'vercel-cn-panel-collapse', status: 'vercel-cn-panel-status', switch: 'vercel-cn-panel-switch',
-    toggle: 'vercel-cn-panel-toggle', track: 'vercel-cn-panel-track', knob: 'vercel-cn-panel-knob',
-    langGroup: 'vercel-cn-panel-lang-group', langOption: 'vercel-cn-panel-lang-',
+    head: 'vercel-zh-tw-panel-head', title: 'vercel-zh-tw-panel-title', controls: 'vercel-zh-tw-panel-controls',
+    collapse: 'vercel-zh-tw-panel-collapse', status: 'vercel-zh-tw-panel-status', switch: 'vercel-zh-tw-panel-switch',
+    toggle: 'vercel-zh-tw-panel-toggle', track: 'vercel-zh-tw-panel-track', knob: 'vercel-zh-tw-panel-knob',
+    langGroup: 'vercel-zh-tw-panel-lang-group', langOption: 'vercel-zh-tw-panel-lang-',
   };
 })((window.VercelCN = window.VercelCN || {}));

@@ -19,11 +19,11 @@
 - `npm ci` 只为 DOM 回归测试安装 `jsdom`；`build` / `check` 本身零依赖
 
 ```bash
-git clone https://github.com/sutchan/Vercel-CN.git
-cd Vercel-cn
+git clone https://github.com/Playground-by-Linus/Vercel-zh-TW.git
+cd Vercel-zh-TW
 npm ci
 npm run test      # check + test:dom
-npm run build     # 重新生成 dist/vercel-cn.user.js
+npm run build     # 重新生成 dist/vercel-zh-tw.user.js
 ```
 
 ## 可以贡献什么

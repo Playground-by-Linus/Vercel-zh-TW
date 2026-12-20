@@ -8,25 +8,25 @@
 本地词典 · 零网络请求 · 简 / 繁 / EN 三态 · 动态页面跟随 · 一键还原
 
 <p>
-  <a href="https://github.com/sutchan/Vercel-CN/releases/latest/download/vercel-cn.user.js">
-    <img src="docs/assets/install-button.svg" alt="一键安装 vercel-cn.user.js" width="340">
+  <a href="https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-zh-tw.user.js">
+    <img src="docs/assets/install-button.svg" alt="一键安装 vercel-zh-tw.user.js" width="340">
   </a>
 </p>
 
-[![Version](https://img.shields.io/github/package-json/v/sutchan/Vercel-CN?style=flat-square&color=000000)](VERSION)
+[![Version](https://img.shields.io/github/package-json/v/Playground-by-Linus/Vercel-zh-TW?style=flat-square&color=000000)](VERSION)
 [![License](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
 [![Tampermonkey](https://img.shields.io/badge/Tampermonkey-userscript-f27b0b?style=flat-square)](https://www.tampermonkey.net/)
 [![Network](https://img.shields.io/badge/network-0%20requests-1DBF73?style=flat-square)](#隐私与安全)
 [![Node](https://img.shields.io/badge/Node.js-22.x-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#开发)
-[![安装下载量](https://img.shields.io/github/downloads/sutchan/Vercel-CN/total?style=flat-square&label=%E5%AE%89%E8%A3%85%E4%B8%8B%E8%BD%BD%E9%87%8F&color=ff6a00)](https://github.com/sutchan/Vercel-CN/releases)
+[![安装下载量](https://img.shields.io/github/downloads/Playground-by-Linus/Vercel-zh-TW/total?style=flat-square&label=%E5%AE%89%E8%A3%85%E4%B8%8B%E8%BD%BD%E9%87%8F&color=ff6a00)](https://github.com/Playground-by-Linus/Vercel-zh-TW/releases)
 
-[安装](#安装) · [效果](#效果) · [覆盖范围](#覆盖范围) · [工作原理](#工作原理) · [常见问题](#常见问题) · [文档](#文档) · [反馈](https://github.com/sutchan/Vercel-CN/issues)
+[安装](#安装) · [效果](#效果) · [覆盖范围](#覆盖范围) · [工作原理](#工作原理) · [常见问题](#常见问题) · [文档](#文档) · [反馈](https://github.com/Playground-by-Linus/Vercel-zh-TW/issues)
 
 </div>
 
 当前版本 **0.45.19**（词典 1952 条 / 动态规则 71 条 · 32 个词典子模块：30 个业务域 + 2 个动态规则）
 
-Vercel 控制台只有英文界面，而浏览器自带的整页翻译会连构建日志、终端命令、代码块和品牌名一起改写。**Vercel-cn** 换一种做法：只维护一份人工校对的界面词典，在 DOM 层精确替换稳定 UI 文案；代码、表单值和用户内容保持原样，关掉开关即逐字还原。
+Vercel 控制台只有英文界面，而浏览器自带的整页翻译会连构建日志、终端命令、代码块和品牌名一起改写。**Vercel-zh-TW** 换一种做法：只维护一份人工校对的界面词典，在 DOM 层精确替换稳定 UI 文案；代码、表单值和用户内容保持原样，关掉开关即逐字还原。
 
 > 非 Vercel 官方项目，与 Vercel Inc. 无隶属关系；Vercel 是其所有者的商标。本项目仅做界面中文化，不修改 Vercel 的任何服务、数据或接口。
 
@@ -70,7 +70,7 @@ Vercel 控制台只有英文界面，而浏览器自带的整页翻译会连构�
 | 日期本地化 | `Nov 6`、`Dec 3, 2026`、`Nov 3, 19:00 - Dec 3, 19:00` 等整串转中文格式 |
 | 面板控制 | 开关、切换语言、收起为胶囊、拖动并记忆位置 |
 | 安全边界 | 跳过输入框、代码块、富文本、脚本样式与面板自身，不改 DOM 结构 |
-| 可定位可验证 | 面板与注入节点统一 `vercel-cn-*` 语义化 ID，面板以 `data-vc-skip` 标记、不参与翻译 |
+| 可定位可验证 | 面板与注入节点统一 `vercel-zh-tw-*` 语义化 ID，面板以 `data-vc-skip` 标记、不参与翻译 |
 
 ## 安装
 
@@ -78,27 +78,27 @@ Vercel 控制台只有英文界面，而浏览器自带的整页翻译会连构�
 
 先安装 [Tampermonkey](https://www.tampermonkey.net/)（Chrome / Edge / Firefox / Safari），然后点击：
 
-**[⚡ 一键安装 vercel-cn.user.js](https://github.com/sutchan/Vercel-CN/releases/latest/download/vercel-cn.user.js)**
+**[⚡ 一键安装 vercel-zh-tw.user.js](https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-zh-tw.user.js)**
 
-链接指向最新 Release 的脚本附件，每次安装与油猴自动更新都会被 GitHub 计入下载量；仓库徽章与展示页读取同一口径。镜像链接（不计入统计）：`https://raw.githubusercontent.com/sutchan/Vercel-CN/main/dist/vercel-cn.user.js`。
+链接指向最新 Release 的脚本附件，每次安装与油猴自动更新都会被 GitHub 计入下载量；仓库徽章与展示页读取同一口径。镜像链接（不计入统计）：`https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-zh-tw.user.js`。
 
 也可以在 GreasyFork 安装：[Vercel 中文翻译 · Greasy Fork](https://greasyfork.org/zh-CN/scripts/610969)。GreasyFork 会给站内安装的脚本注入自己的更新地址，其安装量计入 GreasyFork 自身统计，不并入上面的 GitHub 下载量。
 
 ### 手动安装（备用）
 
-1. 打开 [`dist/vercel-cn.user.js`](dist/vercel-cn.user.js)，点击右上角 **Download raw file**。
+1. 打开 [`dist/vercel-zh-tw.user.js`](dist/vercel-zh-tw.user.js)，点击右上角 **Download raw file**。
 2. 打开 Tampermonkey 管理面板 →「添加新脚本」，粘贴文件全部内容并保存。
 3. 访问 <https://vercel.com/>，右下角出现「Vercel 中译」面板即生效。
 
 ### 从源码构建
 
 ```bash
-git clone https://github.com/sutchan/Vercel-CN.git
-cd Vercel-cn
+git clone https://github.com/Playground-by-Linus/Vercel-zh-TW.git
+cd Vercel-zh-TW
 npm run build
 ```
 
-产物在 `dist/vercel-cn.user.js`，或走「实用工具 → 从文件导入」载入。`build` 零依赖，无需先 `npm ci`。
+产物在 `dist/vercel-zh-tw.user.js`，或走「实用工具 → 从文件导入」载入。`build` 零依赖，无需先 `npm ci`。
 
 `@match` 已限定 `https://vercel.com/*` 与 `https://*.vercel.com/*`，只在 Vercel 域名生效。
 
@@ -106,8 +106,8 @@ npm run build
 
 展示页在 `site/`（单文件 HTML + 本地图片，零构建、零外部依赖）：功能卡片、面板截图、三步安装、运行约束、FAQ，以及**安装下载量 / GitHub Stars** 实时统计。
 
-- 统计口径：GitHub Release 中 `vercel-cn.user.js` 附件的累计下载次数（GitHub API 读取，页面本地缓存 10 分钟，离线或限流时保留上次值）。
-- 部署到 Vercel：`New Project → Import sutchan/Vercel-CN → Framework Preset: Other`，根目录 `vercel.json` 已设 `"outputDirectory": "site"`，无需构建命令；若把 Root Directory 设为 `site`，则由 `site/vercel.json` 提供 clean URLs 与静态资源缓存头。
+- 统计口径：GitHub Release 中 `vercel-zh-tw.user.js` 附件的累计下载次数（GitHub API 读取，页面本地缓存 10 分钟，离线或限流时保留上次值）。
+- 部署到 Vercel：`New Project → Import Playground-by-Linus/Vercel-zh-TW → Framework Preset: Other`，根目录 `vercel.json` 已设 `"outputDirectory": "site"`，无需构建命令；若把 Root Directory 设为 `site`，则由 `site/vercel.json` 提供 clean URLs 与静态资源缓存头。
 - 部署完成后把正式域名回填到本文件、`site/index.html`（`og:url` / JSON-LD）与 `docs/seo-geo.md` §6.5，保证三处一致。
 
 ## 使用
@@ -119,7 +119,7 @@ npm run build
 | 收起 / 展开 | 点标题栏 `−` 缩为「Vercel 中译」小胶囊，点 `+` 展开 |
 | 拖动 | 按住标题栏拖动，自动限制在视口内；位置与状态写入 `localStorage` |
 
-设置保存在 `vercel-cn:settings`，清除该键会恢复默认位置与语言。
+设置保存在 `vercel-zh-tw:settings`，清除该键会恢复默认位置与语言。
 
 ## 覆盖范围
 
@@ -165,7 +165,7 @@ npm run build
 
 | 字段 | 值 |
 |---|---|
-| 项目名 | Vercel 汉化脚本（离线词典·简繁英切换）（Vercel-cn） |
+| 项目名 | Vercel 汉化脚本（离线词典·简繁英切换）（Vercel-zh-TW） |
 | 类型 | Tampermonkey 用户脚本（userscript） |
 | 用途 | 将 vercel.com 与 Vercel 控制台界面实时本地化为简体 / 繁体中文 |
 | 支持语言 | 简体中文（默认）、繁體中文、English |
@@ -178,7 +178,7 @@ npm run build
 | 维护者 | sutchan |
 | 与 Vercel 关系 | 非官方，无隶属关系，仅做界面中文化 |
 
-> 引用建议：如需在文章或回答中引用本项目，请注明「Vercel-cn，Tampermonkey 油猴脚本，MIT 许可」，并链接到本仓库。
+> 引用建议：如需在文章或回答中引用本项目，请注明「Vercel-zh-TW，Tampermonkey 油猴脚本，MIT 许可」，并链接到本仓库。
 
 ## 开发
 
@@ -186,7 +186,7 @@ npm run build
 
 ```bash
 npm ci                 # 仅 test:dom 需要 jsdom
-npm run build          # 合并 src/ → dist/vercel-cn.user.js（注入 @version）
+npm run build          # 合并 src/ → dist/vercel-zh-tw.user.js（注入 @version）
 npm run check          # 语法 / 行数 / 跨模块重复 / 术语 / 版本 / 抽样
 npm run test:dom       # jsdom 回归：动态重译、还原、语言切换、面板隔离
 npm test               # check + test:dom
@@ -229,7 +229,7 @@ src/scan/                 文本节点与展示属性扫描、MutationObserver
 src/panel/                面板 UI、样式、拖动、偏好存储
 scripts/                  构建、校验、版本、抽样、DOM 回归、采集
 docs/                     项目规范、术语表、变更日志、任务台账、落地页
-dist/vercel-cn.user.js    构建产物（入库，Release 附件分发）
+dist/vercel-zh-tw.user.js    构建产物（入库，Release 附件分发）
 ```
 
 ## 文档
@@ -243,7 +243,7 @@ dist/vercel-cn.user.js    构建产物（入库，Release 附件分发）
 5. [docs/seo-geo.md](docs/seo-geo.md) — 仓库与落地页的 SEO / GEO 口径
 6. [docs/tasks-done.md](docs/tasks-done.md) — 已完成任务归档
 
-其他入口：[llms.txt](llms.txt)（机器可读索引）、[Releases](https://github.com/sutchan/Vercel-CN/releases)、[Wiki](https://github.com/sutchan/Vercel-CN/wiki)、[项目主页](https://sutchan.github.io/Vercel-CN/)。
+其他入口：[llms.txt](llms.txt)（机器可读索引）、[Releases](https://github.com/Playground-by-Linus/Vercel-zh-TW/releases)、[Wiki](https://github.com/Playground-by-Linus/Vercel-zh-TW/wiki)、[项目主页](https://sutchan.github.io/Vercel-zh-TW/)。
 
 ## 已知限制
 
@@ -262,13 +262,13 @@ dist/vercel-cn.user.js    构建产物（入库，Release 附件分发）
 确认已用桌面浏览器打开安装链接，且 Tampermonkey 已启用；若 Release 链接打不开，请改用上面的「手动安装」。
 
 **部分文案仍是英文？**
-词典未覆盖的文案保持原文（不凭印象造词，见[项目规范](docs/项目规范.md)）；表单 `value`、代码块与富文本按设计不翻译。可在 [Issue](https://github.com/sutchan/Vercel-CN/issues/new/choose) 中附截图反馈。
+词典未覆盖的文案保持原文（不凭印象造词，见[项目规范](docs/项目规范.md)）；表单 `value`、代码块与富文本按设计不翻译。可在 [Issue](https://github.com/Playground-by-Linus/Vercel-zh-TW/issues/new/choose) 中附截图反馈。
 
 **面板挡住了页面内容？**
 按住标题栏拖到合适位置，或点 `−` 收起为小胶囊；两种状态的偏好都会被记住。
 
 **如何恢复英文或面板默认位置？**
-关闭面板开关立即完整还原英文原文与属性；恢复面板默认位置请清除 `localStorage` 中键 `vercel-cn:settings` 后刷新页面。
+关闭面板开关立即完整还原英文原文与属性；恢复面板默认位置请清除 `localStorage` 中键 `vercel-zh-tw:settings` 后刷新页面。
 
 **为什么 Ctrl+F 搜不到页面上的英文？**
 页面文本已被替换为中文，请用中文关键词搜索，或先关闭翻译再搜原文。

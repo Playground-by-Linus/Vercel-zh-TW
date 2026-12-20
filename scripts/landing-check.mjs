@@ -7,7 +7,7 @@
  * 本脚本以 VERSION 与 src/ 词典实测值为唯一口径，校验：
  * 1) 两页内出现的每个 x.y.z 版本号都等于 VERSION；
  * 2) 两页内「词条 / 动态规则 / 子模块」类数字都等于实测值，且两页彼此一致；
- * 3) 两页的仓库链接都用现名 sutchan/Vercel-CN（旧名 github.io 会 404）。
+ * 3) 两页的仓库链接都用现名 Playground-by-Linus/Vercel-zh-TW（旧名 github.io 会 404）。
  */
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -66,11 +66,11 @@ async function main() {
     }
 
     // 3) 仓库链接现名
-    if (/sutchan\/Vercel-cn|sutchan\.github\.io\/Vercel-cn/.test(html)) {
-      fail(`${page} 仍含旧仓名 sutchan/Vercel-CN（github.io 路径会 404）`);
+    if (/sutchan\/Vercel-zh-TW|sutchan\.github\.io\/Vercel-zh-TW/.test(html)) {
+      fail(`${page} 仍含旧仓名 Playground-by-Linus/Vercel-zh-TW（github.io 路径会 404）`);
     }
-    if (!html.includes('sutchan/Vercel-CN')) {
-      fail(`${page} 未出现 sutchan/Vercel-CN 仓库链接`);
+    if (!html.includes('Playground-by-Linus/Vercel-zh-TW')) {
+      fail(`${page} 未出现 Playground-by-Linus/Vercel-zh-TW 仓库链接`);
     }
   }
 

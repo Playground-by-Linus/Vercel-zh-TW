@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vercel 汉化脚本（离线词典·简繁英切换）· 油猴脚本（Vercel-cn）— 官方展示页</title>
-<meta name="description" content="Vercel-cn：把 vercel.com 与 Vercel 控制台实时翻译成简体 / 繁体中文的 Tampermonkey 油猴脚本。1952 条离线词条、71 条动态规则、零网络请求、一键还原，MIT 开源。">
+<title>Vercel 汉化脚本（离线词典·简繁英切换）· 油猴脚本（Vercel-zh-TW）— 官方展示页</title>
+<meta name="description" content="Vercel-zh-TW：把 vercel.com 与 Vercel 控制台实时翻译成简体 / 繁体中文的 Tampermonkey 油猴脚本。1952 条离线词条、71 条动态规则、零网络请求、一键还原，MIT 开源。">
 <meta name="keywords" content="Vercel 中文, Vercel 汉化, Vercel 翻译, Vercel 中文插件, 离线词典, 简繁英切换, Tampermonkey, 油猴脚本, 界面本地化">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0a0a0a">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Vercel-cn">
-<meta property="og:title" content="Vercel 汉化脚本（离线词典·简繁英切换）（Vercel-cn）">
+<meta property="og:site_name" content="Vercel-zh-TW">
+<meta property="og:title" content="Vercel 汉化脚本（离线词典·简繁英切换）（Vercel-zh-TW）">
 <meta property="og:description" content="实时把 Vercel 控制台翻译成中文：1952 条离线词条、零请求、可一键还原。">
 <meta property="og:image" content="assets/social-preview.png">
 <meta property="og:image:width" content="1280">
@@ -149,7 +149,7 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0 48px;color:var(--fg-
 /* 首屏前确定主题：优先本地手动选择，否则跟随系统；避免深色 / 浅色闪烁 */
 (function () {
   try {
-    var saved = localStorage.getItem('vercel-cn:theme');
+    var saved = localStorage.getItem('vercel-zh-tw:theme');
     var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
     document.documentElement.dataset.theme = saved || (prefersLight ? 'light' : 'dark');
   } catch (e) {
@@ -161,15 +161,15 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0 48px;color:var(--fg-
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "Vercel 汉化脚本（离线词典·简繁英切换）（Vercel-cn）",
+  "name": "Vercel 汉化脚本（离线词典·简繁英切换）（Vercel-zh-TW）",
   "alternateName": ["Vercel 汉化油猴脚本", "Vercel Chinese Translator"],
   "applicationCategory": "BrowserApplication",
   "operatingSystem": "Chrome, Edge, Firefox, Safari（需 Tampermonkey）",
   "description": "把 vercel.com 与 Vercel 控制台界面实时本地化为简体 / 繁体中文的 Tampermonkey 油猴脚本，内置 1952 条离线词条与 71 条动态规则，零网络请求，可一键完整还原。",
   "softwareVersion": "0.45.19",
   "license": "https://opensource.org/licenses/MIT",
-  "codeRepository": "https://github.com/sutchan/Vercel-CN",
-  "downloadUrl": "https://github.com/sutchan/Vercel-CN/releases/latest/download/vercel-cn.user.js",
+  "codeRepository": "https://github.com/Playground-by-Linus/Vercel-zh-TW",
+  "downloadUrl": "https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-zh-tw.user.js",
   "author": {"@type": "Person", "name": "sutchan", "url": "https://github.com/sutchan"},
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
   "inLanguage": ["zh-CN", "zh-TW"],
@@ -182,7 +182,7 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0 48px;color:var(--fg-
   "@type": "FAQPage",
   "mainEntity": [
     {"@type": "Question", "name": "Vercel 界面怎么显示中文？", "acceptedAnswer": {"@type": "Answer", "text": "安装 Tampermonkey 后打开展示页的安装按钮即可；脚本只在 vercel.com 与其子域生效，刷新页面后界面文案自动变为中文。"}},
-    {"@type": "Question", "name": "安装下载量是怎么统计的？", "acceptedAnswer": {"@type": "Answer", "text": "以 GitHub Release 中 vercel-cn.user.js 附件的下载次数为口径，由 GitHub API 提供并显示在本页；仓库 README 同步展示同口径徽章。"}},
+    {"@type": "Question", "name": "安装下载量是怎么统计的？", "acceptedAnswer": {"@type": "Answer", "text": "以 GitHub Release 中 vercel-zh-tw.user.js 附件的下载次数为口径，由 GitHub API 提供并显示在本页；仓库 README 同步展示同口径徽章。"}},
     {"@type": "Question", "name": "这个脚本需要联网吗？", "acceptedAnswer": {"@type": "Answer", "text": "不需要。词条内置在脚本文件中，运行时不发任何网络请求，也不读取登录凭据。"}},
     {"@type": "Question", "name": "关闭翻译后能完全恢复英文吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。关闭面板开关或切回 English 时，脚本逐字还原文本与 placeholder / title / aria-label / alt 四类展示属性，页面新写入的内容不会被误覆盖。"}}
   ]
@@ -211,14 +211,14 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0 48px;color:var(--fg-
       <a href="#screenshots" id="nav-screenshots">截图</a>
       <a href="#install" id="nav-install">安装</a>
       <a href="#faq" id="nav-faq">常见问题</a>
-      <a href="https://github.com/sutchan/Vercel-CN" id="nav-github">GitHub</a>
+      <a href="https://github.com/Playground-by-Linus/Vercel-zh-TW" id="nav-github">GitHub</a>
     </nav>
     <div class="nav-actions" id="site-nav-actions">
       <button type="button" class="theme-toggle" id="site-theme-toggle" aria-label="切换深色 / 浅色主题" title="切换主题">
         <svg class="ico-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
         <svg class="ico-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" hidden><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
-      <a class="nav-cta" href="https://github.com/sutchan/Vercel-CN/releases/latest/download/vercel-cn.user.js" id="nav-install-cta">
+      <a class="nav-cta" href="https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-zh-tw.user.js" id="nav-install-cta">
       <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M4 19h16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
       安装脚本
     </a>
@@ -232,13 +232,13 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0 48px;color:var(--fg-
         <div>
           <span class="eyebrow" id="site-eyebrow"><span class="dot"></span>v0.45.19 · MIT 开源 · 零网络请求</span>
           <h1 id="site-title">把 Vercel 控制台<br><em>变成中文</em></h1>
-          <p class="lede" id="site-lede">Vercel-cn 是一个 Tampermonkey 油猴脚本：页面加载后把按钮、菜单、表头、空态说明与设置项实时替换为简体 / 繁体中文，关闭开关即可逐字还原英文。</p>
+          <p class="lede" id="site-lede">Vercel-zh-TW 是一个 Tampermonkey 油猴脚本：页面加载后把按钮、菜单、表头、空态说明与设置项实时替换为简体 / 繁体中文，关闭开关即可逐字还原英文。</p>
           <div class="cta" id="site-cta">
-            <a class="btn btn-primary" href="https://github.com/sutchan/Vercel-CN/releases/latest/download/vercel-cn.user.js" id="cta-install">
+            <a class="btn btn-primary" href="https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-zh-tw.user.js" id="cta-install">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M4 19h16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
               一键安装脚本
             </a>
-            <a class="btn btn-ghost" href="https://github.com/sutchan/Vercel-CN" id="cta-repo">
+            <a class="btn btn-ghost" href="https://github.com/Playground-by-Linus/Vercel-zh-TW" id="cta-repo">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1.5.9 1.5 2.3 1 2.9.8.1-.6.3-1 .6-1.3-2.2-.2-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.6 1a9 9 0 0 1 4.7 0c1.8-1.3 2.6-1 2.6-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.9-2.4 4.8-4.6 5 .3.3.7.9.7 1.8v2.6c0 .3.2.6.7.5A10 10 0 0 0 12 2z" fill="currentColor"/></svg>
               查看源码
             </a>
@@ -351,7 +351,7 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0 48px;color:var(--fg-
           <span class="no">2</span>
           <h3>点「一键安装脚本」</h3>
           <p>页面会跳到 GitHub Release 的脚本附件，油猴识别后弹出安装确认，点「安装」即可。</p>
-          <code class="mono">releases/latest/download/vercel-cn.user.js</code>
+          <code class="mono">releases/latest/download/vercel-zh-tw.user.js</code>
         </div>
         <div class="step">
           <span class="no">3</span>
@@ -392,7 +392,7 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0 48px;color:var(--fg-
         </details>
         <details id="faq-count">
           <summary>安装下载量是怎么统计的？</summary>
-          <p>口径是 GitHub Release 中 <span class="mono">vercel-cn.user.js</span> 附件的累计下载次数，由 GitHub API 提供并实时读取；仓库 README 上的下载徽章使用同一口径。它统计的是「脚本文件被下载的次数」，不是浏览器里唯一安装设备数。</p>
+          <p>口径是 GitHub Release 中 <span class="mono">vercel-zh-tw.user.js</span> 附件的累计下载次数，由 GitHub API 提供并实时读取；仓库 README 上的下载徽章使用同一口径。它统计的是「脚本文件被下载的次数」，不是浏览器里唯一安装设备数。</p>
         </details>
         <details id="faq-offline">
           <summary>需要联网吗？会上报我的页面内容吗？</summary>
@@ -415,9 +415,9 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0 48px;color:var(--fg-
   <div class="wrap foot-inner">
     <span>非 Vercel 官方项目，与 Vercel Inc. 无隶属关系；Vercel 是其所有者的商标。本项目仅做界面中文化。</span>
     <span>
-      <a href="https://github.com/sutchan/Vercel-CN" id="footer-github">GitHub</a> ·
-      <a href="https://github.com/sutchan/Vercel-CN/blob/main/LICENSE" id="footer-license">MIT</a> ·
-      <a href="https://github.com/sutchan/Vercel-CN/releases" id="footer-releases">Releases</a>
+      <a href="https://github.com/Playground-by-Linus/Vercel-zh-TW" id="footer-github">GitHub</a> ·
+      <a href="https://github.com/Playground-by-Linus/Vercel-zh-TW/blob/main/LICENSE" id="footer-license">MIT</a> ·
+      <a href="https://github.com/Playground-by-Linus/Vercel-zh-TW/releases" id="footer-releases">Releases</a>
     </span>
   </div>
 </footer>
@@ -425,8 +425,8 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0 48px;color:var(--fg-
 <script>
 (function () {
   'use strict';
-  var API = 'https://api.github.com/repos/sutchan/Vercel-CN';
-  var CACHE_KEY = 'vercel-cn:site-stats';
+  var API = 'https://api.github.com/repos/Playground-by-Linus/Vercel-zh-TW';
+  var CACHE_KEY = 'vercel-zh-tw:site-stats';
   var CACHE_TTL = 10 * 60 * 1000;
 
   function fmt(n) {
@@ -487,7 +487,7 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0 48px;color:var(--fg-
         if (Array.isArray(releases)) {
           releases.forEach(function (rel) {
             (rel.assets || []).forEach(function (asset) {
-              if (asset && asset.name === 'vercel-cn.user.js') downloads += asset.download_count || 0;
+              if (asset && asset.name === 'vercel-zh-tw.user.js') downloads += asset.download_count || 0;
             });
           });
         }
@@ -516,7 +516,7 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0 48px;color:var(--fg-
 /* 深色 / 浅色主题：手动选择持久化，未选择时跟随系统 */
 (function () {
   'use strict';
-  var KEY = 'vercel-cn:theme';
+  var KEY = 'vercel-zh-tw:theme';
   var root = document.documentElement;
   var btn = document.getElementById('site-theme-toggle');
   if (!btn) return;

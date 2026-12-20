@@ -367,7 +367,7 @@
 ## 阶段七十九：删除项目确认弹窗与代码质量安全审计（v0.43.0，2026-12-08）
 
 - [x] T-122 删除项目确认弹窗：`dict-product` 补永久删除说明与 `delete my project` 确认提示共 2 条静态词条；`dict-checkout` 新增输入项目名确认（`To confirm, type "<name>"`）与不可撤销警告（`Deleting <name> cannot be undone.`）2 条动态规则；`scripts/samples-pages.mjs` 补 4 条回归用例
-- [x] 面板重构：`panel.js` 改为 `createElement` 构建并移除 `innerHTML`；根节点补 `data-vc-skip` / `data-vc-role`；元素 ID 统一 `vercel-cn-panel-*`（语言按钮 `vercel-cn-panel-lang-<code>`），ID 与样式拆到 `panel-style.js`；修复面板自身文本被扫描器误译（`SKIP_SELECTORS` 增 `#vercel-cn-panel` + `data-vc-skip` 双重隔离）
+- [x] 面板重构：`panel.js` 改为 `createElement` 构建并移除 `innerHTML`；根节点补 `data-vc-skip` / `data-vc-role`；元素 ID 统一 `vercel-zh-tw-panel-*`（语言按钮 `vercel-zh-tw-panel-lang-<code>`），ID 与样式拆到 `panel-style.js`；修复面板自身文本被扫描器误译（`SKIP_SELECTORS` 增 `#vercel-zh-tw-panel` + `data-vc-skip` 双重隔离）
 - [x] 安全加固：词典注册逐键 `defineProperty` 屏蔽原型污染键；`check.mjs` 增加 `innerHTML` / `insertAdjacentHTML` / `document.write` / `eval` / `new Function` 禁用写法扫描与元素 ID 前缀校验
 - [x] 性能与稳健性：翻译缓存 5000 条上限、`clearCache()` 失效小写索引；scanner 跳过选择器惰性缓存、状态切换清空待处理队列；`main` body 未就绪重试、scanner 三处 body 守卫、`pointercancel` 收尾、resize 落盘防抖；`dom-test` 覆盖面板 ID、翻译隔离、收起与开关
 - [x] 拆分：`samples.mjs` → `samples-core.mjs` + `samples-pages.mjs` 聚合（275 条用例不变）；`docs/index.html` 补 `site-*` / `sec-*` / `faq-*` 语义化 ID；规范升 V1.29；1834 词条 / 60 规则
@@ -379,8 +379,8 @@
 ## 阶段八十一：展示页与安装下载量（v0.44.0，2026-12-08）
 
 - [x] T-124 新增 `site/index.html` 展示页：Hero / 功能卡片 / 截图 / 三步安装 / 运行约束 / FAQ，语义化 ID 覆盖 `site-*`、`cta-*`、`faq-*`，附 SoftwareApplication + FAQPage 结构化数据；图片走 `site/assets` 本地副本，零外部依赖
-- [x] 安装下载量：GitHub API 读取 Release 附件 `vercel-cn.user.js` 的 `download_count`（页面 10 分钟本地缓存、离线保留上次值），同屏展示 Stars、词条数与版本
-- [x] 统计口径统一：安装链接（站点 / README / Pages 落地页）改指 `releases/latest/download/vercel-cn.user.js`；构建头新增 `@downloadURL` / `@updateURL`
+- [x] 安装下载量：GitHub API 读取 Release 附件 `vercel-zh-tw.user.js` 的 `download_count`（页面 10 分钟本地缓存、离线保留上次值），同屏展示 Stars、词条数与版本
+- [x] 统计口径统一：安装链接（站点 / README / Pages 落地页）改指 `releases/latest/download/vercel-zh-tw.user.js`；构建头新增 `@downloadURL` / `@updateURL`
 - [x] Vercel 部署就绪：根 `vercel.json`（`outputDirectory: site`）与 `site/vercel.json`（clean URLs、静态资源缓存头）；README 补部署步骤与域名回填要求
 - [x] README 顶部新增 `github/downloads/.../total` 徽章；`llms.txt` 补展示页条目；规范升 V1.31；CHANGELOG [0.44.0]
 
@@ -524,7 +524,7 @@
 
 ## 阶段一百零四：发布链路自动化与 GreasyFork 同步文档（不升版，2026-12-15）
 
-- [x] T-148 新增 `.github/workflows/release.yml`：`v*` 标签触发；先硬校验标签与 `VERSION` 完全一致（不一致直接失败），再跑 `check` / `test:dom` / `build` / `git diff --exit-code`；用 `scripts/release-notes.mjs` 从 CHANGELOG 抽正文建 Release，附件固定 `dist/vercel-cn.user.js`；最后回验 `releases/latest/download/vercel-cn.user.js` 返回 200 且字节数与产物一致
+- [x] T-148 新增 `.github/workflows/release.yml`：`v*` 标签触发；先硬校验标签与 `VERSION` 完全一致（不一致直接失败），再跑 `check` / `test:dom` / `build` / `git diff --exit-code`；用 `scripts/release-notes.mjs` 从 CHANGELOG 抽正文建 Release，附件固定 `dist/vercel-zh-tw.user.js`；最后回验 `releases/latest/download/vercel-zh-tw.user.js` 返回 200 且字节数与产物一致
 - [x] 支持 `workflow_dispatch` 传入已存在标签重跑：Release 已存在时只 `gh release upload --clobber` 覆盖附件，不改正文、不动标签，作为附件上传失败后的补发通道
 - [x] 新增 `scripts/release-notes.mjs`（`npm run release:notes`）：按 `## [X.Y.Z]` 整段前缀匹配抽段落（避免 `0.45.1` 命中 `0.45.18`），缺小节或空小节即失败；Release 正文与 CHANGELOG 同源
 - [x] 新增 `docs/发布流程.md`：分发渠道与统计口径表、一次性准备、常规发版命令（含无 Actions 时的手工补发）、五组发布检查清单（代码门禁 / 版本槽位 / 文档 / 分发 / 发布后验证）、GreasyFork 同步三种方式（站内自动同步 / 手动更新 / 官方 CLI）与口径说明、回滚与故障处理表、命令速查
@@ -534,15 +534,15 @@
 
 ## 阶段一百零五：GreasyFork 上架与自动同步（不升版，2026-12-15）
 
-- [x] T-149 在 GreasyFork 发布「Vercel 中文翻译」（脚本 ID 610969，作者 SutCN）：上传 `dist/vercel-cn.user.js`（270.3 KB）、语言 zh-CN、公开用户脚本、MIT，附 HTML 版介绍（特点 / 使用 / 现状 / 链接 / 免责）
-- [x] 脚本管理页「源代码同步」配置为自动：`https://raw.githubusercontent.com/sutchan/Vercel-CN/main/dist/vercel-cn.user.js`；点「更新设置并立即同步」返回「脚本已同步，但未发现更新」（同版本，符合预期），webhook-info 页已列出该脚本为「自动 同步」
+- [x] T-149 在 GreasyFork 发布「Vercel 中文翻译」（脚本 ID 610969，作者 SutCN）：上传 `dist/vercel-zh-tw.user.js`（270.3 KB）、语言 zh-CN、公开用户脚本、MIT，附 HTML 版介绍（特点 / 使用 / 现状 / 链接 / 免责）
+- [x] 脚本管理页「源代码同步」配置为自动：`https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-zh-tw.user.js`；点「更新设置并立即同步」返回「脚本已同步，但未发现更新」（同版本，符合预期），webhook-info 页已列出该脚本为「自动 同步」
 - [x] 安装地址由 GreasyFork 生成：`https://update.greasyfork.org/scripts/610969/Vercel%20中文翻译.user.js`；GreasyFork 会给站内安装注入自己的更新地址，其安装量不并入 GitHub Release 附件下载量
 - [x] README「安装」补 GreasyFork 入口与统计口径说明；`docs/发布流程.md` §5 按实测重写（自动同步 / 手动更新入口 / CLI / webhook 地址与事件对应），§1 渠道表、§2 准备表、发布后检查项同步
 - [x] `docs/CHANGELOG.md` 的「发布链路自动化（不升版）」小节补上架记录；无功能与词条变化，版本保持 0.45.18
 
 ## 阶段一百零六：GreasyFork Listing 元信息优化（不升版，2026-12-15）
 
-- [x] T-150 `scripts/build.mjs` 脚本头本地化：基础 `@name` / `@description` 用中文承载「汉化 / 离线词典 / 简繁英切换 / 油猴」检索词，新增 `@name:en` / `@description:en` 英文兜底；补 `@compatible chrome/edge/firefox/safari`；新增 `@supportURL`；修正 `@namespace` 由失效的 `github.com/vercel-cn/vercel-cn` 对齐为 `github.com/sutchan/Vercel-CN`；`@match` 与 `@grant none` 契约不变
+- [x] T-150 `scripts/build.mjs` 脚本头本地化：基础 `@name` / `@description` 用中文承载「汉化 / 离线词典 / 简繁英切换 / 油猴」检索词，新增 `@name:en` / `@description:en` 英文兜底；补 `@compatible chrome/edge/firefox/safari`；新增 `@supportURL`；修正 `@namespace` 由失效的 `github.com/vercel-zh-tw/vercel-zh-tw` 对齐为 `github.com/Playground-by-Linus/Vercel-zh-TW`；`@match` 与 `@grant none` 契约不变
 - [x] 门禁：`check`（1952 词条 / 71 规则）、`version:check`、`test:dom`、`build` 通过；无功能与词条变化，版本保持 0.45.18
 - [x] T-151 仓库 README / 机器可读槽位关键词对齐（不升版）：README 首屏标语、banner alt、事实表项目名、`package.json` 描述、`llms.txt`、`CITATION.cff` 与 `site/`、`docs/` 落地页的 title / OG / JSON-LD 名称对齐 GF 新中文名「Vercel 汉化脚本（离线词典·简繁英切换）」与英文 Vercel Chinese Translator；关键词补「离线词典 / 简繁英切换」
 - [x] 门禁：`build` / `check`（1952 / 71）/ `version:check` / `test:dom` 通过；产物无漂移，版本保持 0.45.18
@@ -550,7 +550,7 @@
 ## 阶段一百零七：全仓审查收口（v0.45.19，2026-12-16）
 
 - [x] T-150 全仓审查：四道门禁（`check` / `version:check` / `test:dom` / `build`）本机全绿、源文件无超 200 行、无待办残留；问题集中在分发链路而非代码本体
-- [x] 仓库 URL 统一：GitHub 侧已改名 `Vercel-CN`，仓库内仍写 `Vercel-cn`，共 90 处 / 19 个文件（README、`llms.txt`、`CITATION.cff`、`package.json`、两个落地页、`.github/` 与 `docs/`）改为现名；其中 `sutchan.github.io/Vercel-cn/` 实测 404（Pages 路径随仓库名变更），改后 200；`github.com` / `raw` / `shields.io` 本靠 301 兜底，现不再依赖隐式重定向
+- [x] 仓库 URL 统一：GitHub 侧已改名 `Vercel-zh-TW`，仓库内仍写 `Vercel-zh-TW`，共 90 处 / 19 个文件（README、`llms.txt`、`CITATION.cff`、`package.json`、两个落地页、`.github/` 与 `docs/`）改为现名；其中 `sutchan.github.io/Vercel-zh-TW/` 实测 404（Pages 路径随仓库名变更），改后 200；`github.com` / `raw` / `shields.io` 本靠 301 兜底，现不再依赖隐式重定向
 - [x] 新增 `scripts/landing-check.mjs`（`npm run check:landing`）：两落地页版本号、词条 / 规则 / 子模块数字、仓库现名统一校验；校验前剔除 `<svg>` 块，避免 path 坐标串（`1.5 1.5`）被小数点串联误判为 SemVer；用「改数字 / 改版本」两处人工注入验证过能真实拦下
 - [x] 门禁补位：`check.yml` 与 `release.yml` 增加 `npm run version:check` 与 `npm run check:landing`，CI 顺序固定为 `check → version:check → test:dom → check:landing → build → git diff --exit-code`
 - [x] 术语统一：`dict/pricing.js`「冷启动预防与版本偏差保护」改为「版本偏移保护」，与术语表、`functions.js`、`product.js` 一致，简繁同步；`samples-pages.mjs` 用例跟进

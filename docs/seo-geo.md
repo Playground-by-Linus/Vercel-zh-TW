@@ -1,6 +1,6 @@
-# 仓库页 SEO / GEO 优化方案（Vercel-cn）
+# 仓库页 SEO / GEO 优化方案（Vercel-zh-TW）
 
-> 适用范围：`https://github.com/sutchan/Vercel-CN` 仓库页与其对外可索引内容（README、Releases、Wiki、GitHub Pages 落地页）。
+> 适用范围：`https://github.com/Playground-by-Linus/Vercel-zh-TW` 仓库页与其对外可索引内容（README、Releases、Wiki、GitHub Pages 落地页）。
 > 更新时间：2026-12-08（文档同步复核；线上配置与 2026-12-07 一致）｜ 对应版本：0.29.3（历史基线快照，仅代表本文撰写时的对照状态；当前版本以仓库根目录 `VERSION` 为准。本文为文档改动，不升版本号）
 
 ## 1. 目标与定位
@@ -17,7 +17,7 @@
 
 | 项目 | 优化前状态 | 核验方式 |
 |---|---|---|
-| 页面标题（title） | `GitHub - sutchan/Vercel-CN: Tampermonkey userscript for translating vercel.com to Chinese · GitHub` | 抓取页面 `<title>` |
+| 页面标题（title） | `GitHub - Playground-by-Linus/Vercel-zh-TW: Tampermonkey userscript for translating vercel.com to Chinese · GitHub` | 抓取页面 `<title>` |
 | About 描述 | `Tampermonkey userscript for translating vercel.com to Chinese`（纯英文，无中文关键词） | 页面 About 区 |
 | Topics | 空（页面无 topic 标签） | 页面 About 区无可点击 topic |
 | Website 字段 | 空 | About 区无外链 |
@@ -38,13 +38,13 @@
 
 | 检索意图 | 典型查询（中 / 英） | 承载位置 |
 |---|---|---|
-| 工具获取 | Vercel 中文、Vercel 汉化、Vercel 中文插件 / Vercel Chinese, Vercel localization | 仓库名 `Vercel-cn`、About 描述、Topics、README H1 |
+| 工具获取 | Vercel 中文、Vercel 汉化、Vercel 中文插件 / Vercel Chinese, Vercel localization | 仓库名 `Vercel-zh-TW`、About 描述、Topics、README H1 |
 | 安装教程 | Vercel 油猴脚本、Tampermonkey Vercel 翻译 / Vercel userscript | README「安装」、Wiki「安装与使用」 |
 | 生效范围 | Vercel 控制台 中文、vercel.com 中文界面 | About、README「覆盖范围」、FAQ |
 | 差异对比 | Vercel 浏览器翻译、整页翻译 代码块 | README「为什么用它」对比表 |
 | 可逆性 / 安全 | 油猴脚本 还原英文、是否联网 | FAQ、SECURITY.md、事实表 |
 | 开发 / 贡献 | Vercel 翻译 词典、userscript 词典扩展 | README「开发与贡献」、CONTRIBUTING |
-| 引用 / 二次传播 | Vercel-cn 是什么 | README 事实表、`llms.txt`、`CITATION.cff`、Pages 的 JSON-LD |
+| 引用 / 二次传播 | Vercel-zh-TW 是什么 | README 事实表、`llms.txt`、`CITATION.cff`、Pages 的 JSON-LD |
 
 关键词选择原则：只覆盖**真实会被搜的说法**（中文口语「汉化 / 中文版 / 油猴脚本」+ 英文 technical terms），不做同义词堆砌；同一关键词只在 2–3 个高权重位置出现（标题、About、Topics、README 首段）。
 
@@ -52,9 +52,9 @@
 
 ### 4.1 仓库名称
 
-保留 `Vercel-cn`，不改名。理由：
+保留 `Vercel-zh-TW`，不改名。理由：
 
-- 名称已含核心关键词 `Vercel`，后缀 `cn` 对应「中文」语义，URL 与安装链接（`raw.githubusercontent.com/.../Vercel-cn/...`）稳定；
+- 名称已含核心关键词 `Vercel`，后缀 `cn` 对应「中文」语义，URL 与安装链接（`raw.githubusercontent.com/.../Vercel-zh-TW/...`）稳定；
 - 改名会让所有外链、Wiki、Issue 引用与已有 fork 指向旧路径（GitHub 虽重定向，但历史外链权重与锚文本会丢失）；
 - 关键词缺口（汉化、油猴脚本、界面翻译）由 About 描述与 Topics 补齐，比塞进仓库名更可控。
 
@@ -70,13 +70,13 @@
 
 ### 4.3 Topics（选择 15 个）
 
-`vercel` `vercel-cn` `chinese` `chinese-translation` `localization` `i18n` `tampermonkey` `userscript` `browser-userscript` `translation` `dashboard` `web-ui` `javascript` `developer-tools` `zh-cn`
+`vercel` `vercel-zh-tw` `chinese` `chinese-translation` `localization` `i18n` `tampermonkey` `userscript` `browser-userscript` `translation` `dashboard` `web-ui` `javascript` `developer-tools` `zh-cn`
 
 规则：全小写、连字符；优先高频且语义明确的；不加入 `awesome`、`hack` 等无关热词。
 
 ### 4.4 Website 字段
 
-指向 GitHub Pages 落地页 `https://sutchan.github.io/Vercel-CN/`。理由：About 区的外链是少数可被搜索引擎抓取的「站外入口」，落地页可承载完整的 title / description / OG / JSON-LD，而仓库页本身无法自定义 meta。
+指向 GitHub Pages 落地页 `https://sutchan.github.io/Vercel-zh-TW/`。理由：About 区的外链是少数可被搜索引擎抓取的「站外入口」，落地页可承载完整的 title / description / OG / JSON-LD，而仓库页本身无法自定义 meta。
 
 ### 4.5 README 结构（SEO 与 GEO 的共同载体）
 
@@ -102,7 +102,7 @@
 5. **`CITATION.cff`**：给出标准引用字段，便于学术 / 文章引用时保持事实一致；
 6. **JSON-LD**：Pages 落地页内嵌 `SoftwareApplication` 与 `FAQPage` 结构化数据，声明版本、许可证、下载地址、作者与功能列表；
 7. **口径一致性**：README、About、llms.txt、Pages、Wiki 的版本 / 词条数 / 许可必须同源（`VERSION` 与 `docs/CHANGELOG.md`），避免 AI 引用到互相矛盾的旧数字；
-8. **可核验锚点**：所有关键事实附仓库内路径（如 `VERSION`、`dist/vercel-cn.user.js`），方便引擎回溯。
+8. **可核验锚点**：所有关键事实附仓库内路径（如 `VERSION`、`dist/vercel-zh-tw.user.js`），方便引擎回溯。
 
 ### 4.7 Wiki 规划
 
@@ -128,7 +128,7 @@
 
 GitHub 仓库页的 `<title>` 由「仓库名 + About 描述」拼成，无法单独自定义，因此**描述即 meta description**；`og:image` 由 Social preview 决定。可完整控制 meta 的只有 Pages 落地页：
 
-- `title`：`Vercel 中文翻译 · Tampermonkey 油猴脚本（Vercel-cn）`
+- `title`：`Vercel 中文翻译 · Tampermonkey 油猴脚本（Vercel-zh-TW）`
 - `description`：含「Vercel 中文 / 汉化 / 油猴脚本 / 离线词典 / 零请求」等关键词，控制在 155 字内
 - `canonical` + `og:url` 指向 Pages 首页
 - `og:image` 使用 1280×640 社交预览图
@@ -190,7 +190,7 @@ file docs/assets/social-preview.png   # macOS/Linux
 - **GitHub Insights → Traffic**：对比优化前 14 天与优化后 14 天的 `Views`、`Unique visitors`、`Clones`、`Referring sites`；
 - **GitHub 站内搜索**：分别搜 `vercel 中文`、`vercel 汉化`、`tampermonkey vercel`、`vercel chinese`，记录本仓库出现的名次（前 10 记为命中）；
 - **外部搜索**（可选，需 Search Console 或手动抽查）：Google / Bing 搜 `site:github.com sutchan vercel 中文`，记录是否出现富摘要（描述即摘要）；
-- **落地页**（若启用 Pages）：Search Console 提交 `https://sutchan.github.io/Vercel-CN/`，观察「已编入索引」与查询词。
+- **落地页**（若启用 Pages）：Search Console 提交 `https://sutchan.github.io/Vercel-zh-TW/`，观察「已编入索引」与查询词。
 
 ### 6.4 生成式引擎引用探针
 
@@ -200,7 +200,7 @@ file docs/assets/social-preview.png   # macOS/Linux
 
 1. Vercel 有中文界面吗？有什么办法把 Vercel 控制台换成中文？
 2. 有没有把 Vercel 汉化的 Tampermonkey 油猴脚本？
-3. Vercel-cn 是什么项目？它会不会把我的数据发到第三方？
+3. Vercel-zh-TW 是什么项目？它会不会把我的数据发到第三方？
 4. 油猴脚本翻译 Vercel 时，代码块和构建日志会被翻译吗？
 
 判定口径：答案中出现项目名并通过链接指向仓库 / Pages 记 1 分；事实正确（离线、词条数以 `VERSION` / `docs/CHANGELOG.md` 当前口径为准、可还原、MIT）各记 0.5 分；给出错误事实（如「需要联网」「会翻译代码」）扣 1 分。
@@ -209,10 +209,10 @@ file docs/assets/social-preview.png   # macOS/Linux
 
 | 指标 | 优化前 | 优化后 | 采集日期 |
 |---|---|---|---|
-| 页面 title | 纯英文描述 | 中英双语描述（`GitHub - sutchan/Vercel-CN: 把 vercel.com 界面… · GitHub`） | 2026-12-07 |
+| 页面 title | 纯英文描述 | 中英双语描述（`GitHub - Playground-by-Linus/Vercel-zh-TW: 把 vercel.com 界面… · GitHub`） | 2026-12-07 |
 | About 描述 | 纯英文 | 中英双语，中文关键词前置（含「中文翻译 / 油猴脚本 / 1529 条离线词典」） | 2026-12-07（词条数已增长，线上 About 数值待按当前口径复核，见 `docs/tasks.md` backlog） |
 | Topics 数量 | 0 | 15 | 2026-12-07 |
-| Website 字段 | 空 | https://sutchan.github.io/Vercel-CN/ | 2026-12-07 |
+| Website 字段 | 空 | https://sutchan.github.io/Vercel-zh-TW/ | 2026-12-07 |
 | Social preview | 默认 | 自制 1280×640 卡片（Settings 预览已生效） | 2026-12-07 |
 | README 二级标题数 | 11 | 14（另有 5 个三级标题） | 2026-12-07 |
 | 治理文件数量 | 1（LICENSE） | 6（+CONTRIBUTING/CoC/SECURITY/CITATION/llms.txt） | 2026-12-07 |

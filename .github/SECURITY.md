@@ -2,7 +2,7 @@
 
 ## 支持范围
 
-本仓库交付物是单个 Tampermonkey 用户脚本（`dist/vercel-cn.user.js`），只做浏览器端 DOM 文案替换。仅最新发布版本获得安全修复。
+本仓库交付物是单个 Tampermonkey 用户脚本（`dist/vercel-zh-tw.user.js`），只做浏览器端 DOM 文案替换。仅最新发布版本获得安全修复。
 
 | 版本 | 支持 |
 |---|---|
@@ -27,7 +27,7 @@
 - 脚本 `@grant none`，不申请 GM_* 特权 API
 - 只读写当前页面的文本节点与 `placeholder` / `title` / `aria-label` / `alt`
 - 不发网络请求、不加载远程代码、不读取 Cookie 或登录凭据
-- 持久化只用 `localStorage` 的 `vercel-cn:settings` 键
+- 持久化只用 `localStorage` 的 `vercel-zh-tw:settings` 键
 
 任何导致上述边界被突破的改动都视为安全问题。
 

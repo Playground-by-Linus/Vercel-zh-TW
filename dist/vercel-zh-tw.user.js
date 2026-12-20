@@ -4,8 +4,8 @@
 // @namespace    https://github.com/Playground-by-Linus/Vercel-zh-TW
 // @homepageURL  https://github.com/Playground-by-Linus/Vercel-zh-TW
 // @supportURL   https://github.com/Playground-by-Linus/Vercel-zh-TW/issues
-// @downloadURL  https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-cn.user.js
-// @updateURL    https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-cn.user.js
+// @downloadURL  https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-zh-tw.user.js
+// @updateURL    https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-zh-tw.user.js
 // @version      0.45.19
 // @description  Vercel 控制台繁體中文翻譯油猴腳本：內建離線本機字典，零網路請求，只翻介面、不翻專案名稱、提交訊息、建置日誌與程式碼；支援繁體/簡體/English 一鍵切換與還原，SPA 動態頁面自動跟隨。
 // @description:en  Localizes the vercel.com dashboard UI into Simplified/Traditional Chinese with an offline built-in dictionary; no network requests, fully reversible, follows dynamic SPA rendering. Project names, commits, build logs and code stay untouched.
@@ -36,7 +36,7 @@
       { code: 'en', label: 'English' },
     ],
     DEFAULT_LANG: 'zh-TW',
-    STORAGE_KEY: 'vercel-cn:settings',
+    STORAGE_KEY: 'vercel-zh-tw:settings',
     OBSERVE_DEBOUNCE_MS: 200,
     SKIP_SELECTORS: [
       'script',
@@ -53,9 +53,9 @@
       'var',
       '[contenteditable="true"]',
       '[data-vc-skip]',
-      '#vercel-cn-panel',
+      '#vercel-zh-tw-panel',
     ],
-    PANEL_ID: 'vercel-cn-panel',
+    PANEL_ID: 'vercel-zh-tw-panel',
     PANEL_Z_INDEX: 2147483000,
   };
 })((window.VercelCN = window.VercelCN || {}));
@@ -3977,10 +3977,10 @@
     langBtn: 'flex:1 1 0;min-width:0;padding:6px 4px;border:0;border-radius:6px;background:transparent;color:#a3a3a3;font-family:inherit;font-size:12px;font-weight:500;line-height:1.2;white-space:nowrap;cursor:pointer;transition:background .16s ease,color .16s ease',
   };
   ns.panelIds = {
-    head: 'vercel-cn-panel-head', title: 'vercel-cn-panel-title', controls: 'vercel-cn-panel-controls',
-    collapse: 'vercel-cn-panel-collapse', status: 'vercel-cn-panel-status', switch: 'vercel-cn-panel-switch',
-    toggle: 'vercel-cn-panel-toggle', track: 'vercel-cn-panel-track', knob: 'vercel-cn-panel-knob',
-    langGroup: 'vercel-cn-panel-lang-group', langOption: 'vercel-cn-panel-lang-',
+    head: 'vercel-zh-tw-panel-head', title: 'vercel-zh-tw-panel-title', controls: 'vercel-zh-tw-panel-controls',
+    collapse: 'vercel-zh-tw-panel-collapse', status: 'vercel-zh-tw-panel-status', switch: 'vercel-zh-tw-panel-switch',
+    toggle: 'vercel-zh-tw-panel-toggle', track: 'vercel-zh-tw-panel-track', knob: 'vercel-zh-tw-panel-knob',
+    langGroup: 'vercel-zh-tw-panel-lang-group', langOption: 'vercel-zh-tw-panel-lang-',
   };
 })((window.VercelCN = window.VercelCN || {}));
 ((ns) => {

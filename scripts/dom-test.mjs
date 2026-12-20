@@ -84,17 +84,17 @@ ns.scanner.stop();
 
 // 面板：语义化 ID、面板自身不参与翻译、收起与开关状态
 ns.panel.init();
-const host = window.document.getElementById('vercel-cn-panel');
+const host = window.document.getElementById('vercel-zh-tw-panel');
 assert.ok(host, '面板宿主应存在');
 for (const id of [
-  'vercel-cn-panel-head',
-  'vercel-cn-panel-title',
-  'vercel-cn-panel-collapse',
-  'vercel-cn-panel-toggle',
-  'vercel-cn-panel-track',
-  'vercel-cn-panel-lang-group',
-  'vercel-cn-panel-lang-zh-cn',
-  'vercel-cn-panel-lang-en',
+  'vercel-zh-tw-panel-head',
+  'vercel-zh-tw-panel-title',
+  'vercel-zh-tw-panel-collapse',
+  'vercel-zh-tw-panel-toggle',
+  'vercel-zh-tw-panel-track',
+  'vercel-zh-tw-panel-lang-group',
+  'vercel-zh-tw-panel-lang-zh-cn',
+  'vercel-zh-tw-panel-lang-en',
 ]) {
   assert.ok(window.document.getElementById(id), '缺少语义化 ID: ' + id);
 }
@@ -109,24 +109,24 @@ window.document.body.appendChild(probe);
 ns.scanner.start();
 ns.scanner.applyState({ enabled: true, lang: 'zh-CN' });
 assert.equal(probe.textContent, '英语');
-assert.equal(window.document.getElementById('vercel-cn-panel-title').textContent, 'Vercel 中文翻譯');
-assert.equal(window.document.getElementById('vercel-cn-panel-lang-en').textContent, 'English');
+assert.equal(window.document.getElementById('vercel-zh-tw-panel-title').textContent, 'Vercel 中文翻譯');
+assert.equal(window.document.getElementById('vercel-zh-tw-panel-lang-en').textContent, 'English');
 
 // 收起面板：标题缩写、语言组隐藏
-window.document.getElementById('vercel-cn-panel-collapse').click();
-assert.equal(window.document.getElementById('vercel-cn-panel-title').textContent, 'Vercel 中譯');
-assert.equal(window.document.getElementById('vercel-cn-panel-lang-group').style.display, 'none');
+window.document.getElementById('vercel-zh-tw-panel-collapse').click();
+assert.equal(window.document.getElementById('vercel-zh-tw-panel-title').textContent, 'Vercel 中譯');
+assert.equal(window.document.getElementById('vercel-zh-tw-panel-lang-group').style.display, 'none');
 
 // 关闭开关：页面文本还原为英文，面板文案不受影响
-const toggle = window.document.getElementById('vercel-cn-panel-toggle');
+const toggle = window.document.getElementById('vercel-zh-tw-panel-toggle');
 toggle.checked = false;
 toggle.dispatchEvent(new window.Event('change'));
 assert.equal(probe.textContent, 'English');
-assert.equal(window.document.getElementById('vercel-cn-panel-title').textContent, 'Vercel 中譯');
+assert.equal(window.document.getElementById('vercel-zh-tw-panel-title').textContent, 'Vercel 中譯');
 
 // 面板拖动把手：松手后恢复 grab（清空会连 cssText 里的 cursor:grab 一并删掉）
 // 同时验证 attach 幂等：重复调用不叠加 window 级监听，一次 pointerup 只落盘一次
-const handle = window.document.getElementById('vercel-cn-panel-head');
+const handle = window.document.getElementById('vercel-zh-tw-panel-head');
 let saveCount = 0;
 const originalSave = ns.panelStore.save;
 try {

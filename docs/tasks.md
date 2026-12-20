@@ -10,7 +10,7 @@
 
 - **目标**：为 <https://vercel.com/> 提供实时界面中文化的 Tampermonkey（油猴）脚本。
 - **语言**：简体中文（默认）→ 繁体中文 → 英文。
-- **交付形态**：单文件 `dist/vercel-cn.user.js`，`@grant none`，离线、零外部依赖。
+- **交付形态**：单文件 `dist/vercel-zh-tw.user.js`，`@grant none`，离线、零外部依赖。
 - **翻译来源**：内置词典 + 日期本地化。词典由 32 个词典子模块组成（30 个业务域 + 2 个动态规则模块），共 1952 词条 / 71 规则。
 - 当前版本：0.45.19（与 `VERSION` 一致，由 `version:check` 校验）。
 
@@ -46,7 +46,7 @@ T-01 ~ T-150 中除预留编号 T-129 外均已实施并归档，累计 1952 词
 | T-147 | 0.45.18 | 环境变量页；新建 `dict/env.js` 承接说明、页签、筛选器、空态与系统变量开关 | 1952 / 71 |
 | T-148 | 不升版（治理） | 发布链路自动化：`release.yml` 标签触发发布、`release-notes.mjs` 生成正文、`docs/发布流程.md` 检查清单与 GreasyFork 同步 | 1952 / 71 |
 | T-149 | 不升版（治理） | GreasyFork 上架（脚本 610969）并配置源代码自动同步；README 与发布流程补入口、统计口径与 webhook 说明 | 1952 / 71 |
-| T-150 | 0.45.19 | 全仓审查收口：仓库 URL 统一为 `Vercel-CN`（90 处，含 github.io 死链）、新增 `check:landing` 展示页一致性校验并入 CI、`version:check` 补进两道工作流、Skew Protection 译名统一「版本偏移保护」 | 1952 / 71 |
+| T-150 | 0.45.19 | 全仓审查收口：仓库 URL 统一为 `Vercel-zh-TW`（90 处，含 github.io 死链）、新增 `check:landing` 展示页一致性校验并入 CI、`version:check` 补进两道工作流、Skew Protection 译名统一「版本偏移保护」 | 1952 / 71 |
 
 ## 4. 待办与优先级评估（2026-12-09）
 

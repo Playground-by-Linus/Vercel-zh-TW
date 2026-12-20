@@ -1,8 +1,8 @@
 name: release
 
 # 打标签即发布：vX.Y.Z 标签必须与根目录 VERSION 完全一致。
-# 该工作流复用与 check.yml 相同的门禁，再创建 Release 并把 dist/vercel-cn.user.js 作为附件上传，
-# 保证 releases/latest/download/vercel-cn.user.js 始终指向最新产物（安装与下载统计入口）。
+# 该工作流复用与 check.yml 相同的门禁，再创建 Release 并把 dist/vercel-zh-tw.user.js 作为附件上传，
+# 保证 releases/latest/download/vercel-zh-tw.user.js 始终指向最新产物（安装与下载统计入口）。
 # 若附件上传失败或需要补传，用 workflow_dispatch 传入已存在的标签重跑，只覆盖附件、不动 Release 正文。
 
 on:
@@ -76,9 +76,9 @@ jobs:
           set -euo pipefail
           if gh release view "$TAG" > /dev/null 2>&1; then
             echo "Release ${TAG} 已存在，仅覆盖附件"
-            gh release upload "$TAG" dist/vercel-cn.user.js --clobber
+            gh release upload "$TAG" dist/vercel-zh-tw.user.js --clobber
           else
-            gh release create "$TAG" dist/vercel-cn.user.js \
+            gh release create "$TAG" dist/vercel-zh-tw.user.js \
               --title "$TAG" \
               --notes-file .release-notes.md \
               --verify-tag
@@ -89,8 +89,8 @@ jobs:
           TAG: ${{ steps.meta.outputs.tag }}
         run: |
           set -euo pipefail
-          URL="https://github.com/sutchan/Vercel-CN/releases/latest/download/vercel-cn.user.js"
-          LOCAL="$(wc -c < dist/vercel-cn.user.js | tr -d ' ')"
+          URL="https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-zh-tw.user.js"
+          LOCAL="$(wc -c < dist/vercel-zh-tw.user.js | tr -d ' ')"
           CODE=""
           for i in 1 2 3 4 5 6; do
             CODE="$(curl -sSL -o /tmp/dl.user.js -w '%{http_code}' "$URL" || true)"

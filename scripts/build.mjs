@@ -1,5 +1,5 @@
 /**
- * 打包脚本：按依赖顺序合并 src/ 模块，生成单文件油猴脚本 dist/vercel-cn.user.js
+ * 打包脚本：按依赖顺序合并 src/ 模块，生成单文件油猴脚本 dist/vercel-zh-tw.user.js
  * path: scripts/build.mjs
  * version: 0.45.15
  *
@@ -24,8 +24,8 @@ function header(version) {
 // @namespace    https://github.com/Playground-by-Linus/Vercel-zh-TW
 // @homepageURL  https://github.com/Playground-by-Linus/Vercel-zh-TW
 // @supportURL   https://github.com/Playground-by-Linus/Vercel-zh-TW/issues
-// @downloadURL  https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-cn.user.js
-// @updateURL    https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-cn.user.js
+// @downloadURL  https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-zh-tw.user.js
+// @updateURL    https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-zh-tw.user.js
 // @version      ${version}
 // @description  Vercel 控制台繁體中文翻譯油猴腳本：內建離線本機字典，零網路請求，只翻介面、不翻專案名稱、提交訊息、建置日誌與程式碼；支援繁體/簡體/English 一鍵切換與還原，SPA 動態頁面自動跟隨。
 // @description:en  Localizes the vercel.com dashboard UI into Simplified/Traditional Chinese with an offline built-in dictionary; no network requests, fully reversible, follows dynamic SPA rendering. Project names, commits, build logs and code stay untouched.
@@ -111,9 +111,9 @@ async function main() {
 
   const outDir = join(root, 'dist');
   await mkdir(outDir, { recursive: true });
-  const outFile = join(outDir, 'vercel-cn.user.js');
+  const outFile = join(outDir, 'vercel-zh-tw.user.js');
   await writeFile(outFile, bundle, 'utf8');
-  console.log(`[build] 已生成 dist/vercel-cn.user.js (v${version})`);
+  console.log(`[build] 已生成 dist/vercel-zh-tw.user.js (v${version})`);
 }
 
 main().catch((e) => {

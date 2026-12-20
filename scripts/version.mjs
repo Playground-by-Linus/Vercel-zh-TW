@@ -16,7 +16,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const VERSION_FILE = join(root, 'VERSION');
 const PKG_FILE = join(root, 'package.json');
 const LOCK_FILE = join(root, 'package-lock.json');
-const BUNDLE_FILE = join(root, 'dist', 'vercel-cn.user.js');
+const BUNDLE_FILE = join(root, 'dist', 'vercel-zh-tw.user.js');
 
 const SEMVER_RE = /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$/;
 
@@ -98,7 +98,7 @@ async function collectVersionSlots() {
       ['package.json#version', pkg.version],
       ['package-lock.json#version', lock.version],
       ['package-lock.json#packages[""]', lock.packages?.['']?.version],
-      ['dist/vercel-cn.user.js#@version', bundleMatch?.[1]],
+      ['dist/vercel-zh-tw.user.js#@version', bundleMatch?.[1]],
       ['README.md#当前版本', readmeCurrentMatch?.[1]],
       ['README.md#事实表版本', readmeFactMatch?.[1]],
       ['docs/tasks.md#当前版本', tasksMatch?.[1]],

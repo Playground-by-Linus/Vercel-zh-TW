@@ -59,8 +59,8 @@ async function main() {
     }
   }
   try {
-    const bundle = await readFile(join(root, 'dist', 'vercel-cn.user.js'), 'utf8');
-    syntaxCheck(bundle, 'dist/vercel-cn.user.js');
+    const bundle = await readFile(join(root, 'dist', 'vercel-zh-tw.user.js'), 'utf8');
+    syntaxCheck(bundle, 'dist/vercel-zh-tw.user.js');
   } catch (e) {
     // 仅当产物尚未生成时跳过；已存在产物若语法错误必须计入失败，
     // 否则损坏的 dist 会在 check 阶段被静默放过。
@@ -72,7 +72,7 @@ async function main() {
     }
   }
 
-  // 1.1) 安全与 ID 基线：源码禁用内联执行面；元素 id 统一 vercel-cn- 前缀
+  // 1.1) 安全与 ID 基线：源码禁用内联执行面；元素 id 统一 vercel-zh-tw- 前缀
   // 正则统一允许标识符与括号之间存在空白（new Function (…) / eval (…)），
   // 并覆盖 += 等复合赋值与 outerHTML，避免只写标准写法就能绕过门禁。
   const FORBIDDEN = [
@@ -92,8 +92,8 @@ async function main() {
       }
     }
     for (const m of code.matchAll(ID_PATTERN)) {
-      if (!m[1].startsWith('vercel-cn-')) {
-        console.error(`✗ src/${name}.js 元素 id "${m[1]}" 未使用 vercel-cn- 前缀`);
+      if (!m[1].startsWith('vercel-zh-tw-')) {
+        console.error(`✗ src/${name}.js 元素 id "${m[1]}" 未使用 vercel-zh-tw- 前缀`);
         errors++;
       }
     }

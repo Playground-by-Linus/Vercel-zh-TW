@@ -8,14 +8,14 @@
 ### 1.1 展示页（Vercel 静态站）
 - 唯一来源：`site/index.html`，单文件内联 CSS + 原生 JS（IIFE），零外部框架与运行时依赖。
 - 已实现能力：
-  - CSS 变量双主题（深色默认 / `[data-theme="light"]` 浅色），跟随系统、手动选择持久化到 localStorage（键 `vercel-cn:theme`），head 内联防闪烁脚本。
-  - 统计卡片：客户端 `fetch` GitHub API（仓库 + Releases），计算附件 `vercel-cn.user.js` 累计下载量、Stars、最新版本；localStorage 缓存 10 分钟（键 `vercel-cn:site-stats`），离线回退上次值。
+  - CSS 变量双主题（深色默认 / `[data-theme="light"]` 浅色），跟随系统、手动选择持久化到 localStorage（键 `vercel-zh-tw:theme`），head 内联防闪烁脚本。
+  - 统计卡片：客户端 `fetch` GitHub API（仓库 + Releases），计算附件 `vercel-zh-tw.user.js` 累计下载量、Stars、最新版本；localStorage 缓存 10 分钟（键 `vercel-zh-tw:site-stats`），离线回退上次值。
   - SEO：`title` / `description` / `keywords` / OG / Twitter Card / canonical，两段 JSON-LD（`SoftwareApplication` + `FAQPage`）。
   - 区块：导航、Hero、统计、功能卡片、截图、三步安装、运行约束、FAQ、页脚；响应式断点 `960px`。
 - 部署：根 `vercel.json` 设 `"outputDirectory": "site"`，`cleanUrls`；`site/vercel.json` 配静态资源长缓存头。
 
 ### 1.2 另一个静态页（GitHub Pages 落地页）
-- `docs/index.html`：GitHub Pages 落地页，`canonical` 指向 `https://sutchan.github.io/Vercel-CN/`，承载完整 meta / OG / JSON-LD。**与 Vercel 展示页是两套部署口径，本次迁移默认不动它。**
+- `docs/index.html`：GitHub Pages 落地页，`canonical` 指向 `https://sutchan.github.io/Vercel-zh-TW/`，承载完整 meta / OG / JSON-LD。**与 Vercel 展示页是两套部署口径，本次迁移默认不动它。**
 
 ### 1.3 素材与产物体积（不含 node_modules / .git）
 | 项 | 路径 | 体积 | 说明 |
@@ -23,7 +23,7 @@
 | 面板截图（展开） | `site/assets/panel.png` | 6.5 KB | Hero 与截图区复用 |
 | 面板截图（收起） | `site/assets/panel-collapsed.png` | 2.3 KB | 截图区 |
 | 社交预览图 | `site/assets/social-preview.png` | 61 KB | OG 分享图 |
-| 油猴脚本产物 | `dist/vercel-cn.user.js` | 281 KB | Release 附件分发，非展示页资产 |
+| 油猴脚本产物 | `dist/vercel-zh-tw.user.js` | 281 KB | Release 附件分发，非展示页资产 |
 
 ### 1.4 门禁与工程边界
 - `scripts/check.mjs` / `dom-test.mjs` / `build.mjs` 只校验 `src/` 词典与 `dist/` 产物，**不扫描 `site/` 展示页**。
@@ -43,7 +43,7 @@
 
 ## 3. 目标目录结构（App Router 静态导出）
 
-展示页 Next 源码落在 `src/site/`，与油猴脚本打包源分区；`site/` 保留为静态导出产物目录（部署口径不变）。`src/site/` **不进入** `scripts/modules.mjs` 的打包清单，`build.mjs` / `check.mjs` 只处理脚本模块，天然隔离，避免 Next / React 代码被拼进 `dist/vercel-cn.user.js`。
+展示页 Next 源码落在 `src/site/`，与油猴脚本打包源分区；`site/` 保留为静态导出产物目录（部署口径不变）。`src/site/` **不进入** `scripts/modules.mjs` 的打包清单，`build.mjs` / `check.mjs` 只处理脚本模块，天然隔离，避免 Next / React 代码被拼进 `dist/vercel-zh-tw.user.js`。
 
 ```
 src/site/                     # Next 展示页源码（App Router，独立依赖）
@@ -81,13 +81,13 @@ site/                         # Next 静态导出产物目录（Vercel 部署口
 | 现有实现（`site/index.html`） | Next 迁移落点 | 注意事项 |
 |---|---|---|
 | `:root` / `[data-theme="light"]` CSS 变量 | `app/globals.css` 原样搬迁 | 变量名与取值不变，保证深色/浅色配色一致 |
-| head 内联防闪烁脚本（读 localStorage / 系统偏好写 `data-theme`） | `layout.jsx` 的 `<head>` 内联 `<script>` | 必须在首屏渲染前执行，避免深浅色闪烁；localStorage 键 `vercel-cn:theme` 不变 |
+| head 内联防闪烁脚本（读 localStorage / 系统偏好写 `data-theme`） | `layout.jsx` 的 `<head>` 内联 `<script>` | 必须在首屏渲染前执行，避免深浅色闪烁；localStorage 键 `vercel-zh-tw:theme` 不变 |
 | 主题切换按钮 `#site-theme-toggle`（日月图标、aria-label、图标显隐） | `SiteNav.jsx`（Client） | ID 前缀保留 `site-*`；`aria-label` 随主题切换文案保留 |
-| 统计 IIFE（fetch 仓库 + Releases、算下载量/Stars/版本、10 分钟缓存、离线回退） | `Stats.jsx`（Client）`useEffect` | 取数口径与缓存键 `vercel-cn:site-stats` 不变；静态导出下仍是客户端请求，无服务端兜底 |
+| 统计 IIFE（fetch 仓库 + Releases、算下载量/Stars/版本、10 分钟缓存、离线回退） | `Stats.jsx`（Client）`useEffect` | 取数口径与缓存键 `vercel-zh-tw:site-stats` 不变；静态导出下仍是客户端请求，无服务端兜底 |
 | 两段 JSON-LD（SoftwareApplication / FAQPage） | `layout.jsx` / `page.jsx` 直出 `<script type="application/ld+json">` | `softwareVersion`、`description`、`featureList` 等字段与现网一致 |
 | SEO meta（title/description/OG/Twitter/canonical） | `layout.jsx` 导出 `metadata` | 域名回填口径与 `docs/seo-geo.md` §6.5 保持三处一致 |
 | `<img>` 三张截图 / 社交预览 | `public/assets/` + 普通 `<img>` | 静态导出关闭 Next Image Optimization（`images.unoptimized`）；不引入远程图 |
-| 安装 / 仓库 / 许可 / Releases 链接 | 组件内 `<a>` | 安装链接仍指向 `releases/latest/download/vercel-cn.user.js`，下载量口径不变 |
+| 安装 / 仓库 / 许可 / Releases 链接 | 组件内 `<a>` | 安装链接仍指向 `releases/latest/download/vercel-zh-tw.user.js`，下载量口径不变 |
 | `@media (max-width:960px)` 响应式 | `globals.css` 原样保留 | 移动端导航链接折叠、主题按钮保留 |
 
 ## 5. 与现有工程、门禁、规范的衔接
@@ -113,7 +113,7 @@ site/                         # Next 静态导出产物目录（Vercel 部署口
 | 数据类别 | 现状落点 | 规模 / 特征 | 适合 Blob？ | 判定理由与建议 |
 |---|---|---|---|---|
 | 界面截图素材（panel / panel-collapsed / social-preview） | git 内 `site/assets/` | 共约 70 KB，二进制 PNG | **暂不需要，留 git** | 体积极小，随版本追溯更简单；待截图套数增多、分辨率提高或素材频繁替换时，再评估迁 Blob。 |
-| 油猴脚本产物 `dist/vercel-cn.user.js` | Release 附件 | 281 KB，分发载体 | **不适合** | 安装口径要求 latest Release 附件下载计数；Blob 链接不计入 GitHub Release 下载量，会破坏现有统计口径。 |
+| 油猴脚本产物 `dist/vercel-zh-tw.user.js` | Release 附件 | 281 KB，分发载体 | **不适合** | 安装口径要求 latest Release 附件下载计数；Blob 链接不计入 GitHub Release 下载量，会破坏现有统计口径。 |
 | 词典词条 / 规则（`src/dict/*.js`） | git 源码 | 1863 词条 / 65 规则，文本 | **不适合** | 需版本 diff、CI 校验、编译进脚本，是核心源码资产，必须留 git。 |
 | 运行时统计缓存（下载量 / Stars / 版本） | 客户端 localStorage，10 分钟 | 小体积、低频读、可重建 | **不需要 Blob** | 属会话/短期缓存，对象存储不适合高频读写；现状 localStorage 已足够。若改服务端缓存，应选 KV / 内存，而非 Blob。 |
 | 文档 / 台账（CHANGELOG、术语表、tasks、README） | git 文本 | 需版本追溯与评审 | **不适合** | 文本资产走 git，便于 diff、评审与回溯。 |
@@ -128,7 +128,7 @@ site/                         # Next 静态导出产物目录（Vercel 部署口
 
 ### 7.3 不适合、应留 git 的数据（归纳）
 - **源码与词典**：`src/`、`scripts/`、配置、术语表、文档——需要 diff、CI 校验、版本回溯。
-- **分发产物**：`dist/vercel-cn.user.js`——走 GitHub Release，保证下载量口径。
+- **分发产物**：`dist/vercel-zh-tw.user.js`——走 GitHub Release，保证下载量口径。
 - **高频计数 / 会话缓存**：用内存、localStorage 或 KV；Blob 是对象存储，不承担计数与短生命周期缓存。
 - **凭据 / 密钥**：任何认证信息绝不明文存入 Blob。
 

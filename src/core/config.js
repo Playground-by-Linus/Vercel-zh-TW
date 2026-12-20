@@ -18,7 +18,7 @@
     DEFAULT_LANG: 'zh-TW',
 
     // localStorage 键
-    STORAGE_KEY: 'vercel-cn:settings',
+    STORAGE_KEY: 'vercel-zh-tw:settings',
 
     // 动态监听防抖（毫秒）
     OBSERVE_DEBOUNCE_MS: 200,
@@ -40,11 +40,11 @@
       'var',
       '[contenteditable="true"]',
       '[data-vc-skip]',
-      '#vercel-cn-panel',
+      '#vercel-zh-tw-panel',
     ],
 
     // 控制面板配置
-    PANEL_ID: 'vercel-cn-panel',
+    PANEL_ID: 'vercel-zh-tw-panel',
     PANEL_Z_INDEX: 2147483000,
   };
 })((window.VercelCN = window.VercelCN || {}));

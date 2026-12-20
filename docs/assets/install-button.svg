@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 108" width="680" height="108" role="img" aria-label="一键安装 vercel-cn.user.js">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 108" width="680" height="108" role="img" aria-label="一键安装 vercel-zh-tw.user.js">
   <defs>
     <linearGradient id="btnBg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#1a1a1a"/>
@@ -17,7 +17,7 @@
     <path d="M24 12 L36 33 L12 33 Z" fill="#000000"/>
   </g>
 
-  <text class="btnTitle" x="96" y="50">一键安装 vercel-cn.user.js</text>
+  <text class="btnTitle" x="96" y="50">一键安装 vercel-zh-tw.user.js</text>
   <text class="btnSub" x="97" y="76">releases/latest/download · 由 GitHub 计数下载量</text>
 
   <path d="M634 46 L646 54 L634 62" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
