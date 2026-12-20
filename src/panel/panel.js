@@ -31,27 +31,27 @@
     const host = el('div', CSS.host, {
       id: ns.config.PANEL_ID,
       role: 'region',
-      'aria-label': 'Vercel 中文翻译控制面板',
+      'aria-label': 'Vercel 中文翻譯控制面板',
       'data-vc-skip': '',
       'data-vc-role': 'control-panel',
     });
     host.style.zIndex = String(ns.config.PANEL_Z_INDEX);
 
-    const title = el('span', CSS.title, { id: ID.title, text: 'Vercel 中文翻译' });
+    const title = el('span', CSS.title, { id: ID.title, text: 'Vercel 中文翻譯' });
     const collapse = el('button', CSS.collapse, {
       id: ID.collapse,
       type: 'button',
-      title: '收起面板',
-      'aria-label': '收起面板',
+      title: '收合面板',
+      'aria-label': '收合面板',
       text: '−',
     });
-    const status = el('span', CSS.status, { id: ID.status, text: '开启' });
+    const status = el('span', CSS.status, { id: ID.status, text: '開啟' });
     const track = el('span', CSS.track, { id: ID.track });
     const knob = el('span', CSS.knob, { id: ID.knob });
     const toggle = el('input', CSS.toggle, {
       id: ID.toggle,
       type: 'checkbox',
-      'aria-label': '翻译开关',
+      'aria-label': '翻譯開關',
       'data-vc-role': 'toggle',
     });
     const label = el('label', CSS.switch, { id: ID.switch });
@@ -66,7 +66,7 @@
     const langGroup = el('div', CSS.langGroup, {
       id: ID.langGroup,
       role: 'group',
-      'aria-label': '目标语言',
+      'aria-label': '目標語言',
     });
     host.append(head, langGroup);
 
@@ -133,16 +133,16 @@
       ui.toggle.checked = s.enabled;
       ui.track.style.background = s.enabled ? '#0070f3' : '#3f3f3f';
       ui.knob.style.transform = s.enabled ? 'translateX(14px)' : 'translateX(0)';
-      ui.status.textContent = s.enabled ? '开启' : '关闭';
+      ui.status.textContent = s.enabled ? '開啟' : '關閉';
       ui.status.style.color = s.enabled ? '#ededed' : '#8f8f8f';
 
-      // 收起：隐藏语言组与状态文字，标题缩为「Vercel 中译」，宽度自适应
+      // 收合：隱藏語言組與狀態文字，標題縮為「Vercel 中譯」，寬度自適應
       const collapsed = !!s.collapsed;
       ui.langGroup.style.display = collapsed ? 'none' : 'flex';
       ui.status.style.display = collapsed ? 'none' : 'inline';
-      ui.title.textContent = collapsed ? 'Vercel 中译' : 'Vercel 中文翻译';
+      ui.title.textContent = collapsed ? 'Vercel 中譯' : 'Vercel 中文翻譯';
       ui.collapse.textContent = collapsed ? '+' : '−';
-      const label = collapsed ? '展开面板' : '收起面板';
+      const label = collapsed ? '展開面板' : '收合面板';
       ui.collapse.title = label;
       ui.collapse.setAttribute('aria-label', label);
       ui.host.style.width = collapsed ? 'auto' : ''; // 展开时回落到 CSS 宽度，避免与样式表重复写死 244px

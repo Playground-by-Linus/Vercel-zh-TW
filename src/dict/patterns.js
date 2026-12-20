@@ -40,17 +40,17 @@
     {
       test: /^Built in (\d+)m\s*(\d+)s$/i,
       'zh-CN': '构建耗时 $1 分 $2 秒',
-      'zh-TW': '構建耗時 $1 分 $2 秒',
+      'zh-TW': '建置耗時 $1 分 $2 秒',
     },
     {
       test: /^Built in (\d+)\s*(?:s|secs?|seconds?)$/i,
       'zh-CN': '构建耗时 $1 秒',
-      'zh-TW': '構建耗時 $1 秒',
+      'zh-TW': '建置耗時 $1 秒',
     },
     {
       test: /^Built in (\d+)\s*(?:m|mins?|minutes?)$/i,
       'zh-CN': '构建耗时 $1 分钟',
-      'zh-TW': '構建耗時 $1 分鐘',
+      'zh-TW': '建置耗時 $1 分鐘',
     },
     {
       test: /^Updated (\d+)\s*(?:s|secs?|seconds?) ago$/i,

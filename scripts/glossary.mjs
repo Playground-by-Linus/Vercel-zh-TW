@@ -10,6 +10,12 @@ export const BANNED_TERMS = [
   { field: 'zh-TW', re: /智能體/, fix: '智慧代理' },
   // 繁体：Key 统一用「金鑰」，不用「密鑰」
   { field: 'zh-TW', re: /密鑰/, fix: '金鑰' },
+  // 繁體（台灣用語）：統一用字
+  { field: 'zh-TW', re: /構建/, fix: '建置' },
+  { field: 'zh-TW', re: /點擊/, fix: '點選' },
+  { field: 'zh-TW', re: /窗口/, fix: '視窗' },
+  { field: 'zh-TW', re: /保存/, fix: '儲存' },
+  { field: 'zh-TW', re: /運行/, fix: '執行' },
   // 简体：Vercel Storage 的 Store 统一叫「存储库」，不简写成「存储」
   { field: 'zh-CN', re: /创建存储(?!库)/, fix: '创建存储库' },
   { field: 'zh-CN', re: /连接存储(?!库)/, fix: '连接存储库' },

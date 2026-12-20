@@ -109,12 +109,12 @@ window.document.body.appendChild(probe);
 ns.scanner.start();
 ns.scanner.applyState({ enabled: true, lang: 'zh-CN' });
 assert.equal(probe.textContent, '英语');
-assert.equal(window.document.getElementById('vercel-cn-panel-title').textContent, 'Vercel 中文翻译');
+assert.equal(window.document.getElementById('vercel-cn-panel-title').textContent, 'Vercel 中文翻譯');
 assert.equal(window.document.getElementById('vercel-cn-panel-lang-en').textContent, 'English');
 
 // 收起面板：标题缩写、语言组隐藏
 window.document.getElementById('vercel-cn-panel-collapse').click();
-assert.equal(window.document.getElementById('vercel-cn-panel-title').textContent, 'Vercel 中译');
+assert.equal(window.document.getElementById('vercel-cn-panel-title').textContent, 'Vercel 中譯');
 assert.equal(window.document.getElementById('vercel-cn-panel-lang-group').style.display, 'none');
 
 // 关闭开关：页面文本还原为英文，面板文案不受影响
@@ -122,7 +122,7 @@ const toggle = window.document.getElementById('vercel-cn-panel-toggle');
 toggle.checked = false;
 toggle.dispatchEvent(new window.Event('change'));
 assert.equal(probe.textContent, 'English');
-assert.equal(window.document.getElementById('vercel-cn-panel-title').textContent, 'Vercel 中译');
+assert.equal(window.document.getElementById('vercel-cn-panel-title').textContent, 'Vercel 中譯');
 
 // 面板拖动把手：松手后恢复 grab（清空会连 cssText 里的 cursor:grab 一并删掉）
 // 同时验证 attach 幂等：重复调用不叠加 window 级监听，一次 pointerup 只落盘一次

@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Vercel 汉化脚本（离线词典·简繁英切换）
+// @name         Vercel 繁體中文翻譯（離線字典·繁簡英切換）
 // @name:en      Vercel Chinese Translator
 // @namespace    https://github.com/Playground-by-Linus/Vercel-zh-TW
 // @homepageURL  https://github.com/Playground-by-Linus/Vercel-zh-TW
@@ -7,7 +7,7 @@
 // @downloadURL  https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-cn.user.js
 // @updateURL    https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-cn.user.js
 // @version      0.45.19
-// @description  Vercel 控制台汉化油猴脚本：内置离线本地词典，零网络请求，只翻界面、不翻项目名、提交信息、构建日志与代码；支持简体/繁体/English 一键切换与还原，SPA 动态页面自动跟随。
+// @description  Vercel 控制台繁體中文翻譯油猴腳本：內建離線本機字典，零網路請求，只翻介面、不翻專案名稱、提交訊息、建置日誌與程式碼；支援繁體/簡體/English 一鍵切換與還原，SPA 動態頁面自動跟隨。
 // @description:en  Localizes the vercel.com dashboard UI into Simplified/Traditional Chinese with an offline built-in dictionary; no network requests, fully reversible, follows dynamic SPA rendering. Project names, commits, build logs and code stay untouched.
 // @author       sutchan
 // @license      MIT
@@ -31,11 +31,11 @@
   'use strict';
   ns.config = {
     LANGUAGES: [
-      { code: 'zh-CN', label: '简体中文' },
       { code: 'zh-TW', label: '繁體中文' },
+      { code: 'zh-CN', label: '简体中文' },
       { code: 'en', label: 'English' },
     ],
-    DEFAULT_LANG: 'zh-CN',
+    DEFAULT_LANG: 'zh-TW',
     STORAGE_KEY: 'vercel-cn:settings',
     OBSERVE_DEBOUNCE_MS: 200,
     SKIP_SELECTORS: [
@@ -300,7 +300,7 @@
     'Environment Variables': { 'zh-CN': '环境变量', 'zh-TW': '環境變數' },
     'Integrations': { 'zh-CN': '集成', 'zh-TW': '整合' },
     'Firewall': { 'zh-CN': '防火墙', 'zh-TW': '防火牆' },
-    'Edge Config': { 'zh-CN': '边缘配置', 'zh-TW': '邊緣配置' },
+    'Edge Config': { 'zh-CN': '边缘配置', 'zh-TW': '邊緣組態' },
     'Observability': { 'zh-CN': '可观测性', 'zh-TW': '可觀測性' },
     'Usage': { 'zh-CN': '用量', 'zh-TW': '用量' },
     'Activity': { 'zh-CN': '活动', 'zh-TW': '活動' },
@@ -311,24 +311,24 @@
     'Connect Git Repository': { 'zh-CN': '连接 Git 仓库', 'zh-TW': '連線 Git 儲存庫' },
     'Root Directory': { 'zh-CN': '根目录', 'zh-TW': '根目錄' },
     'Output Directory': { 'zh-CN': '输出目录', 'zh-TW': '輸出目錄' },
-    'Build Command': { 'zh-CN': '构建命令', 'zh-TW': '構建命令' },
+    'Build Command': { 'zh-CN': '构建命令', 'zh-TW': '建置命令' },
     'Install Command': { 'zh-CN': '安装命令', 'zh-TW': '安裝命令' },
     'Node.js Version': { 'zh-CN': 'Node.js 版本', 'zh-TW': 'Node.js 版本' },
     'Framework Preset': { 'zh-CN': '框架预设', 'zh-TW': '框架預設' },
     'Production': { 'zh-CN': '生产', 'zh-TW': '正式' },
     'Preview': { 'zh-CN': '预览', 'zh-TW': '預覽' },
     'Development': { 'zh-CN': '开发', 'zh-TW': '開發' },
-    'Building': { 'zh-CN': '构建中', 'zh-TW': '構建中' },
+    'Building': { 'zh-CN': '构建中', 'zh-TW': '建置中' },
     'Queued': { 'zh-CN': '排队中', 'zh-TW': '佇列中' },
     'Ready': { 'zh-CN': '就绪', 'zh-TW': '就緒' },
     'Error': { 'zh-CN': '错误', 'zh-TW': '錯誤' },
     'Failed': { 'zh-CN': '失败', 'zh-TW': '失敗' },
     'Canceled': { 'zh-CN': '已取消', 'zh-TW': '已取消' },
     'Skipped': { 'zh-CN': '已跳过', 'zh-TW': '已略過' },
-    'Running': { 'zh-CN': '运行中', 'zh-TW': '運行中' },
+    'Running': { 'zh-CN': '运行中', 'zh-TW': '執行中' },
     'Redeploy': { 'zh-CN': '重新部署', 'zh-TW': '重新部署' },
     'Deploy': { 'zh-CN': '部署', 'zh-TW': '部署' },
-    'View build': { 'zh-CN': '查看构建', 'zh-TW': '查看構建' },
+    'View build': { 'zh-CN': '查看构建', 'zh-TW': '查看建置' },
     'View Logs': { 'zh-CN': '查看日志', 'zh-TW': '查看日誌' },
     'Source': { 'zh-CN': '来源', 'zh-TW': '來源' },
     'Branch': { 'zh-CN': '分支', 'zh-TW': '分支' },
@@ -336,8 +336,8 @@
     'Framework': { 'zh-CN': '框架', 'zh-TW': '框架' },
     'Deployment': { 'zh-CN': '部署', 'zh-TW': '部署' },
     'Deployment Settings': { 'zh-CN': '部署设置', 'zh-TW': '部署設定' },
-    'Build Logs': { 'zh-CN': '构建日志', 'zh-TW': '構建日誌' },
-    'Runtime Logs': { 'zh-CN': '运行日志', 'zh-TW': '運行日誌' },
+    'Build Logs': { 'zh-CN': '构建日志', 'zh-TW': '建置日誌' },
+    'Runtime Logs': { 'zh-CN': '运行日志', 'zh-TW': '執行日誌' },
     'Function Logs': { 'zh-CN': '函数日志', 'zh-TW': '函式日誌' },
     'Rollback': { 'zh-CN': '回滚', 'zh-TW': '復原' },
     'Promote to Production': { 'zh-CN': '提升到生产环境', 'zh-TW': '提升至正式環境' },
@@ -383,13 +383,13 @@
     'Production Branch': { 'zh-CN': '生产分支', 'zh-TW': '正式分支' },
     'Preview Branch': { 'zh-CN': '预览分支', 'zh-TW': '預覽分支' },
     'Automatic Deployments': { 'zh-CN': '自动部署', 'zh-TW': '自動部署' },
-    'Ignored Build Step': { 'zh-CN': '忽略构建步骤', 'zh-TW': '略過構建步驟' },
-    'Build Cache': { 'zh-CN': '构建缓存', 'zh-TW': '構建快取' },
-    'Build Machine': { 'zh-CN': '构建机器', 'zh-TW': '構建機器' },
-    'Build Time': { 'zh-CN': '构建时间', 'zh-TW': '構建時間' },
-    'Build Output': { 'zh-CN': '构建输出', 'zh-TW': '構建輸出' },
-    'Build Settings': { 'zh-CN': '构建设置', 'zh-TW': '構建設定' },
-    'Build Step': { 'zh-CN': '构建步骤', 'zh-TW': '構建步驟' },
+    'Ignored Build Step': { 'zh-CN': '忽略构建步骤', 'zh-TW': '略過建置步驟' },
+    'Build Cache': { 'zh-CN': '构建缓存', 'zh-TW': '建置快取' },
+    'Build Machine': { 'zh-CN': '构建机器', 'zh-TW': '建置機器' },
+    'Build Time': { 'zh-CN': '构建时间', 'zh-TW': '建置時間' },
+    'Build Output': { 'zh-CN': '构建输出', 'zh-TW': '建置輸出' },
+    'Build Settings': { 'zh-CN': '构建设置', 'zh-TW': '建置設定' },
+    'Build Step': { 'zh-CN': '构建步骤', 'zh-TW': '建置步驟' },
     'Deploy Hook': { 'zh-CN': '部署钩子', 'zh-TW': '部署鉤子' },
     'Create Deploy Hook': { 'zh-CN': '创建部署钩子', 'zh-TW': '建立部署鉤子' },
     'Cancel Deployment': { 'zh-CN': '取消部署', 'zh-TW': '取消部署' },
@@ -465,7 +465,7 @@
     },
     "This is your project's avatar. Click it or drop an image to upload.": {
       'zh-CN': '这是项目头像。点击它或拖放图片即可上传。',
-      'zh-TW': '這是專案頭像。點擊它或拖放圖片即可上傳。',
+      'zh-TW': '這是專案頭像。點選它或拖放圖片即可上傳。',
     },
     'An avatar is optional but recommended.': {
       'zh-CN': '头像为可选项，但建议设置。',
@@ -1046,7 +1046,7 @@
     'Viewer seat': { 'zh-CN': '查看者席位', 'zh-TW': '檢視者席次' },
     'Billing seat': { 'zh-CN': '账单席位', 'zh-TW': '帳單席次' },
     'Remote Cache': { 'zh-CN': '远程缓存', 'zh-TW': '遠端快取' },
-    'Build minutes': { 'zh-CN': '构建分钟数', 'zh-TW': '構建分鐘數' },
+    'Build minutes': { 'zh-CN': '构建分钟数', 'zh-TW': '建置分鐘數' },
     'Basic machines': { 'zh-CN': '基础机器', 'zh-TW': '基礎機器' },
     'Standard machines': { 'zh-CN': '标准机器', 'zh-TW': '標準機器' },
     'Enhanced machines': { 'zh-CN': '增强机器', 'zh-TW': '增強機器' },
@@ -1104,7 +1104,7 @@
     'Global network': { 'zh-CN': '全球网络', 'zh-TW': '全球網路' },
     'Observability tools': { 'zh-CN': '可观测性工具', 'zh-TW': '可觀測性工具' },
     'Advanced WAF Protection': { 'zh-CN': '高级 WAF 防护', 'zh-TW': '進階 WAF 防護' },
-    'Elastic Build Machines': { 'zh-CN': '弹性构建机器', 'zh-TW': '彈性構建機器' },
+    'Elastic Build Machines': { 'zh-CN': '弹性构建机器', 'zh-TW': '彈性建置機器' },
     'Enterprise-grade paid add-ons': { 'zh-CN': '企业级付费附加项', 'zh-TW': '企業級付費附加項' },
     'Upgrading to paid Pro enables Elastic for eligible projects by default. Machine size is selected automatically. Build CPU-minute usage can vary and may incur charges.': {
       'zh-CN': '升级到付费 Pro 后，符合条件的项目默认启用 Elastic。机器规格自动选择；构建 CPU 分钟用量可能不同，并可能产生费用。',
@@ -1112,7 +1112,7 @@
     },
     'Learn more about Elastic Build Machines': {
       'zh-CN': '了解弹性构建机器详情',
-      'zh-TW': '進一步瞭解彈性構建機器',
+      'zh-TW': '進一步瞭解彈性建置機器',
     },
     'Learn more about Pricing and Plans': {
       'zh-CN': '了解定价与套餐详情',
@@ -1278,8 +1278,8 @@
     'Africa': { 'zh-CN': '非洲', 'zh-TW': '非洲' },
     'Middle East': { 'zh-CN': '中东', 'zh-TW': '中東' },
     'Function Regions': { 'zh-CN': '函数区域', 'zh-TW': '函式區域' },
-    'Build': { 'zh-CN': '构建', 'zh-TW': '構建' },
-    'Build & Deployment': { 'zh-CN': '构建与部署', 'zh-TW': '構建與部署' },
+    'Build': { 'zh-CN': '构建', 'zh-TW': '建置' },
+    'Build & Deployment': { 'zh-CN': '构建与部署', 'zh-TW': '建置與部署' },
     'Monorepo': { 'zh-CN': '单一仓库', 'zh-TW': '單一儲存庫' },
     'Package Manager': { 'zh-CN': '包管理器', 'zh-TW': '套件管理器' },
     'Dependencies': { 'zh-CN': '依赖', 'zh-TW': '相依套件' },
@@ -1288,8 +1288,8 @@
     'Cache Hit': { 'zh-CN': '缓存命中', 'zh-TW': '快取命中' },
     'Cache Miss': { 'zh-CN': '缓存未命中', 'zh-TW': '快取未命中' },
     'Data Cache': { 'zh-CN': '数据缓存', 'zh-TW': '資料快取' },
-    'Build Machines': { 'zh-CN': '构建机器', 'zh-TW': '構建機器' },
-    "Choose your team's default build machine for new projects.": { 'zh-CN': '为新项目选择团队默认构建机器。', 'zh-TW': '為新專案選擇團隊預設構建機器。' },
+    'Build Machines': { 'zh-CN': '构建机器', 'zh-TW': '建置機器' },
+    "Choose your team's default build machine for new projects.": { 'zh-CN': '为新项目选择团队默认构建机器。', 'zh-TW': '為新專案選擇團隊預設建置機器。' },
     'Upgrade to the Pro Plan to set Elastic or Turbo as the default machine for your team.': { 'zh-CN': '升级到 Pro 方案后，可为团队将 Elastic 或 Turbo 设为默认机器。', 'zh-TW': '升級至 Pro 方案後，可為團隊將 Elastic 或 Turbo 設為預設機器。' },
     'Choose your build settings and resources.': { 'zh-CN': '选择你的构建设置与资源。', 'zh-TW': '選擇你的建置設定與資源。' },
     'Upgrade to the Pro Plan to set Elastic or Turbo as the build machine for this project.': {
@@ -1303,16 +1303,16 @@
     },
     'build machine types': { 'zh-CN': '构建机器类型', 'zh-TW': '建置機器類型' },
     'Basic': { 'zh-CN': 'Basic', 'zh-TW': 'Basic' },
-    '2 vCPUs and 8 GB memory, cost-effective builds for smaller projects': { 'zh-CN': '2 vCPU 与 8 GB 内存，适合较小项目的高性价比构建。', 'zh-TW': '2 vCPU 與 8 GB 記憶體，適合較小專案的高性價比構建。' },
+    '2 vCPUs and 8 GB memory, cost-effective builds for smaller projects': { 'zh-CN': '2 vCPU 与 8 GB 内存，适合较小项目的高性价比构建。', 'zh-TW': '2 vCPU 與 8 GB 記憶體，適合較小專案的高性價比建置。' },
     'or learn more about': { 'zh-CN': '或了解更多关于', 'zh-TW': '或進一步瞭解' },
-    'On-Demand Concurrent Builds': { 'zh-CN': '按需并发构建', 'zh-TW': '按需並行構建' },
-    'Skip the build queue to run deployments in parallel. Usage costs apply per build minute.': { 'zh-CN': '跳过构建队列以并行运行部署。用量按构建分钟计费。', 'zh-TW': '略過構建佇列以平行執行部署。用量按構建分鐘計費。' },
-    'Run All Builds Immediately': { 'zh-CN': '立即运行所有构建', 'zh-TW': '立即執行所有構建' },
-    'All builds skip the queue and run in parallel.': { 'zh-CN': '所有构建将跳过队列并并行运行。', 'zh-TW': '所有構建將略過佇列並平行執行。' },
-    'Run up to One Build per Branch': { 'zh-CN': '每个分支最多运行一个构建', 'zh-TW': '每個分支最多執行一個構建' },
-    'One build per branch at a time. Branches run in parallel.': { 'zh-CN': '每个分支一次运行一个构建。分支之间并行运行。', 'zh-TW': '每個分支一次執行一個構建。分支之間平行執行。' },
-    'Disable On-Demand Concurrent Builds': { 'zh-CN': '禁用按需并发构建', 'zh-TW': '停用按需並行構建' },
-    'Run one build at a time. Others queue.': { 'zh-CN': '一次运行一个构建，其余排队。', 'zh-TW': '一次執行一個構建，其餘排入佇列。' },
+    'On-Demand Concurrent Builds': { 'zh-CN': '按需并发构建', 'zh-TW': '按需並行建置' },
+    'Skip the build queue to run deployments in parallel. Usage costs apply per build minute.': { 'zh-CN': '跳过构建队列以并行运行部署。用量按构建分钟计费。', 'zh-TW': '略過建置佇列以平行執行部署。用量按建置分鐘計費。' },
+    'Run All Builds Immediately': { 'zh-CN': '立即运行所有构建', 'zh-TW': '立即執行所有建置' },
+    'All builds skip the queue and run in parallel.': { 'zh-CN': '所有构建将跳过队列并并行运行。', 'zh-TW': '所有建置將略過佇列並平行執行。' },
+    'Run up to One Build per Branch': { 'zh-CN': '每个分支最多运行一个构建', 'zh-TW': '每個分支最多執行一個建置' },
+    'One build per branch at a time. Branches run in parallel.': { 'zh-CN': '每个分支一次运行一个构建。分支之间并行运行。', 'zh-TW': '每個分支一次執行一個建置。分支之間平行執行。' },
+    'Disable On-Demand Concurrent Builds': { 'zh-CN': '禁用按需并发构建', 'zh-TW': '停用按需並行建置' },
+    'Run one build at a time. Others queue.': { 'zh-CN': '一次运行一个构建，其余排队。', 'zh-TW': '一次執行一個建置，其餘排入佇列。' },
     'Skip the build queue and build deployments immediately. Usage costs apply per build minute.': {
       'zh-CN': '跳过构建队列并立即构建部署。用量按构建分钟计费。',
       'zh-TW': '略過建置佇列並立即建置部署。用量按建置分鐘計費。',
@@ -1322,10 +1322,10 @@
     'Builds are queued, maximum of one at a time': { 'zh-CN': '构建排队，每次最多一个', 'zh-TW': '建置排入佇列，每次最多一個' },
     'Immediate': { 'zh-CN': '立即', 'zh-TW': '立即' },
     'Per Branch': { 'zh-CN': '按分支', 'zh-TW': '按分支' },
-    'Learn more about On-Demand Concurrent Builds': { 'zh-CN': '了解按需并发构建详情', 'zh-TW': '進一步瞭解按需並行構建' },
+    'Learn more about On-Demand Concurrent Builds': { 'zh-CN': '了解按需并发构建详情', 'zh-TW': '進一步瞭解按需並行建置' },
     'Remote Caching': { 'zh-CN': '远程缓存', 'zh-TW': '遠端快取' },
-    'Speed up builds by sharing a cache across your team.': { 'zh-CN': '在团队内共享缓存以加快构建。', 'zh-TW': '在團隊內共享快取以加快構建。' },
-    'Builds, tests, and lints reuse cached results from your team and CI.': { 'zh-CN': '构建、测试与 lint 可复用团队和 CI 的缓存结果。', 'zh-TW': '構建、測試與 lint 可重複使用團隊和 CI 的快取結果。' },
+    'Speed up builds by sharing a cache across your team.': { 'zh-CN': '在团队内共享缓存以加快构建。', 'zh-TW': '在團隊內共享快取以加快建置。' },
+    'Builds, tests, and lints reuse cached results from your team and CI.': { 'zh-CN': '构建、测试与 lint 可复用团队和 CI 的缓存结果。', 'zh-TW': '建置、測試與 lint 可重複使用團隊和 CI 的快取結果。' },
     'Clear Remote Cache': { 'zh-CN': '清除远程缓存', 'zh-TW': '清除遠端快取' },
     "Delete all cached artifacts in your team's": { 'zh-CN': '删除团队的所有缓存产物', 'zh-TW': '刪除團隊的所有快取產物' },
     'Learn more about Remote Caching': { 'zh-CN': '了解远程缓存详情', 'zh-TW': '進一步瞭解遠端快取' },
@@ -1456,11 +1456,11 @@
     'Queries': { 'zh-CN': '查询', 'zh-TW': '查詢' },
     'No Runtime Logs in the Last 30 Minutes': {
       'zh-CN': '最近 30 分钟内无运行日志',
-      'zh-TW': '最近 30 分鐘內無運行日誌',
+      'zh-TW': '最近 30 分鐘內無執行日誌',
     },
     'Runtime logs show console output and errors from your Functions and services.': {
       'zh-CN': '运行日志显示函数和服务的控制台输出及错误。',
-      'zh-TW': '運行日誌顯示函式與服務的主控台輸出及錯誤。',
+      'zh-TW': '執行日誌顯示函式與服務的主控台輸出及錯誤。',
     },
     'Other Data Sources': { 'zh-CN': '其他数据源', 'zh-TW': '其他資料來源' },
     'Function duration and memory': { 'zh-CN': '函数耗时与内存', 'zh-TW': '函式耗時與記憶體' },
@@ -1504,7 +1504,7 @@
     },
     '. A page view is a default event that is automatically tracked by our script when a user visits a page on your website. A custom event is any other action that you want to track on your website, such as a button click or form submission.': {
       'zh-CN': '页面浏览是默认事件，当用户访问你网站上的页面时由脚本自动追踪。自定义事件是你想在网站上追踪的其他行为，例如点击按钮或提交表单。',
-      'zh-TW': '頁面瀏覽是預設事件，當使用者造訪你網站上的頁面時由腳本自動追蹤。自訂事件是你想在網站上追蹤的其他行為，例如點擊按鈕或提交表單。',
+      'zh-TW': '頁面瀏覽是預設事件，當使用者造訪你網站上的頁面時由腳本自動追蹤。自訂事件是你想在網站上追蹤的其他行為，例如點選按鈕或提交表單。',
     },
     'What happens when you reach the maximum number of events?': {
       'zh-CN': '达到事件数量上限后会怎样？',
@@ -1518,10 +1518,10 @@
       'zh-CN': '是的，Web Analytics 中同一 Vercel 账户下所有项目的事件共享。也就是说，每个项目采集的事件都会计入账户的事件总额上限。请注意，若你有高流量网站或多个事件用量较大的项目，可能需要升级到更高档位套餐以满足需求。',
       'zh-TW': '是的，Web Analytics 中同一 Vercel 帳戶下所有專案的事件共用。也就是說，每個專案採集的事件都會計入帳戶的事件總額上限。請注意，若你有高流量網站或多個事件用量較大的專案，可能需要升級到更高檔位方案以滿足需求。',
     },
-    'What is the reporting window?': { 'zh-CN': '什么是报告窗口？', 'zh-TW': '什麼是報告窗口？' },
+    'What is the reporting window?': { 'zh-CN': '什么是报告窗口？', 'zh-TW': '什麼是報告視窗？' },
     'The reporting window in Vercel Web Analytics is the length of time that your analytics data is guaranteed to be stored and viewable for analysis. While only the reporting window is guaranteed to be stored, Vercel may store your data for longer periods to give you the option to upgrade to a bigger plan without losing any data.': {
       'zh-CN': 'Vercel Web Analytics 的报告窗口是保证分析数据被存储并可供查看分析的时长。虽然仅保证在报告窗口内存储，Vercel 可能会更久地保存你的数据，以便你升级到更高套餐时不丢失任何数据。',
-      'zh-TW': 'Vercel Web Analytics 的報告窗口是保證分析資料被儲存並可供檢視分析的時長。雖然僅保證在報告窗口內儲存，Vercel 可能會更久地保存你的資料，以便你升級到更高方案時不遺失任何資料。',
+      'zh-TW': 'Vercel Web Analytics 的報告視窗是保證分析資料被儲存並可供檢視分析的時長。雖然僅保證在報告視窗內儲存，Vercel 可能會更久地儲存你的資料，以便你升級到更高方案時不遺失任何資料。',
     },
     'Countries': { 'zh-CN': '国家/地区', 'zh-TW': '國家/地區' },
     'Operating System': { 'zh-CN': '操作系统', 'zh-TW': '作業系統' },
@@ -1775,7 +1775,7 @@
     'Contact us': { 'zh-CN': '联系我们', 'zh-TW': '聯絡我們' },
     'Start now': { 'zh-CN': '立即开始', 'zh-TW': '立即開始' },
     'Apply now': { 'zh-CN': '立即申请', 'zh-TW': '立即申請' },
-    'Start Building with Vercel': { 'zh-CN': '开始在 Vercel 上构建', 'zh-TW': '開始在 Vercel 上構建' },
+    'Start Building with Vercel': { 'zh-CN': '开始在 Vercel 上构建', 'zh-TW': '開始在 Vercel 上建置' },
     'Show other options': { 'zh-CN': '显示其他选项', 'zh-TW': '顯示其他選項' },
     'Copy Logo': { 'zh-CN': '复制标志', 'zh-TW': '複製標誌' },
     'Copy Wordmark': { 'zh-CN': '复制字标', 'zh-TW': '複製字標' },
@@ -1808,7 +1808,7 @@
     'All frameworks': { 'zh-CN': '所有框架', 'zh-TW': '所有框架' },
     'SDKs': { 'zh-CN': 'SDK', 'zh-TW': 'SDK' },
     'Core Platform': { 'zh-CN': '核心平台', 'zh-TW': '核心平台' },
-    'Build and deploy': { 'zh-CN': '构建与部署', 'zh-TW': '構建與部署' },
+    'Build and deploy': { 'zh-CN': '构建与部署', 'zh-TW': '建置與部署' },
     'Content Delivery': { 'zh-CN': '内容分发', 'zh-TW': '內容傳遞' },
     'Platform Security': { 'zh-CN': '平台安全', 'zh-TW': '平台安全' },
     'Legal & Trust': { 'zh-CN': '法律与信任', 'zh-TW': '法律與信任' },
@@ -1846,13 +1846,13 @@
     'Incremental Migration': { 'zh-CN': '增量迁移', 'zh-TW': '增量遷移' },
     'Production Checklist': { 'zh-CN': '生产环境检查清单', 'zh-TW': '正式環境檢查清單' },
     'Agent Checklist': { 'zh-CN': '智能体检查清单', 'zh-TW': '智慧代理檢查清單' },
-    'Build AI apps': { 'zh-CN': '构建 AI 应用', 'zh-TW': '構建 AI 應用' },
+    'Build AI apps': { 'zh-CN': '构建 AI 应用', 'zh-TW': '建置 AI 應用' },
     'Run agents and backends': { 'zh-CN': '运行智能体与后端', 'zh-TW': '執行智慧代理與後端' },
     'Routing Middleware': { 'zh-CN': '路由中间件', 'zh-TW': '路由中介層' },
     'Background Workers': { 'zh-CN': '后台工作进程', 'zh-TW': '背景工作程序' },
     'Ship and scale': { 'zh-CN': '发布与扩展', 'zh-TW': '發布與擴展' },
     'Monorepos': { 'zh-CN': '单一仓库', 'zh-TW': '單一儲存庫' },
-    'Builds': { 'zh-CN': '构建', 'zh-TW': '構建' },
+    'Builds': { 'zh-CN': '构建', 'zh-TW': '建置' },
     'Routing': { 'zh-CN': '路由', 'zh-TW': '路由' },
     'Observe and improve': { 'zh-CN': '观测与优化', 'zh-TW': '觀測與最佳化' },
     'Secure and govern': { 'zh-CN': '安全与治理', 'zh-TW': '安全與治理' },
@@ -1860,7 +1860,7 @@
     'Support Center': { 'zh-CN': '支持中心', 'zh-TW': '支援中心' },
     'Reference': { 'zh-CN': '参考', 'zh-TW': '參考' },
     'Project Configuration': { 'zh-CN': '项目配置', 'zh-TW': '專案設定' },
-    'Build Output API': { 'zh-CN': '构建输出 API', 'zh-TW': '構建輸出 API' },
+    'Build Output API': { 'zh-CN': '构建输出 API', 'zh-TW': '建置輸出 API' },
     'Marketplace APIs': { 'zh-CN': '市场 API', 'zh-TW': '市場 API' },
     'Checks': { 'zh-CN': '检查', 'zh-TW': '檢查' },
     'Glossary': { 'zh-CN': '术语表', 'zh-TW': '術語表' },
@@ -1886,7 +1886,7 @@
     'Migrations': { 'zh-CN': '迁移', 'zh-TW': '遷移' },
     'Pro and Enterprise': { 'zh-CN': '专业版与企业版', 'zh-TW': '專業版與企業版' },
     'Deploy and operate': { 'zh-CN': '部署与运营', 'zh-TW': '部署與營運' },
-    'Build your app': { 'zh-CN': '构建应用', 'zh-TW': '構建應用' },
+    'Build your app': { 'zh-CN': '构建应用', 'zh-TW': '建置應用' },
     'Secure your app': { 'zh-CN': '保护应用', 'zh-TW': '保護應用' },
     'Incremental Static Regeneration': { 'zh-CN': '增量静态再生', 'zh-TW': '增量靜態再生' },
     'Engineering': { 'zh-CN': '工程', 'zh-TW': '工程' },
@@ -1960,7 +1960,7 @@
     'Included Events': { 'zh-CN': '已含事件', 'zh-TW': '已含事件' },
     'Additional Events': { 'zh-CN': '额外事件', 'zh-TW': '額外事件' },
     'Included Projects': { 'zh-CN': '已含项目', 'zh-TW': '已含專案' },
-    'Reporting Window': { 'zh-CN': '报告窗口', 'zh-TW': '報告窗口' },
+    'Reporting Window': { 'zh-CN': '报告窗口', 'zh-TW': '報告視窗' },
     'Properties on Custom Events': { 'zh-CN': '自定义事件属性', 'zh-TW': '自訂事件屬性' },
     'Metric': { 'zh-CN': '指标', 'zh-TW': '指標' },
     'Description': { 'zh-CN': '描述', 'zh-TW': '描述' },
@@ -2001,7 +2001,7 @@
     },
     'Upgrade to Pro to capture more events, send custom events, and access an extended reporting window.': {
       'zh-CN': '升级到 Pro 以采集更多事件、发送自定义事件，并使用更长的报告窗口。',
-      'zh-TW': '升級至 Pro 以採集更多事件、傳送自訂事件，並使用更長的報告窗口。',
+      'zh-TW': '升級至 Pro 以採集更多事件、傳送自訂事件，並使用更長的報告視窗。',
     },
     'You can sign up for Pro and start a trial using the button below.': {
       'zh-CN': '你可以通过下方按钮注册 Pro 并开始试用。',
@@ -2259,14 +2259,14 @@
     'Container Images': { 'zh-CN': '容器镜像', 'zh-TW': '容器映像' },
     'Container Registry': { 'zh-CN': '容器镜像仓库', 'zh-TW': '容器映像倉庫' },
     'Runtime Cache': { 'zh-CN': '运行时缓存', 'zh-TW': '執行階段快取' },
-    'Build Diagnostics': { 'zh-CN': '构建诊断', 'zh-TW': '構建診斷' },
+    'Build Diagnostics': { 'zh-CN': '构建诊断', 'zh-TW': '建置診斷' },
     'Early Access': { 'zh-CN': '抢先体验', 'zh-TW': '搶先體驗' },
     'Services': { 'zh-CN': '服务', 'zh-TW': '服務' },
     'Image Editor': { 'zh-CN': '图像编辑器', 'zh-TW': '圖像編輯器' },
     'Mini Game': { 'zh-CN': '小游戏', 'zh-TW': '小遊戲' },
     'Finance Calculator': { 'zh-CN': '财务计算器', 'zh-TW': '財務計算器' },
     'Contact Form': { 'zh-CN': '联系表单', 'zh-TW': '聯絡表單' },
-    'Build an agent': { 'zh-CN': '构建智能体', 'zh-TW': '構建智慧代理' },
+    'Build an agent': { 'zh-CN': '构建智能体', 'zh-TW': '建置智慧代理' },
     'Vercel Marketplace': { 'zh-CN': 'Vercel 应用市场', 'zh-TW': 'Vercel 應用市場' },
     'Loading integrations…': { 'zh-CN': '正在加载集成…', 'zh-TW': '正在載入整合…' },
     'Native integrations': { 'zh-CN': '原生集成', 'zh-TW': '原生整合' },
@@ -2336,7 +2336,7 @@
     'Get Started with Drives': { 'zh-CN': '开始使用 Drives', 'zh-TW': '開始使用 Drives' },
     'Persist files and context across sessions without performance impact': {
       'zh-CN': '跨会话持久保存文件与上下文，不影响性能。',
-      'zh-TW': '跨工作階段持久保存檔案與上下文，不影響效能。',
+      'zh-TW': '跨工作階段持久儲存檔案與上下文，不影響效能。',
     },
     'Store multiple TBs of cache dependencies, build artifacts, and other data per drive': {
       'zh-CN': '每个 Drives 可存储数 TB 的缓存依赖、构建产物及其他数据。',
@@ -2525,7 +2525,7 @@
     'Last 90 Days': { 'zh-CN': '最近 90 天', 'zh-TW': '最近 90 天' },
     'Upgrade to Pro': { 'zh-CN': '升级到 Pro', 'zh-TW': '升級至 Pro' },
     'Open in Observability': { 'zh-CN': '在可观测性中打开', 'zh-TW': '在可觀測性中開啟' },
-    'Build and Deployment': { 'zh-CN': '构建与部署', 'zh-TW': '構建與部署' },
+    'Build and Deployment': { 'zh-CN': '构建与部署', 'zh-TW': '建置與部署' },
     'Top paths have moved to Observability inside each project.': {
       'zh-CN': '热门路径已移至各项目内的可观测性。',
       'zh-TW': '熱門路徑已移至各專案內的可觀測性。',
@@ -3436,17 +3436,17 @@
     {
       test: /^Built in (\d+)m\s*(\d+)s$/i,
       'zh-CN': '构建耗时 $1 分 $2 秒',
-      'zh-TW': '構建耗時 $1 分 $2 秒',
+      'zh-TW': '建置耗時 $1 分 $2 秒',
     },
     {
       test: /^Built in (\d+)\s*(?:s|secs?|seconds?)$/i,
       'zh-CN': '构建耗时 $1 秒',
-      'zh-TW': '構建耗時 $1 秒',
+      'zh-TW': '建置耗時 $1 秒',
     },
     {
       test: /^Built in (\d+)\s*(?:m|mins?|minutes?)$/i,
       'zh-CN': '构建耗时 $1 分钟',
-      'zh-TW': '構建耗時 $1 分鐘',
+      'zh-TW': '建置耗時 $1 分鐘',
     },
     {
       test: /^Updated (\d+)\s*(?:s|secs?|seconds?) ago$/i,
@@ -4080,26 +4080,26 @@
     const host = el('div', CSS.host, {
       id: ns.config.PANEL_ID,
       role: 'region',
-      'aria-label': 'Vercel 中文翻译控制面板',
+      'aria-label': 'Vercel 中文翻譯控制面板',
       'data-vc-skip': '',
       'data-vc-role': 'control-panel',
     });
     host.style.zIndex = String(ns.config.PANEL_Z_INDEX);
-    const title = el('span', CSS.title, { id: ID.title, text: 'Vercel 中文翻译' });
+    const title = el('span', CSS.title, { id: ID.title, text: 'Vercel 中文翻譯' });
     const collapse = el('button', CSS.collapse, {
       id: ID.collapse,
       type: 'button',
-      title: '收起面板',
-      'aria-label': '收起面板',
+      title: '收合面板',
+      'aria-label': '收合面板',
       text: '−',
     });
-    const status = el('span', CSS.status, { id: ID.status, text: '开启' });
+    const status = el('span', CSS.status, { id: ID.status, text: '開啟' });
     const track = el('span', CSS.track, { id: ID.track });
     const knob = el('span', CSS.knob, { id: ID.knob });
     const toggle = el('input', CSS.toggle, {
       id: ID.toggle,
       type: 'checkbox',
-      'aria-label': '翻译开关',
+      'aria-label': '翻譯開關',
       'data-vc-role': 'toggle',
     });
     const label = el('label', CSS.switch, { id: ID.switch });
@@ -4112,7 +4112,7 @@
     const langGroup = el('div', CSS.langGroup, {
       id: ID.langGroup,
       role: 'group',
-      'aria-label': '目标语言',
+      'aria-label': '目標語言',
     });
     host.append(head, langGroup);
     ns.panel._ui = { host, head, title, controls, collapse, status, toggle, track, knob, langGroup };
@@ -4165,14 +4165,14 @@
       ui.toggle.checked = s.enabled;
       ui.track.style.background = s.enabled ? '#0070f3' : '#3f3f3f';
       ui.knob.style.transform = s.enabled ? 'translateX(14px)' : 'translateX(0)';
-      ui.status.textContent = s.enabled ? '开启' : '关闭';
+      ui.status.textContent = s.enabled ? '開啟' : '關閉';
       ui.status.style.color = s.enabled ? '#ededed' : '#8f8f8f';
       const collapsed = !!s.collapsed;
       ui.langGroup.style.display = collapsed ? 'none' : 'flex';
       ui.status.style.display = collapsed ? 'none' : 'inline';
-      ui.title.textContent = collapsed ? 'Vercel 中译' : 'Vercel 中文翻译';
+      ui.title.textContent = collapsed ? 'Vercel 中譯' : 'Vercel 中文翻譯';
       ui.collapse.textContent = collapsed ? '+' : '−';
-      const label = collapsed ? '展开面板' : '收起面板';
+      const label = collapsed ? '展開面板' : '收合面板';
       ui.collapse.title = label;
       ui.collapse.setAttribute('aria-label', label);
       ui.host.style.width = collapsed ? 'auto' : ''; // 展开时回落到 CSS 宽度，避免与样式表重复写死 244px

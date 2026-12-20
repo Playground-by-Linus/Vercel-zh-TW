@@ -55,7 +55,7 @@
     'Included Events': { 'zh-CN': '已含事件', 'zh-TW': '已含事件' },
     'Additional Events': { 'zh-CN': '额外事件', 'zh-TW': '額外事件' },
     'Included Projects': { 'zh-CN': '已含项目', 'zh-TW': '已含專案' },
-    'Reporting Window': { 'zh-CN': '报告窗口', 'zh-TW': '報告窗口' },
+    'Reporting Window': { 'zh-CN': '报告窗口', 'zh-TW': '報告視窗' },
     'Properties on Custom Events': { 'zh-CN': '自定义事件属性', 'zh-TW': '自訂事件屬性' },
     'Metric': { 'zh-CN': '指标', 'zh-TW': '指標' },
     'Description': { 'zh-CN': '描述', 'zh-TW': '描述' },
@@ -98,7 +98,7 @@
     },
     'Upgrade to Pro to capture more events, send custom events, and access an extended reporting window.': {
       'zh-CN': '升级到 Pro 以采集更多事件、发送自定义事件，并使用更长的报告窗口。',
-      'zh-TW': '升級至 Pro 以採集更多事件、傳送自訂事件，並使用更長的報告窗口。',
+      'zh-TW': '升級至 Pro 以採集更多事件、傳送自訂事件，並使用更長的報告視窗。',
     },
     'You can sign up for Pro and start a trial using the button below.': {
       'zh-CN': '你可以通过下方按钮注册 Pro 并开始试用。',

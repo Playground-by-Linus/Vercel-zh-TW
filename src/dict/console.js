@@ -155,7 +155,7 @@
     'Last 90 Days': { 'zh-CN': '最近 90 天', 'zh-TW': '最近 90 天' },
     'Upgrade to Pro': { 'zh-CN': '升级到 Pro', 'zh-TW': '升級至 Pro' },
     'Open in Observability': { 'zh-CN': '在可观测性中打开', 'zh-TW': '在可觀測性中開啟' },
-    'Build and Deployment': { 'zh-CN': '构建与部署', 'zh-TW': '構建與部署' },
+    'Build and Deployment': { 'zh-CN': '构建与部署', 'zh-TW': '建置與部署' },
     'Top paths have moved to Observability inside each project.': {
       'zh-CN': '热门路径已移至各项目内的可观测性。',
       'zh-TW': '熱門路徑已移至各專案內的可觀測性。',

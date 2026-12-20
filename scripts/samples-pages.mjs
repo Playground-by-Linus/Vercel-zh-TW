@@ -125,13 +125,13 @@ export const SAMPLES_PAGES = [
 
   // Analytics 额度与定价文档页
   ['Included Events', 'zh-CN', '已含事件'],
-  ['Reporting Window', 'zh-TW', '報告窗口'],
+  ['Reporting Window', 'zh-TW', '報告視窗'],
   ['Metric', 'zh-CN', '指标'],
   ['Description', 'zh-TW', '描述'],
   ['FAQ', 'zh-CN', '常见问题'],
   ['Pricing for Web Analytics', 'zh-TW', 'Web Analytics 定價'],
   ['Experience Vercel Pro for free', 'zh-CN', '免费体验 Vercel Pro'],
-  ['What is the reporting window?', 'zh-TW', '什麼是報告窗口？'],
+  ['What is the reporting window?', 'zh-TW', '什麼是報告視窗？'],
   ['Pro and Enterprise teams will be billed per collected event.', 'zh-CN', 'Pro 与企业版团队按已采集事件逐条计费。'],
 
   // 启用网站分析弹窗

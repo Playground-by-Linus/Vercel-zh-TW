@@ -31,8 +31,8 @@ export const SAMPLES_CORE = [
   // 纯时长（不应带“前”）
   ['0s', 'zh-TW', '0 秒'],
   ['12s', 'zh-CN', '12 秒'],
-  ['Built in 45s', 'zh-TW', '構建耗時 45 秒'],
-  ['Built in 1m', 'zh-TW', '構建耗時 1 分鐘'],
+  ['Built in 45s', 'zh-TW', '建置耗時 45 秒'],
+  ['Built in 1m', 'zh-TW', '建置耗時 1 分鐘'],
 
   // 部署耗时 / 倒计时
   ['Deployed in 1m 30s', 'zh-CN', '部署耗时 1 分 30 秒'],

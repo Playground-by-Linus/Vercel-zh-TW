@@ -16,7 +16,7 @@
     },
     "This is your project's avatar. Click it or drop an image to upload.": {
       'zh-CN': '这是项目头像。点击它或拖放图片即可上传。',
-      'zh-TW': '這是專案頭像。點擊它或拖放圖片即可上傳。',
+      'zh-TW': '這是專案頭像。點選它或拖放圖片即可上傳。',
     },
     'An avatar is optional but recommended.': {
       'zh-CN': '头像为可选项，但建议设置。',

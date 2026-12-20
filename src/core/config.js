@@ -7,15 +7,15 @@
   'use strict';
 
   ns.config = {
-    // 目标语言（顺序即语言优先级：简中 → 繁中 → 英文）
+    // 目標語言（順序即語言優先順序：繁中 → 簡中 → 英文）
     LANGUAGES: [
-      { code: 'zh-CN', label: '简体中文' },
       { code: 'zh-TW', label: '繁體中文' },
+      { code: 'zh-CN', label: '简体中文' },
       { code: 'en', label: 'English' },
     ],
 
-    // 默认目标语言
-    DEFAULT_LANG: 'zh-CN',
+    // 預設目標語言
+    DEFAULT_LANG: 'zh-TW',
 
     // localStorage 键
     STORAGE_KEY: 'vercel-cn:settings',

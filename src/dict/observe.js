@@ -76,11 +76,11 @@
     // ── 运行时日志空态 ──
     'No Runtime Logs in the Last 30 Minutes': {
       'zh-CN': '最近 30 分钟内无运行日志',
-      'zh-TW': '最近 30 分鐘內無運行日誌',
+      'zh-TW': '最近 30 分鐘內無執行日誌',
     },
     'Runtime logs show console output and errors from your Functions and services.': {
       'zh-CN': '运行日志显示函数和服务的控制台输出及错误。',
-      'zh-TW': '運行日誌顯示函式與服務的主控台輸出及錯誤。',
+      'zh-TW': '執行日誌顯示函式與服務的主控台輸出及錯誤。',
     },
     'Other Data Sources': { 'zh-CN': '其他数据源', 'zh-TW': '其他資料來源' },
     'Function duration and memory': { 'zh-CN': '函数耗时与内存', 'zh-TW': '函式耗時與記憶體' },
@@ -130,7 +130,7 @@
     },
     '. A page view is a default event that is automatically tracked by our script when a user visits a page on your website. A custom event is any other action that you want to track on your website, such as a button click or form submission.': {
       'zh-CN': '页面浏览是默认事件，当用户访问你网站上的页面时由脚本自动追踪。自定义事件是你想在网站上追踪的其他行为，例如点击按钮或提交表单。',
-      'zh-TW': '頁面瀏覽是預設事件，當使用者造訪你網站上的頁面時由腳本自動追蹤。自訂事件是你想在網站上追蹤的其他行為，例如點擊按鈕或提交表單。',
+      'zh-TW': '頁面瀏覽是預設事件，當使用者造訪你網站上的頁面時由腳本自動追蹤。自訂事件是你想在網站上追蹤的其他行為，例如點選按鈕或提交表單。',
     },
     'What happens when you reach the maximum number of events?': {
       'zh-CN': '达到事件数量上限后会怎样？',
@@ -144,10 +144,10 @@
       'zh-CN': '是的，Web Analytics 中同一 Vercel 账户下所有项目的事件共享。也就是说，每个项目采集的事件都会计入账户的事件总额上限。请注意，若你有高流量网站或多个事件用量较大的项目，可能需要升级到更高档位套餐以满足需求。',
       'zh-TW': '是的，Web Analytics 中同一 Vercel 帳戶下所有專案的事件共用。也就是說，每個專案採集的事件都會計入帳戶的事件總額上限。請注意，若你有高流量網站或多個事件用量較大的專案，可能需要升級到更高檔位方案以滿足需求。',
     },
-    'What is the reporting window?': { 'zh-CN': '什么是报告窗口？', 'zh-TW': '什麼是報告窗口？' },
+    'What is the reporting window?': { 'zh-CN': '什么是报告窗口？', 'zh-TW': '什麼是報告視窗？' },
     'The reporting window in Vercel Web Analytics is the length of time that your analytics data is guaranteed to be stored and viewable for analysis. While only the reporting window is guaranteed to be stored, Vercel may store your data for longer periods to give you the option to upgrade to a bigger plan without losing any data.': {
       'zh-CN': 'Vercel Web Analytics 的报告窗口是保证分析数据被存储并可供查看分析的时长。虽然仅保证在报告窗口内存储，Vercel 可能会更久地保存你的数据，以便你升级到更高套餐时不丢失任何数据。',
-      'zh-TW': 'Vercel Web Analytics 的報告窗口是保證分析資料被儲存並可供檢視分析的時長。雖然僅保證在報告窗口內儲存，Vercel 可能會更久地保存你的資料，以便你升級到更高方案時不遺失任何資料。',
+      'zh-TW': 'Vercel Web Analytics 的報告視窗是保證分析資料被儲存並可供檢視分析的時長。雖然僅保證在報告視窗內儲存，Vercel 可能會更久地儲存你的資料，以便你升級到更高方案時不遺失任何資料。',
     },
 
     // ── Web Analytics 空态与维度页签 ──

@@ -58,7 +58,7 @@
     'Viewer seat': { 'zh-CN': '查看者席位', 'zh-TW': '檢視者席次' },
     'Billing seat': { 'zh-CN': '账单席位', 'zh-TW': '帳單席次' },
     'Remote Cache': { 'zh-CN': '远程缓存', 'zh-TW': '遠端快取' },
-    'Build minutes': { 'zh-CN': '构建分钟数', 'zh-TW': '構建分鐘數' },
+    'Build minutes': { 'zh-CN': '构建分钟数', 'zh-TW': '建置分鐘數' },
     'Basic machines': { 'zh-CN': '基础机器', 'zh-TW': '基礎機器' },
     'Standard machines': { 'zh-CN': '标准机器', 'zh-TW': '標準機器' },
     'Enhanced machines': { 'zh-CN': '增强机器', 'zh-TW': '增強機器' },
@@ -118,7 +118,7 @@
     'Global network': { 'zh-CN': '全球网络', 'zh-TW': '全球網路' },
     'Observability tools': { 'zh-CN': '可观测性工具', 'zh-TW': '可觀測性工具' },
     'Advanced WAF Protection': { 'zh-CN': '高级 WAF 防护', 'zh-TW': '進階 WAF 防護' },
-    'Elastic Build Machines': { 'zh-CN': '弹性构建机器', 'zh-TW': '彈性構建機器' },
+    'Elastic Build Machines': { 'zh-CN': '弹性构建机器', 'zh-TW': '彈性建置機器' },
     'Enterprise-grade paid add-ons': { 'zh-CN': '企业级付费附加项', 'zh-TW': '企業級付費附加項' },
     'Upgrading to paid Pro enables Elastic for eligible projects by default. Machine size is selected automatically. Build CPU-minute usage can vary and may incur charges.': {
       'zh-CN': '升级到付费 Pro 后，符合条件的项目默认启用 Elastic。机器规格自动选择；构建 CPU 分钟用量可能不同，并可能产生费用。',
@@ -126,7 +126,7 @@
     },
     'Learn more about Elastic Build Machines': {
       'zh-CN': '了解弹性构建机器详情',
-      'zh-TW': '進一步瞭解彈性構建機器',
+      'zh-TW': '進一步瞭解彈性建置機器',
     },
     'Learn more about Pricing and Plans': {
       'zh-CN': '了解定价与套餐详情',

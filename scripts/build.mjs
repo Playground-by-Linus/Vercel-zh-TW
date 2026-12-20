@@ -19,7 +19,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 // 生成脚本头（@version 来自根目录 VERSION）
 function header(version) {
   return `// ==UserScript==
-// @name         Vercel 汉化脚本（离线词典·简繁英切换）
+// @name         Vercel 繁體中文翻譯（離線字典·繁簡英切換）
 // @name:en      Vercel Chinese Translator
 // @namespace    https://github.com/Playground-by-Linus/Vercel-zh-TW
 // @homepageURL  https://github.com/Playground-by-Linus/Vercel-zh-TW
@@ -27,7 +27,7 @@ function header(version) {
 // @downloadURL  https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-cn.user.js
 // @updateURL    https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-cn.user.js
 // @version      ${version}
-// @description  Vercel 控制台汉化油猴脚本：内置离线本地词典，零网络请求，只翻界面、不翻项目名、提交信息、构建日志与代码；支持简体/繁体/English 一键切换与还原，SPA 动态页面自动跟随。
+// @description  Vercel 控制台繁體中文翻譯油猴腳本：內建離線本機字典，零網路請求，只翻介面、不翻專案名稱、提交訊息、建置日誌與程式碼；支援繁體/簡體/English 一鍵切換與還原，SPA 動態頁面自動跟隨。
 // @description:en  Localizes the vercel.com dashboard UI into Simplified/Traditional Chinese with an offline built-in dictionary; no network requests, fully reversible, follows dynamic SPA rendering. Project names, commits, build logs and code stay untouched.
 // @author       sutchan
 // @license      MIT
