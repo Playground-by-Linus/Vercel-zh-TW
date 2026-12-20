@@ -6,9 +6,9 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/sutchan/Vercel-CN.git"
+    "url": "https://github.com/Playground-by-Linus/Vercel-zh-TW.git"
   },
-  "homepage": "https://github.com/sutchan/Vercel-CN#readme",
+  "homepage": "https://github.com/Playground-by-Linus/Vercel-zh-TW#readme",
   "engines": {
     "node": "22.x"
   },
