@@ -35,5 +35,20 @@
 
     // ── 环境变量搜索 ──
     'Search variables...': { 'zh-CN': '搜索变量…', 'zh-TW': '搜尋變數…' },
+
+    // ── Dashboard 控制台无障碍与提示属性 ──
+    'Open scope switcher': { 'zh-CN': '打开范围切换器', 'zh-TW': '開啟範圍切換器' },
+    'Breadcrumb': { 'zh-CN': '导航路径', 'zh-TW': '導覽路徑' },
+    'Open project switcher': { 'zh-CN': '打开项目切换器', 'zh-TW': '開啟專案切換器' },
+    'Filter and Sort Projects': { 'zh-CN': '筛选和排序项目', 'zh-TW': '篩選與排序專案' },
+    'Show More Usage': { 'zh-CN': '显示更多用量', 'zh-TW': '顯示更多用量' },
+    'View Source': { 'zh-CN': '查看源码', 'zh-TW': '檢視原始碼' },
+    'View Deployment': { 'zh-CN': '查看部署', 'zh-TW': '檢視部署' },
+    'View Pull Request': { 'zh-CN': '查看 Pull Request', 'zh-TW': '檢視 Pull Request' },
+    'View Latest Deployment': { 'zh-CN': '查看最新部署', 'zh-TW': '檢視最新部署' },
+    'Preview Menu': { 'zh-CN': '预览菜单', 'zh-TW': '預覽選單' },
+    'Project Menu': { 'zh-CN': '项目菜单', 'zh-TW': '專案選單' },
+    'Select widget': { 'zh-CN': '选择小组件', 'zh-TW': '選擇小工具' },
+    'Vercel Agent is available on Pro': { 'zh-CN': 'Vercel Agent 仅 Pro 套餐可用', 'zh-TW': 'Vercel Agent 僅 Pro 方案可用' },
   });
 })((window.VercelCN = window.VercelCN || {}));

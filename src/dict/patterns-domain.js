@@ -26,5 +26,11 @@
       'zh-CN': '前往 $1 的账单设置查看详情。',
       'zh-TW': '前往 $1 的帳單設定檢視詳情。',
     },
+
+    // ── Dashboard 折扣 / 通知 / 头像动态规则 ──
+    { test: /^Save (\d+)%$/i, 'zh-CN': '省下 $1%', 'zh-TW': '省下 $1%' },
+    { test: /^Upgrade, Save (\d+)%$/i, 'zh-CN': '升级，省下 $1%', 'zh-TW': '升級，省下 $1%' },
+    { test: /^(\d+) unseen notifications?$/i, 'zh-CN': '$1 条未读通知', 'zh-TW': '$1 則未讀通知' },
+    { test: /^Avatar for (.+)$/, 'zh-CN': '$1 的头像', 'zh-TW': '$1 的頭像' },
   ]);
 })((window.VercelCN = window.VercelCN || {}));

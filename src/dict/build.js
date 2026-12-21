@@ -23,5 +23,9 @@
       'zh-CN': '升级 Pro 获取更快构建',
       'zh-TW': '升級 Pro 取得更快建置',
     },
+
+    // ── Dashboard 预览与部署状态 ──
+    'Recent Previews': { 'zh-CN': '最近预览', 'zh-TW': '近期預覽' },
+    'No Production Deployment': { 'zh-CN': '无生产环境部署', 'zh-TW': '無正式環境部署' },
   });
 })((window.VercelCN = window.VercelCN || {}));

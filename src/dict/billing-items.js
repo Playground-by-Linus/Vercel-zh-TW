@@ -22,5 +22,12 @@
       'zh-CN': '了解更多，请访问 v0 的定价页面。',
       'zh-TW': '進一步瞭解，請造訪 v0 的定價頁面。',
     },
+
+    // ── Dashboard 用量卡片 ──
+    'Exceeded free resources': { 'zh-CN': '已超出免费资源额度', 'zh-TW': '已超過免費資源額度' },
+    'Images Storage': { 'zh-CN': '图片存储空间', 'zh-TW': '圖片儲存空間' },
+    'Functions Storage': { 'zh-CN': '函数存储空间', 'zh-TW': '函式儲存空間' },
+    'Image Optimization - Transformations': { 'zh-CN': '图片优化 - 转换次数', 'zh-TW': '圖片最佳化 - 轉換次數' },
+    'Image Optimization - Cache Writes': { 'zh-CN': '图片优化 - 缓存写入', 'zh-TW': '圖片最佳化 - 快取寫入' },
   });
 })((window.VercelCN = window.VercelCN || {}));

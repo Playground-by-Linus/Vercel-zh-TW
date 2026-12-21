@@ -6,7 +6,7 @@
 // @supportURL   https://github.com/Playground-by-Linus/Vercel-zh-TW/issues
 // @downloadURL  https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-zh-tw.user.js
 // @updateURL    https://raw.githubusercontent.com/Playground-by-Linus/Vercel-zh-TW/main/dist/vercel-zh-tw.user.js
-// @version      0.45.19
+// @version      0.45.20
 // @description  Vercel 控制台繁體中文翻譯油猴腳本：內建離線本機字典，零網路請求，只翻介面、不翻專案名稱、提交訊息、建置日誌與程式碼；支援繁體/簡體/English 一鍵切換與還原，SPA 動態頁面自動跟隨。
 // @description:en  Localizes the vercel.com dashboard UI into Simplified/Traditional Chinese with an offline built-in dictionary; no network requests, fully reversible, follows dynamic SPA rendering. Project names, commits, build logs and code stay untouched.
 // @author       sutchan
@@ -1226,6 +1226,11 @@
       'zh-CN': '了解更多，请访问 v0 的定价页面。',
       'zh-TW': '進一步瞭解，請造訪 v0 的定價頁面。',
     },
+    'Exceeded free resources': { 'zh-CN': '已超出免费资源额度', 'zh-TW': '已超過免費資源額度' },
+    'Images Storage': { 'zh-CN': '图片存储空间', 'zh-TW': '圖片儲存空間' },
+    'Functions Storage': { 'zh-CN': '函数存储空间', 'zh-TW': '函式儲存空間' },
+    'Image Optimization - Transformations': { 'zh-CN': '图片优化 - 转换次数', 'zh-TW': '圖片最佳化 - 轉換次數' },
+    'Image Optimization - Cache Writes': { 'zh-CN': '图片优化 - 缓存写入', 'zh-TW': '圖片最佳化 - 快取寫入' },
   });
 })((window.VercelCN = window.VercelCN || {}));
 ((ns) => {
@@ -2184,6 +2189,8 @@
       'zh-CN': '升级 Pro 获取更快构建',
       'zh-TW': '升級 Pro 取得更快建置',
     },
+    'Recent Previews': { 'zh-CN': '最近预览', 'zh-TW': '近期預覽' },
+    'No Production Deployment': { 'zh-CN': '无生产环境部署', 'zh-TW': '無正式環境部署' },
   });
 })((window.VercelCN = window.VercelCN || {}));
 ((ns) => {
@@ -2572,6 +2579,19 @@
     'Select connection': { 'zh-CN': '选择连接', 'zh-TW': '選擇連線' },
     'All users...': { 'zh-CN': '所有用户…', 'zh-TW': '所有使用者…' },
     'Search variables...': { 'zh-CN': '搜索变量…', 'zh-TW': '搜尋變數…' },
+    'Open scope switcher': { 'zh-CN': '打开范围切换器', 'zh-TW': '開啟範圍切換器' },
+    'Breadcrumb': { 'zh-CN': '导航路径', 'zh-TW': '導覽路徑' },
+    'Open project switcher': { 'zh-CN': '打开项目切换器', 'zh-TW': '開啟專案切換器' },
+    'Filter and Sort Projects': { 'zh-CN': '筛选和排序项目', 'zh-TW': '篩選與排序專案' },
+    'Show More Usage': { 'zh-CN': '显示更多用量', 'zh-TW': '顯示更多用量' },
+    'View Source': { 'zh-CN': '查看源码', 'zh-TW': '檢視原始碼' },
+    'View Deployment': { 'zh-CN': '查看部署', 'zh-TW': '檢視部署' },
+    'View Pull Request': { 'zh-CN': '查看 Pull Request', 'zh-TW': '檢視 Pull Request' },
+    'View Latest Deployment': { 'zh-CN': '查看最新部署', 'zh-TW': '檢視最新部署' },
+    'Preview Menu': { 'zh-CN': '预览菜单', 'zh-TW': '預覽選單' },
+    'Project Menu': { 'zh-CN': '项目菜单', 'zh-TW': '專案選單' },
+    'Select widget': { 'zh-CN': '选择小组件', 'zh-TW': '選擇小工具' },
+    'Vercel Agent is available on Pro': { 'zh-CN': 'Vercel Agent 仅 Pro 套餐可用', 'zh-TW': 'Vercel Agent 僅 Pro 方案可用' },
   });
 })((window.VercelCN = window.VercelCN || {}));
 ((ns) => {
@@ -3593,6 +3613,10 @@
       'zh-CN': '前往 $1 的账单设置查看详情。',
       'zh-TW': '前往 $1 的帳單設定檢視詳情。',
     },
+    { test: /^Save (\d+)%$/i, 'zh-CN': '省下 $1%', 'zh-TW': '省下 $1%' },
+    { test: /^Upgrade, Save (\d+)%$/i, 'zh-CN': '升级，省下 $1%', 'zh-TW': '升級，省下 $1%' },
+    { test: /^(\d+) unseen notifications?$/i, 'zh-CN': '$1 条未读通知', 'zh-TW': '$1 則未讀通知' },
+    { test: /^Avatar for (.+)$/, 'zh-CN': '$1 的头像', 'zh-TW': '$1 的頭像' },
   ]);
 })((window.VercelCN = window.VercelCN || {}));
 ((ns) => {
